@@ -1,0 +1,16 @@
+# Elixir and Erlang build artifacts
+**/_build/
+**/deps/
+**/.elixir_ls/
+**/erl_crash.dump
+**/*.ez
+**/cover/
+
+# Python artifacts
+**/__pycache__/
+**/*.py[cod]
+
+# Local environment and editor files
+**/.env
+**/.env.*
+.DS_Store

@@ -1,0 +1,2251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="dashboard">
+  <meta name="design-style" content="briefing">
+  <title>Open Health Co-op &amp; Regional Guild Explorer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --border-secondary: #c8c4b8;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --secondary-soft: #e6eff2;
+      --tertiary: #785008;
+      --tertiary-container: #f5e6c4;
+      --error: #b42318;
+      --error-soft: #fdeceb;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Semantic */
+      --positive: #2b6e52;
+      --positive-soft: #e6f2ec;
+      --warning: #785008;
+      --focus: #1f4e5f;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+
+      /* Type scale (Dashboard / Data Explorer) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-lg);
+      max-width: 1240px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Briefing Dossier Bars */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .dossier-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: 0.1875rem 0.5rem;
+      border-radius: var(--badge-radius);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* Typography */
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.08;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.15;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      color: var(--secondary);
+      margin: var(--space-xs) 0 0 0;
+      max-width: 72ch;
+    }
+    .prose {
+      max-width: 65ch;
+      color: var(--on-surface);
+      margin: var(--space-xs) 0 0 0;
+    }
+    .muted {
+      color: var(--on-surface-variant);
+      font-size: 0.875rem;
+    }
+    .mono {
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Header & Jump Navigation */
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-md);
+    }
+    .masthead-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-lg);
+      align-items: end;
+    }
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+    }
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-link:hover {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .nav-link .index-num {
+      color: var(--secondary);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded);
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover {
+      background: var(--secondary);
+    }
+    .btn-secondary {
+      background: var(--surface-container-low);
+      border-color: var(--border-secondary);
+      color: var(--on-surface);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container);
+    }
+    .btn-secondary.active,
+    .btn-tab.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .btn-sm {
+      min-height: 36px;
+      padding: 0 var(--space-sm);
+      font-size: 0.8125rem;
+    }
+
+    /* Cards & Containers */
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .figure-card .value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-variant-numeric: lining-nums tabular-nums;
+      font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+      line-height: 1.15;
+      color: var(--on-surface);
+      margin: var(--space-xs) 0;
+    }
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+    }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.125rem 0.45rem;
+      border-radius: var(--rounded);
+      background: var(--tertiary-container);
+      color: var(--tertiary);
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .tag-positive {
+      background: var(--positive-soft);
+      color: var(--positive);
+    }
+    .tag-secondary {
+      background: var(--secondary-soft);
+      color: var(--secondary);
+    }
+    .tag-error {
+      background: var(--error-soft);
+      color: var(--error);
+    }
+
+    /* Section 1: Simulator Layout */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+    .kpi-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-xs);
+    }
+    .kpi-sub {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      margin-top: var(--space-xs);
+    }
+    .kpi-delta {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--positive);
+    }
+
+    .sim-workspace {
+      display: grid;
+      grid-template-columns: minmax(300px, 360px) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .controls-panel {
+      display: grid;
+      gap: var(--space-md);
+    }
+    .control-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .control-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--on-surface);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .control-hint {
+      font-size: 0.75rem;
+      color: var(--on-surface-variant);
+    }
+    .dual-input {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 96px;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--secondary);
+      min-height: 44px;
+      cursor: pointer;
+    }
+    input[type="number"], select {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      border: 1px solid var(--border-secondary);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      font-variant-numeric: tabular-nums;
+    }
+    select {
+      padding-right: var(--space-lg);
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+
+    .charts-stack {
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .charts-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+    }
+    .chart-box {
+      position: relative;
+      min-height: 320px;
+      height: 320px;
+      width: 100%;
+    }
+    .chart-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+      padding-bottom: var(--space-xs);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .chart-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.125rem;
+      margin: 0;
+    }
+    .chart-subtitle {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+    }
+
+    /* Subchapter T Split Strip */
+    .patronage-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .patronage-item {
+      background: var(--surface-container);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      border-left: 3px solid var(--secondary);
+    }
+    .patronage-item.gold { border-left-color: var(--data-2); }
+    .patronage-item.pine { border-left-color: var(--data-3); }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+    thead th {
+      background: var(--surface-container);
+      border-bottom: var(--section-rule);
+      padding: var(--space-sm) var(--space-md);
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--on-surface);
+      text-align: left;
+      white-space: nowrap;
+    }
+    thead th.num, tbody td.num {
+      text-align: right;
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+    }
+    tbody td {
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+    }
+    tbody tr:hover {
+      background: var(--background);
+    }
+    tbody tr.milestone-row {
+      background: var(--tertiary-container);
+    }
+
+    /* Section 2: 4-Pillar Guild Explorer */
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .pillar-detail-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-md);
+    }
+    .pillar-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+    .pillar-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-xs);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .subsidiarity-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-lg);
+    }
+    .layer-card {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md);
+      border-radius: 0 0 var(--rounded) var(--rounded);
+      cursor: pointer;
+      text-align: left;
+      border-left: none;
+      border-right: none;
+      border-bottom: none;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .layer-card.active {
+      background: var(--surface-container-low);
+      outline: 2px solid var(--secondary);
+    }
+
+    /* Section 3: Legal & Software Hub */
+    .hub-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .code-viewer {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      line-height: 1.55;
+      overflow-x: auto;
+      max-height: 460px;
+      margin: 0;
+      white-space: pre;
+    }
+    .hub-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-sm);
+    }
+    .status-msg {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      color: var(--positive);
+      min-height: 1.2em;
+    }
+
+    /* Section 4: Peer Review & Safeguards */
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+    .safeguard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .safeguard-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+      align-content: start;
+    }
+    .safeguard-split {
+      display: grid;
+      gap: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+    }
+
+    /* Footer */
+    .source-footer {
+      border-top: var(--section-rule);
+      padding-top: var(--space-md);
+      color: var(--on-surface-variant);
+      font-size: 0.8125rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 1024px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sim-workspace { grid-template-columns: minmax(0, 1fr); }
+      .charts-row { grid-template-columns: minmax(0, 1fr); }
+      .hub-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .page-grid { padding: var(--space-md); gap: var(--space-lg); }
+      .masthead-top { grid-template-columns: minmax(0, 1fr); }
+      .kpi-grid { grid-template-columns: minmax(0, 1fr); }
+      .patronage-grid { grid-template-columns: minmax(0, 1fr); }
+      .pillar-detail-grid { grid-template-columns: minmax(0, 1fr); }
+      .subsidiarity-strip { grid-template-columns: minmax(0, 1fr); }
+      .dual-input { grid-template-columns: minmax(0, 1fr) 82px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <!-- MASTHEAD -->
+    <header class="masthead">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">OPEN HEALTH CO-OP</span>
+          <span class="dossier-meta">MULTI-STAKEHOLDER GUILD &amp; ECONOMIC ENGINE // V1.0</span>
+        </div>
+        <span class="dossier-meta" id="persistence-status">SESSION READY</span>
+      </div>
+
+      <div class="masthead-top">
+        <div>
+          <h1 class="title">Cooperative Economic Machine &amp; Regional Guild Explorer</h1>
+          <p class="standfirst">Deterministic Subchapter T cash-flow simulation, four-pillar guild architecture, forkable legal-code templates, and historical peer-review safeguards.</p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:var(--space-sm);">
+          <button type="button" class="btn btn-secondary" onclick="exportSimulationCSV()">
+            <i data-lucide="download" aria-hidden="true" style="width:16px;height:16px;"></i>
+            Export 10-Yr CSV
+          </button>
+          <button type="button" class="btn btn-primary" id="btn-reset-all" onclick="resetExplorerState(this)">
+            <i data-lucide="rotate-ccw" aria-hidden="true" style="width:16px;height:16px;"></i>
+            Reset Baseline
+          </button>
+        </div>
+      </div>
+
+      <nav class="quick-nav" aria-label="Explorer sections">
+        <a class="nav-link" href="#sec-simulator"><span class="index-num">01</span> Economic Simulator</a>
+        <a class="nav-link" href="#sec-pillars"><span class="index-num">02</span> 4-Pillar Guild Matrix</a>
+        <a class="nav-link" href="#sec-hub"><span class="index-num">03</span> Legal &amp; Elixir Hub</a>
+        <a class="nav-link" href="#sec-peer-review"><span class="index-num">04</span> Peer-Review Safeguards</a>
+      </nav>
+    </header>
+
+    <!-- SECTION 1: INTERACTIVE ECONOMIC SIMULATOR -->
+    <section id="sec-simulator" aria-labelledby="h-simulator">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">01 // ECONOMIC MACHINE</span>
+          <span class="dossier-meta">RAY DALIO TRANSACTION ENGINE &bull; SUBCHAPTER T PATRONAGE</span>
+        </div>
+        <span class="dossier-meta" id="sim-scenario-badge">SCENARIO: BASELINE</span>
+      </div>
+
+      <h2 class="section-title" id="h-simulator">10-Year Cooperative Cash Flow, Indemnity Overflow &amp; Scholar Trust Simulator</h2>
+      <p class="prose">Every dollar of gross revenue (<span class="mono">R = N_families &times; D_monthly &times; 12</span>) routes deterministically through the allocation vector (&alpha;): 62% Clinical &amp; Research Operations, 14% Equipment &amp; Treasury Reserve, 12% Health Corps Education Trust, 8% Physician Indemnity Escrow, and 4% Captive Excess Umbrella.</p>
+
+      <!-- Headline KPI Strip -->
+      <div class="kpi-grid" style="margin-top:var(--space-lg);">
+        <div class="figure-card">
+          <div class="kpi-label">
+            <span>Gross Annual Revenue</span>
+            <span class="tag tag-secondary">R</span>
+          </div>
+          <div class="value" id="kpi-gross-rev">$2,700,000</div>
+          <div class="kpi-sub" id="kpi-gross-sub">1,000 families @ $225/mo</div>
+        </div>
+
+        <div class="figure-card">
+          <div class="kpi-label">
+            <span>Yr-10 Per-MD Total Wealth</span>
+            <span class="tag">$250K CAP</span>
+          </div>
+          <div class="value" id="kpi-md-total">$648,330</div>
+          <div class="kpi-sub"><span class="kpi-delta" id="kpi-md-overflow">$398,330</span> retirement equity overflow</div>
+        </div>
+
+        <div class="figure-card">
+          <div class="kpi-label">
+            <span>Health Corps Scholars</span>
+            <span class="tag tag-positive">12% TRUST</span>
+          </div>
+          <div class="value" id="kpi-scholars">5 / yr</div>
+          <div class="kpi-sub" id="kpi-scholars-sub">$3,240,000 10-yr debt-free tuition</div>
+        </div>
+
+        <div class="figure-card">
+          <div class="kpi-label">
+            <span>Yr-10 Co-op Treasury</span>
+            <span class="tag">14% + 15% NET</span>
+          </div>
+          <div class="value" id="kpi-treasury">$4,538,308</div>
+          <div class="kpi-sub" id="kpi-rebate-sub">$0/yr patient dues rebate</div>
+        </div>
+      </div>
+
+      <div class="sim-workspace">
+        <!-- Left Controls Panel -->
+        <aside class="figure-card controls-panel" aria-label="Economic Simulator Parameters">
+          <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--outline-variant); padding-bottom:var(--space-sm);">
+            <strong style="font-family:var(--font-headline); font-size:1.05rem;">Model Parameters</strong>
+            <span class="dossier-meta">COOP-PARAMETERS.YAML</span>
+          </div>
+
+          <div class="control-group">
+            <span class="control-label">Scenario Presets</span>
+            <div class="preset-row">
+              <button type="button" class="btn btn-secondary btn-sm" id="preset-baseline" onclick="applyPreset('baseline')">Baseline (1k)</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="preset-preventative" onclick="applyPreset('preventative')">Preventative Surplus</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="preset-shock" onclick="applyPreset('shock')">Yr-3 Claim Stress</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="preset-regional" onclick="applyPreset('regional')">Regional Hub (2.5k)</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="input-families">
+              <span>Member Families (N)</span>
+              <span class="mono" id="lbl-families">1,000</span>
+            </label>
+            <div class="dual-input">
+              <input type="range" id="slider-families" aria-label="Member Families slider" min="250" max="5000" step="50" value="1000" oninput="syncFamiliesFromSlider(this.value)">
+              <input type="number" id="input-families" min="100" max="20000" step="50" value="1000" oninput="syncFamiliesFromInput(this.value)">
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="input-dues">
+              <span>Monthly Family Dues ($)</span>
+              <span class="mono" id="lbl-dues">$225</span>
+            </label>
+            <div class="dual-input">
+              <input type="range" id="slider-dues" aria-label="Monthly Family Dues slider" min="125" max="450" step="5" value="225" oninput="syncDuesFromSlider(this.value)">
+              <input type="number" id="input-dues" min="100" max="1000" step="5" value="225" oninput="syncDuesFromInput(this.value)">
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="input-mds">
+              <span>Practicing Physicians (M)</span>
+              <span class="mono" id="lbl-mds">4 MDs</span>
+            </label>
+            <div class="dual-input">
+              <input type="range" id="slider-mds" aria-label="Practicing Physicians slider" min="1" max="20" step="1" value="4" oninput="syncMdsFromSlider(this.value)">
+              <input type="number" id="input-mds" min="1" max="50" step="1" value="4" oninput="syncMdsFromInput(this.value)">
+            </div>
+            <span class="control-hint">Escrow cap: $250,000/MD &bull; Overflow converts to retirement equity</span>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="input-ops-pct">
+              <span>Actual Clinical Ops Cost (%)</span>
+              <span class="mono" id="lbl-ops-pct">62%</span>
+            </label>
+            <div class="dual-input">
+              <input type="range" id="slider-ops-pct" aria-label="Actual Clinical Ops Cost slider" min="44" max="62" step="1" value="62" oninput="syncOpsFromSlider(this.value)">
+              <input type="number" id="input-ops-pct" min="35" max="70" step="1" value="62" oninput="syncOpsFromInput(this.value)">
+            </div>
+            <span class="control-hint">Budget ceiling is 62%. Preventative KPIs below 62% generate Subchapter T surplus.</span>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="input-yield">
+              <span>Reserve Annual Yield (%)</span>
+              <span class="mono" id="lbl-yield">4.0%</span>
+            </label>
+            <div class="dual-input">
+              <input type="range" id="slider-yield" aria-label="Reserve Annual Yield slider" min="0" max="8" step="0.5" value="4.0" oninput="syncYieldFromSlider(this.value)">
+              <input type="number" id="input-yield" min="0" max="12" step="0.5" value="4.0" oninput="syncYieldFromInput(this.value)">
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="input-claim">
+              <span>Yr-3 Malpractice Claim Shock / MD ($)</span>
+              <span class="mono" id="lbl-claim">$0</span>
+            </label>
+            <div class="dual-input">
+              <input type="range" id="slider-claim" aria-label="Year-3 Malpractice Claim Shock slider" min="0" max="250000" step="10000" value="0" oninput="syncClaimFromSlider(this.value)">
+              <input type="number" id="input-claim" min="0" max="250000" step="5000" value="0" oninput="syncClaimFromInput(this.value)">
+            </div>
+            <span class="control-hint">Isolated to the individual MD account; never touches clinic ops.</span>
+          </div>
+        </aside>
+
+        <!-- Right Visual Outputs -->
+        <div class="charts-stack">
+          <div class="charts-row">
+            <div class="figure-card">
+              <div class="chart-header">
+                <div>
+                  <h3 class="chart-title">10-Year Capital &amp; Physician Wealth Accumulation</h3>
+                  <div class="chart-subtitle">Escrow Cap ($250k) vs. Retirement Overflow vs. Treasury</div>
+                </div>
+                <span class="tag" id="cap-year-badge">CAP HIT: YR 5</span>
+              </div>
+              <div class="chart-box">
+                <canvas id="chart-trajectory"></canvas>
+              </div>
+            </div>
+
+            <div class="figure-card">
+              <div class="chart-header">
+                <div>
+                  <h3 class="chart-title">Declarative Allocation Vector (&alpha;)</h3>
+                  <div class="chart-subtitle">Annual Gross Revenue Routing</div>
+                </div>
+                <span class="tag tag-secondary">100% ROUTED</span>
+              </div>
+              <div class="chart-box">
+                <canvas id="chart-allocation"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Subchapter T Patronage Dividend Engine Breakdown -->
+          <div class="figure-card">
+            <div class="chart-header" style="margin-bottom:var(--space-sm);">
+              <div>
+                <h3 class="chart-title">Subchapter T Multi-Stakeholder Patronage Dividend Engine</h3>
+                <div class="chart-subtitle">Article IV Surplus Distribution (26 U.S.C. &sect;&sect; 1381&ndash;1388)</div>
+              </div>
+              <span class="mono" id="surplus-headline" style="font-weight:600;">Annual Net Surplus (S_net): $0</span>
+            </div>
+            <p class="muted" id="surplus-explainer" style="margin:0;">When preventative nutrition and longitudinal care reduce acute utilization below the 62% clinical budget ceiling, net operating surplus distributes automatically across all three stakeholder classes.</p>
+
+            <div class="patronage-grid">
+              <div class="patronage-item">
+                <div class="kpi-label"><span>50% Class A (Patients)</span><span class="mono">DUES REBATE</span></div>
+                <div class="value" id="div-class-a" style="font-family:var(--font-headline); font-size:1.5rem; font-weight:600; margin:var(--space-xs) 0;">$0 / yr</div>
+                <div class="muted" id="div-effective-dues">Effective dues: $225.00/mo</div>
+              </div>
+              <div class="patronage-item gold">
+                <div class="kpi-label"><span>35% Class B &amp; C (Clinicians)</span><span class="mono">OUTCOME KPI</span></div>
+                <div class="value" id="div-class-bc" style="font-family:var(--font-headline); font-size:1.5rem; font-weight:600; margin:var(--space-xs) 0;">$0 / yr</div>
+                <div class="muted" id="div-per-md-bonus">+$0/yr per practicing MD</div>
+              </div>
+              <div class="patronage-item pine">
+                <div class="kpi-label"><span>15% Co-op Treasury</span><span class="mono">RETAINED</span></div>
+                <div class="value" id="div-retained" style="font-family:var(--font-headline); font-size:1.5rem; font-weight:600; margin:var(--space-xs) 0;">$0 / yr</div>
+                <div class="muted">Compounds emergency &amp; lab liquidity</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10-Year Projection Table -->
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Cycle</th>
+                  <th class="num">MD Indemnity Escrow</th>
+                  <th class="num">MD Retirement Overflow</th>
+                  <th class="num">Co-op Treasury</th>
+                  <th class="num">Health Corps Cumulative</th>
+                  <th class="num">Active Scholars</th>
+                  <th class="num">Cumul. Patient Rebates</th>
+                </tr>
+              </thead>
+              <tbody id="projection-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 4-PILLAR GUILD EXPLORER -->
+    <section id="sec-pillars" aria-labelledby="h-pillars">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">02 // GUILD ARCHITECTURE</span>
+          <span class="dossier-meta">FOUR-PILLAR DE-FINANCIALIZED MACRO-ENGINE</span>
+        </div>
+        <span class="dossier-meta">OSTROM NESTED SUBSIDIARITY</span>
+      </div>
+
+      <h2 class="section-title" id="h-pillars">4-Pillar Multi-Stakeholder Guild Matrix</h2>
+      <p class="prose">The cooperative guild model reorganizes the four baseline inputs of a regional economy&mdash;Healthcare, Food, Productive Enterprise, and Housing&mdash;giving independent practitioners and families corporate scale without surrendering ownership.</p>
+
+      <div class="tab-bar" role="tablist" aria-label="Guild Pillars" style="margin-top:var(--space-md);">
+        <button type="button" role="tab" aria-selected="true" class="btn btn-secondary btn-tab active" id="tab-matrix" onclick="selectPillar('matrix')">Side-by-Side Matrix</button>
+        <button type="button" role="tab" aria-selected="false" class="btn btn-secondary btn-tab" id="tab-health" onclick="selectPillar('health')">01. Healthcare Co-op</button>
+        <button type="button" role="tab" aria-selected="false" class="btn btn-secondary btn-tab" id="tab-agrarian" onclick="selectPillar('agrarian')">02. Agrarian Commons</button>
+        <button type="button" role="tab" aria-selected="false" class="btn btn-secondary btn-tab" id="tab-industrial" onclick="selectPillar('industrial')">03. Industrial Guilds</button>
+        <button type="button" role="tab" aria-selected="false" class="btn btn-secondary btn-tab" id="tab-housing" onclick="selectPillar('housing')">04. Housing Land Trusts</button>
+      </div>
+
+      <div id="pillar-content"></div>
+
+      <!-- Ostrom Nested Subsidiarity Scaling Interactive Strip -->
+      <div style="margin-top:var(--space-lg);">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:var(--space-sm); margin-bottom:var(--space-sm);">
+          <strong style="font-family:var(--font-headline); font-size:1.1rem;">Ostrom Nested Subsidiarity Scaling Layers</strong>
+          <span class="dossier-meta">CLICK A LAYER TO INSPECT ASSET OWNERSHIP</span>
+        </div>
+        <div class="subsidiarity-strip">
+          <button type="button" class="layer-card active" id="layer-btn-1" onclick="selectLayer(1)">
+            <div class="dossier-meta">LAYER 1 // NEIGHBORHOOD</div>
+            <div style="font-family:var(--font-headline); font-weight:600; font-size:1.15rem; margin:var(--space-xs) 0;">Local Municipal Guild (~1,000 Families)</div>
+            <div class="muted">Face-to-face governance, primary clinic, farm share pickup, local trade MSO.</div>
+          </button>
+          <button type="button" class="layer-card" id="layer-btn-2" onclick="selectLayer(2)">
+            <div class="dossier-meta">LAYER 2 // REGIONAL FEDERATION</div>
+            <div style="font-family:var(--font-headline); font-weight:600; font-size:1.15rem; margin:var(--space-xs) 0;">City-State Tier (10,000&ndash;20,000 Families)</div>
+            <div class="muted">Co-owned MRI/surgical centers, CNC fab labs, cold storage, captive reinsurance pool.</div>
+          </button>
+          <button type="button" class="layer-card" id="layer-btn-3" onclick="selectLayer(3)">
+            <div class="dossier-meta">LAYER 3 // GLOBAL COMMONS</div>
+            <div style="font-family:var(--font-headline); font-weight:600; font-size:1.15rem; margin:var(--space-xs) 0;">Open-Source Protocol Commons</div>
+            <div class="muted">Forkable legal overlays, Elixir BEAM nodes, clinical outcomes datasets, actuarial models.</div>
+          </button>
+        </div>
+        <div class="aside-box" id="layer-detail-box" style="margin-top:var(--space-sm);"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: OPEN-SOURCE LEGAL & SOFTWARE HUB -->
+    <section id="sec-hub" aria-labelledby="h-hub">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">03 // LEGAL &amp; SOFTWARE HUB</span>
+          <span class="dossier-meta">FORKABLE INFRASTRUCTURE &bull; MIT &amp; CC-BY-SA-4.0</span>
+        </div>
+        <span class="dossier-meta">US-NC &amp; EU-FR OVERLAYS</span>
+      </div>
+
+      <h2 class="section-title" id="h-hub">Configuration Parameters, Elixir Engine &amp; Cooperative Bylaws</h2>
+      <p class="prose">Inspect and export the declarative YAML configuration (dynamically synced with your simulator settings), the fault-tolerant <span class="mono">Coop.EconomicEngine</span> Elixir state machine, and the multi-stakeholder Subchapter T bylaws.</p>
+
+      <div class="tab-bar" role="tablist" aria-label="Repository Documents" style="margin-top:var(--space-md);">
+        <button type="button" role="tab" class="btn btn-secondary btn-tab active" id="doc-yaml" onclick="selectDoc('yaml')">coop-parameters.yaml (Live)</button>
+        <button type="button" role="tab" class="btn btn-secondary btn-tab" id="doc-elixir" onclick="selectDoc('elixir')">coop_economic_engine.ex</button>
+        <button type="button" role="tab" class="btn btn-secondary btn-tab" id="doc-bylaws" onclick="selectDoc('bylaws')">01-articles-and-bylaws.md</button>
+        <button type="button" role="tab" class="btn btn-secondary btn-tab" id="doc-jurisdiction" onclick="selectDoc('jurisdiction')">US-NC &amp; EU-FR Overlays</button>
+      </div>
+
+      <div class="hub-grid">
+        <div class="figure-card">
+          <div class="hub-toolbar">
+            <div>
+              <strong id="doc-title" style="font-family:var(--font-headline); font-size:1.05rem;">config/coop-parameters.yaml</strong>
+              <div class="muted" id="doc-desc">Single source of truth synced to your current simulator parameters.</div>
+            </div>
+            <div style="display:flex; gap:var(--space-xs); flex-wrap:wrap;">
+              <button type="button" class="btn btn-secondary btn-sm" onclick="copyCurrentDoc()">
+                <i data-lucide="copy" aria-hidden="true" style="width:14px;height:14px;"></i>
+                Copy
+              </button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="downloadCurrentDoc()">
+                <i data-lucide="download" aria-hidden="true" style="width:14px;height:14px;"></i>
+                Download File
+              </button>
+            </div>
+          </div>
+          <div class="status-msg" id="hub-status" aria-live="polite"></div>
+          <pre class="code-viewer" id="doc-code-viewer"></pre>
+        </div>
+
+        <!-- Interactive Legal & Governance Calculators -->
+        <div style="display:grid; gap:var(--space-md);">
+          <div class="figure-card">
+            <div class="dossier-meta" style="margin-bottom:var(--space-xs);">HEALTH CORPS CONTRACT (04-HEALTH-CORPS-CONTRACT.MD)</div>
+            <h3 class="chart-title" style="margin-bottom:var(--space-sm);">5-Year Vesting &amp; Early-Exit Clawback Simulator</h3>
+            <p class="muted" style="margin-top:0;">Scholars receive $65,000/yr debt-free, vesting 20%/yr into Class B/C co-ownership equity. Early departure converts unvested funds into a 10-yr, 6.0% simple-interest promissory note.</p>
+
+            <div class="control-group" style="margin-top:var(--space-sm);">
+              <label class="control-label" for="select-exit-year">Years of Service Completed Before Exit</label>
+              <select id="select-exit-year" onchange="updateClawback(this.value)">
+                <option value="0">0 Years Completed (Immediate Departure)</option>
+                <option value="1">1 Year Completed (20% Vested)</option>
+                <option value="2">2 Years Completed (40% Vested)</option>
+                <option value="3" selected>3 Years Completed (60% Vested)</option>
+                <option value="4">4 Years Completed (80% Vested)</option>
+                <option value="5">5 Years Completed (100% Debt Extinguished)</option>
+              </select>
+            </div>
+
+            <div class="control-group" style="margin-top:var(--space-sm);">
+              <label class="control-label" for="input-scholar-years">Sponsored Training Years ($65k/yr)</label>
+              <select id="input-scholar-years" onchange="updateClawbackYears(this.value)">
+                <option value="2">2 Years ($130,000 Principal)</option>
+                <option value="4" selected>4 Years ($260,000 Principal)</option>
+              </select>
+            </div>
+
+            <div class="aside-box" style="margin-top:var(--space-md); display:grid; gap:var(--space-xs);" id="clawback-output"></div>
+          </div>
+
+          <div class="figure-card">
+            <div class="dossier-meta" style="margin-bottom:var(--space-xs);">ARTICLE V // AUTOMATED ENFORCEMENT</div>
+            <h3 class="chart-title" style="margin-bottom:var(--space-sm);">3-Tier Malpractice &amp; Fraud Trigger Test</h3>
+            <p class="muted" style="margin-top:0;">Inspect how claims and misconduct resolve under the Elixir <span class="mono">enforce_fraud_trigger/2</span> and PLLC Ring-Fence.</p>
+            <div class="preset-row" style="margin-bottom:var(--space-sm);">
+              <button type="button" class="btn btn-secondary btn-sm active" id="tier-btn-clean" onclick="selectClaimScenario('clean')">$180k Negligence Claim</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="tier-btn-excess" onclick="selectClaimScenario('excess')">$850k Catastrophic Award</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="tier-btn-fraud" onclick="selectClaimScenario('fraud')">Felony / Gross Malice</button>
+            </div>
+            <div class="aside-box" id="tier-output"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: EXPERT PEER-REVIEW & HISTORICAL SAFEGUARDS -->
+    <section id="sec-peer-review" aria-labelledby="h-peer">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">04 // PEER-REVIEW FRAMEWORK</span>
+          <span class="dossier-meta">HISTORICAL FAILURE MODES &amp; INSTITUTIONAL SAFEGUARDS</span>
+        </div>
+        <span class="dossier-meta">BEITO &bull; MICHELS &bull; OSTROM &bull; STARR</span>
+      </div>
+
+      <h2 class="section-title" id="h-peer">Stress-Testing Against Historical Mutual-Aid Collapse</h2>
+      <p class="prose">Fraternal lodge practices and early health cooperatives collapsed due to regulatory capture, governance oligarchy, and insular risk pools&mdash;not flawed mutual-aid economics. Filter by peer-review discipline to inspect each architectural mitigation.</p>
+
+      <div class="filter-pills" style="margin-top:var(--space-md);">
+        <button type="button" class="btn btn-secondary btn-sm active" id="filter-all" onclick="filterSafeguards('all')">All Disciplines (6)</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="filter-governance" onclick="filterSafeguards('governance')">Governance &amp; Sociology</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="filter-legal" onclick="filterSafeguards('legal')">Law &amp; Licensing</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="filter-actuarial" onclick="filterSafeguards('actuarial')">Actuarial &amp; Risk</button>
+      </div>
+
+      <div class="safeguard-grid" id="safeguard-grid"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="source-footer">
+      <div>
+        <strong>Sources &amp; Grounding:</strong> Open Health Co-op Master Repository (coop-parameters.yaml, actuarial-model.py, legal/01&ndash;04, jurisdictions/us-nc &amp; eu-fr), Coop.EconomicEngine Elixir Spec, and historical institutional studies (Beito 2000; Michels 1911; Ostrom 1990; Starr 1982).
+      </div>
+      <div class="mono">DUAL LICENSE: CODE (MIT) &bull; TEMPLATES &amp; RESEARCH (CC-BY-SA-4.0)</div>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    // =========================================================================
+    // STATE & DEFAULTS
+    // =========================================================================
+    const BASELINE_STATE = {
+      families: 1000,
+      dues: 225,
+      mds: 4,
+      opsPct: 62,
+      yieldPct: 4.0,
+      claimShock: 0,
+      preset: `baseline`,
+      activePillar: `matrix`,
+      activeLayer: 1,
+      activeDoc: `yaml`,
+      exitYear: 3,
+      scholarYears: 4,
+      claimScenario: `clean`,
+      safeguardFilter: `all`
+    };
+
+    let appState = Object.assign({}, BASELINE_STATE);
+    let chartTrajectory = null;
+    let chartAllocation = null;
+    let latestProjectionRows = [];
+
+    const ALLOC = {
+      clinical: 0.62,
+      treasury: 0.14,
+      healthCorps: 0.12,
+      indemnity: 0.08,
+      excess: 0.04
+    };
+    const ESCROW_CAP = 250000;
+    const STIPEND_PER_SCHOLAR = 65000;
+
+    // =========================================================================
+    // FORMATTING & COLOR HELPERS
+    // =========================================================================
+    function getToken(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function fmtUSD(n) {
+      return `$` + Math.round(n).toLocaleString(`en-US`);
+    }
+
+    function fmtUSD2(n) {
+      return `$` + Number(n).toLocaleString(`en-US`, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    // =========================================================================
+    // PERSISTENCE (notebookAppApi)
+    // =========================================================================
+    async function persistState() {
+      const statusEl = document.getElementById(`persistence-status`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+          if (statusEl) statusEl.textContent = `STATE SAVED`;
+        } catch (err) {
+          if (statusEl) statusEl.textContent = `SESSION ACTIVE`;
+        }
+      }
+    }
+
+    async function loadPersistedState() {
+      const statusEl = document.getElementById(`persistence-status`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState = Object.assign({}, BASELINE_STATE, saved);
+            if (statusEl) statusEl.textContent = `SAVED STATE RESTORED`;
+          }
+        } catch (err) {
+          if (statusEl) statusEl.textContent = `SESSION ACTIVE`;
+        }
+      }
+    }
+
+    // =========================================================================
+    // 1. ECONOMIC SIMULATOR ENGINE
+    // =========================================================================
+    function computeSimulation() {
+      const families = Math.max(100, Number(appState.families) || 1000);
+      const dues = Math.max(50, Number(appState.dues) || 225);
+      const mds = Math.max(1, Number(appState.mds) || 4);
+      const opsPct = Math.max(30, Math.min(75, Number(appState.opsPct) || 62));
+      const r = Math.max(0, Number(appState.yieldPct) || 0) / 100;
+      const claimShock = Math.max(0, Number(appState.claimShock) || 0);
+
+      const grossRev = families * dues * 12;
+      const budgetClinical = grossRev * ALLOC.clinical;
+      const annualTreasuryBase = grossRev * ALLOC.treasury;
+      const annualHealthCorps = grossRev * ALLOC.healthCorps;
+      const annualIndemnityTotal = grossRev * ALLOC.indemnity;
+      const annualIndemnityPerMd = annualIndemnityTotal / mds;
+      const annualExcess = grossRev * ALLOC.excess;
+
+      const actualOpsCost = grossRev * (opsPct / 100);
+      const nonOpsAlloc = annualTreasuryBase + annualHealthCorps + annualIndemnityTotal + annualExcess;
+      const netSurplus = Math.max(grossRev - actualOpsCost - nonOpsAlloc, 0);
+
+      const patientRebateAnnual = netSurplus * 0.50;
+      const clinicianDividendAnnual = netSurplus * 0.35;
+      const retainedSurplusAnnual = netSurplus * 0.15;
+
+      const activeScholars = Math.floor(annualHealthCorps / STIPEND_PER_SCHOLAR);
+
+      let mdEscrow = 0;
+      let mdOverflow = 0;
+      let treasuryBal = 0;
+      let healthCorpsCumul = 0;
+      let patientRebatesCumul = 0;
+      let capHitYear = null;
+      const rows = [];
+
+      for (let yr = 1; yr <= 10; yr++) {
+        const claimThisYear = yr === 3 ? claimShock : 0;
+        mdEscrow = Math.max(0, mdEscrow * (1 + r) + annualIndemnityPerMd - claimThisYear);
+
+        if (mdEscrow >= ESCROW_CAP) {
+          const overflow = mdEscrow - ESCROW_CAP;
+          mdEscrow = ESCROW_CAP;
+          mdOverflow = mdOverflow * (1 + r) + overflow;
+          if (capHitYear === null) capHitYear = yr;
+        } else {
+          mdOverflow = mdOverflow * (1 + r);
+        }
+
+        treasuryBal = treasuryBal * (1 + r) + annualTreasuryBase + retainedSurplusAnnual;
+        healthCorpsCumul += annualHealthCorps;
+        patientRebatesCumul += patientRebateAnnual;
+
+        rows.push({
+          yr,
+          mdEscrow,
+          mdOverflow,
+          treasuryBal,
+          healthCorpsCumul,
+          activeScholars,
+          patientRebatesCumul,
+          claimThisYear
+        });
+      }
+
+      latestProjectionRows = rows;
+
+      return {
+        families, dues, mds, opsPct, r, claimShock,
+        grossRev, budgetClinical, annualTreasuryBase, annualHealthCorps,
+        annualIndemnityTotal, annualIndemnityPerMd, annualExcess,
+        actualOpsCost, netSurplus, patientRebateAnnual, clinicianDividendAnnual,
+        retainedSurplusAnnual, activeScholars, capHitYear, rows
+      };
+    }
+
+    function updateSimulatorUI() {
+      const sim = computeSimulation();
+      const yr10 = sim.rows[9];
+
+      // Sync input controls
+      const setVal = (id, val) => { const el = document.getElementById(id); if (el) el.value = val; };
+      const setTxt = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
+
+      setVal(`slider-families`, Math.min(5000, Math.max(250, sim.families)));
+      setVal(`input-families`, sim.families);
+      setTxt(`lbl-families`, sim.families.toLocaleString(`en-US`));
+
+      setVal(`slider-dues`, Math.min(450, Math.max(125, sim.dues)));
+      setVal(`input-dues`, sim.dues);
+      setTxt(`lbl-dues`, `$` + sim.dues);
+
+      setVal(`slider-mds`, Math.min(20, Math.max(1, sim.mds)));
+      setVal(`input-mds`, sim.mds);
+      setTxt(`lbl-mds`, sim.mds + ` MD` + (sim.mds > 1 ? `s` : ``));
+
+      setVal(`slider-ops-pct`, Math.min(62, Math.max(44, sim.opsPct)));
+      setVal(`input-ops-pct`, sim.opsPct);
+      setTxt(`lbl-ops-pct`, sim.opsPct + `%`);
+
+      setVal(`slider-yield`, Math.min(8, Math.max(0, appState.yieldPct)));
+      setVal(`input-yield`, appState.yieldPct);
+      setTxt(`lbl-yield`, Number(appState.yieldPct).toFixed(1) + `%`);
+
+      setVal(`slider-claim`, Math.min(250000, Math.max(0, sim.claimShock)));
+      setVal(`input-claim`, sim.claimShock);
+      setTxt(`lbl-claim`, fmtUSD(sim.claimShock));
+
+      // Preset button active states
+      const presetMap = {
+        baseline: `preset-baseline`,
+        preventative: `preset-preventative`,
+        shock: `preset-shock`,
+        regional: `preset-regional`
+      };
+      Object.keys(presetMap).forEach((k) => {
+        const b = document.getElementById(presetMap[k]);
+        if (b) b.classList.toggle(`active`, appState.preset === k);
+      });
+      setTxt(`sim-scenario-badge`, `SCENARIO: ` + String(appState.preset || `CUSTOM`).toUpperCase());
+
+      // Update KPIs
+      setTxt(`kpi-gross-rev`, fmtUSD(sim.grossRev));
+      setTxt(`kpi-gross-sub`, `${sim.families.toLocaleString(`en-US`)} families @ $${sim.dues}/mo`);
+
+      const totalMdYr10 = yr10.mdEscrow + yr10.mdOverflow;
+      setTxt(`kpi-md-total`, fmtUSD(totalMdYr10));
+      setTxt(`kpi-md-overflow`, fmtUSD(yr10.mdOverflow));
+
+      setTxt(`kpi-scholars`, `${sim.activeScholars} / yr`);
+      setTxt(`kpi-scholars-sub`, `${fmtUSD(yr10.healthCorpsCumul)} 10-yr debt-free tuition`);
+
+      setTxt(`kpi-treasury`, fmtUSD(yr10.treasuryBal));
+      setTxt(`kpi-rebate-sub`, `${fmtUSD(sim.patientRebateAnnual)}/yr patient dues rebate`);
+
+      setTxt(`cap-year-badge`, sim.capHitYear ? `CAP HIT: YR ${sim.capHitYear}` : `CAP NOT REACHED IN 10 YRS`);
+
+      // Subchapter T Patronage Panel
+      setTxt(`surplus-headline`, `Annual Net Surplus (S_net): ${fmtUSD(sim.netSurplus)}`);
+      const effectiveMonthly = Math.max(0, sim.dues - (sim.patientRebateAnnual / sim.families / 12));
+      setTxt(`div-class-a`, `${fmtUSD(sim.patientRebateAnnual)} / yr`);
+      setTxt(`div-effective-dues`, `Effective dues: $${effectiveMonthly.toFixed(2)}/mo`);
+      setTxt(`div-class-bc`, `${fmtUSD(sim.clinicianDividendAnnual)} / yr`);
+      setTxt(`div-per-md-bonus`, `+${fmtUSD(sim.clinicianDividendAnnual / sim.mds)}/yr per practicing MD`);
+      setTxt(`div-retained`, `${fmtUSD(sim.retainedSurplusAnnual)} / yr`);
+
+      // Table
+      const tbody = document.getElementById(`projection-tbody`);
+      if (tbody) {
+        tbody.innerHTML = sim.rows.map((row) => {
+          const isCapYear = sim.capHitYear === row.yr;
+          const isShockYear = row.claimThisYear > 0;
+          let badge = ``;
+          if (isCapYear) badge += ` <span class="tag">Cap Hit</span>`;
+          if (isShockYear) badge += ` <span class="tag tag-error">-${fmtUSD(row.claimThisYear)} Claim</span>`;
+          return `
+            <tr class="${isCapYear ? `milestone-row` : ``}">
+              <td><strong>Yr ${row.yr}</strong>${badge}</td>
+              <td class="num">${fmtUSD2(row.mdEscrow)}</td>
+              <td class="num">${fmtUSD2(row.mdOverflow)}</td>
+              <td class="num">${fmtUSD2(row.treasuryBal)}</td>
+              <td class="num">${fmtUSD(row.healthCorpsCumul)}</td>
+              <td class="num">${row.activeScholars} scholars</td>
+              <td class="num">${fmtUSD(row.patientRebatesCumul)}</td>
+            </tr>
+          `;
+        }).join(``);
+      }
+
+      renderCharts(sim);
+      if (appState.activeDoc === `yaml`) renderDocViewer();
+    }
+
+    function renderCharts(sim) {
+      if (typeof Chart === `undefined`) return;
+
+      const c1 = getToken(`--data-1`);
+      const c2 = getToken(`--data-2`);
+      const c3 = getToken(`--data-3`);
+      const c4 = getToken(`--data-4`);
+      const cCtx = getToken(`--data-context`);
+      const gridCol = getToken(`--outline-variant`);
+      const inkCol = getToken(`--on-surface-variant`);
+
+      const labels = sim.rows.map((r) => `Yr ` + r.yr);
+
+      const trajEl = document.getElementById(`chart-trajectory`);
+      if (trajEl) {
+        if (chartTrajectory) chartTrajectory.destroy();
+        chartTrajectory = new Chart(trajEl.getContext(`2d`), {
+          type: `line`,
+          data: {
+            labels,
+            datasets: [
+              {
+                label: `Co-op Treasury ($)`,
+                data: sim.rows.map((r) => Math.round(r.treasuryBal)),
+                borderColor: c1,
+                backgroundColor: c1,
+                borderWidth: 2.5,
+                tension: 0.2,
+                pointRadius: 3
+              },
+              {
+                label: `MD Retirement Overflow ($)`,
+                data: sim.rows.map((r) => Math.round(r.mdOverflow)),
+                borderColor: c2,
+                backgroundColor: c2,
+                borderWidth: 2.5,
+                tension: 0.2,
+                pointRadius: 3
+              },
+              {
+                label: `MD Indemnity Escrow (Capped $250k)`,
+                data: sim.rows.map((r) => Math.round(r.mdEscrow)),
+                borderColor: c3,
+                backgroundColor: c3,
+                borderWidth: 2,
+                borderDash: [5, 4],
+                tension: 0.1,
+                pointRadius: 2.5
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: `index`, intersect: false },
+            plugins: {
+              legend: { position: `bottom`, labels: { boxWidth: 12, color: inkCol } },
+              tooltip: {
+                callbacks: {
+                  label: (ctx) => `${ctx.dataset.label}: ${fmtUSD(ctx.parsed.y)}`
+                }
+              }
+            },
+            scales: {
+              x: { grid: { display: false }, ticks: { color: inkCol } },
+              y: {
+                grid: { color: gridCol },
+                ticks: {
+                  color: inkCol,
+                  callback: (v) => v >= 1000000 ? `$` + (v / 1000000).toFixed(1) + `M` : `$` + Math.round(v / 1000) + `k`
+                }
+              }
+            }
+          }
+        });
+      }
+
+      const allocEl = document.getElementById(`chart-allocation`);
+      if (allocEl) {
+        if (chartAllocation) chartAllocation.destroy();
+        chartAllocation = new Chart(allocEl.getContext(`2d`), {
+          type: `doughnut`,
+          data: {
+            labels: [
+              `Clinical & Research Ops (62%)`,
+              `Equipment & Treasury (14%)`,
+              `Health Corps Trust (12%)`,
+              `MD Indemnity Escrow (8%)`,
+              `Captive Excess Umbrella (4%)`
+            ],
+            datasets: [{
+              data: [
+                sim.budgetClinical,
+                sim.annualTreasuryBase,
+                sim.annualHealthCorps,
+                sim.annualIndemnityTotal,
+                sim.annualExcess
+              ],
+              backgroundColor: [c1, c3, c2, c4, cCtx],
+              borderWidth: 2,
+              borderColor: getToken(`--surface-container-low`)
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            cutout: `58%`,
+            plugins: {
+              legend: { position: `bottom`, labels: { boxWidth: 12, color: inkCol, padding: 10 } },
+              tooltip: {
+                callbacks: {
+                  label: (ctx) => `${ctx.label}: ${fmtUSD(ctx.parsed)}/yr`
+                }
+              }
+            }
+          }
+        });
+      }
+    }
+
+    // Dedicated Dual Input Sync Handlers
+    function syncFamiliesFromSlider(val) {
+      appState.families = Number(val);
+      appState.preset = `custom`;
+      updateSimulatorUI();
+      persistState();
+    }
+    function syncFamiliesFromInput(val) {
+      const n = Number(val);
+      if (!isNaN(n) && n >= 100) {
+        appState.families = n;
+        appState.preset = `custom`;
+        updateSimulatorUI();
+        persistState();
+      }
+    }
+    function syncDuesFromSlider(val) {
+      appState.dues = Number(val);
+      appState.preset = `custom`;
+      updateSimulatorUI();
+      persistState();
+    }
+    function syncDuesFromInput(val) {
+      const n = Number(val);
+      if (!isNaN(n) && n >= 50) {
+        appState.dues = n;
+        appState.preset = `custom`;
+        updateSimulatorUI();
+        persistState();
+      }
+    }
+    function syncMdsFromSlider(val) {
+      appState.mds = Number(val);
+      appState.preset = `custom`;
+      updateSimulatorUI();
+      persistState();
+    }
+    function syncMdsFromInput(val) {
+      const n = Number(val);
+      if (!isNaN(n) && n >= 1) {
+        appState.mds = n;
+        appState.preset = `custom`;
+        updateSimulatorUI();
+        persistState();
+      }
+    }
+    function syncOpsFromSlider(val) {
+      appState.opsPct = Number(val);
+      appState.preset = `custom`;
+      updateSimulatorUI();
+      persistState();
+    }
+    function syncOpsFromInput(val) {
+      const n = Number(val);
+      if (!isNaN(n) && n >= 30 && n <= 75) {
+        appState.opsPct = n;
+        appState.preset = `custom`;
+        updateSimulatorUI();
+        persistState();
+      }
+    }
+    function syncYieldFromSlider(val) {
+      appState.yieldPct = Number(val);
+      appState.preset = `custom`;
+      updateSimulatorUI();
+      persistState();
+    }
+    function syncYieldFromInput(val) {
+      const n = Number(val);
+      if (!isNaN(n) && n >= 0) {
+        appState.yieldPct = n;
+        appState.preset = `custom`;
+        updateSimulatorUI();
+        persistState();
+      }
+    }
+    function syncClaimFromSlider(val) {
+      appState.claimShock = Number(val);
+      appState.preset = `custom`;
+      updateSimulatorUI();
+      persistState();
+    }
+    function syncClaimFromInput(val) {
+      const n = Number(val);
+      if (!isNaN(n) && n >= 0) {
+        appState.claimShock = n;
+        appState.preset = `custom`;
+        updateSimulatorUI();
+        persistState();
+      }
+    }
+
+    function applyPreset(name) {
+      if (name === `baseline`) {
+        Object.assign(appState, { families: 1000, dues: 225, mds: 4, opsPct: 62, yieldPct: 4.0, claimShock: 0, preset: `baseline` });
+      } else if (name === `preventative`) {
+        Object.assign(appState, { families: 1000, dues: 225, mds: 4, opsPct: 54, yieldPct: 4.0, claimShock: 0, preset: `preventative` });
+      } else if (name === `shock`) {
+        Object.assign(appState, { families: 1000, dues: 225, mds: 4, opsPct: 58, yieldPct: 4.0, claimShock: 150000, preset: `shock` });
+      } else if (name === `regional`) {
+        Object.assign(appState, { families: 2500, dues: 225, mds: 10, opsPct: 54, yieldPct: 4.5, claimShock: 0, preset: `regional` });
+      }
+      updateSimulatorUI();
+      persistState();
+    }
+
+    function resetExplorerState(btn) {
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Confirm Reset?`;
+        setTimeout(() => {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.innerHTML = `<i data-lucide="rotate-ccw" aria-hidden="true" style="width:16px;height:16px;"></i> Reset Baseline`;
+            if (window.lucide) lucide.createIcons();
+          }
+        }, 3500);
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.innerHTML = `<i data-lucide="rotate-ccw" aria-hidden="true" style="width:16px;height:16px;"></i> Reset Baseline`;
+        if (window.lucide) lucide.createIcons();
+      }
+      appState = Object.assign({}, BASELINE_STATE);
+      updateSimulatorUI();
+      selectPillar(appState.activePillar);
+      selectLayer(appState.activeLayer);
+      selectDoc(appState.activeDoc);
+      updateClawback(appState.exitYear);
+      selectClaimScenario(appState.claimScenario);
+      filterSafeguards(appState.safeguardFilter);
+      persistState();
+    }
+
+    function exportSimulationCSV() {
+      const headers = [`Year`, `MD_Indemnity_Escrow_USD`, `MD_Retirement_Overflow_USD`, `Coop_Treasury_USD`, `Health_Corps_Cumulative_USD`, `Active_Scholars`, `Cumulative_Patient_Rebates_USD`];
+      const lines = [headers.join(`,`)];
+      latestProjectionRows.forEach((r) => {
+        lines.push([
+          r.yr,
+          r.mdEscrow.toFixed(2),
+          r.mdOverflow.toFixed(2),
+          r.treasuryBal.toFixed(2),
+          r.healthCorpsCumul.toFixed(2),
+          r.activeScholars,
+          r.patientRebatesCumul.toFixed(2)
+        ].join(`,`));
+      });
+      triggerSafeDownload(lines.join(`\n`), `text/csv`, `open-health-coop-10yr-projection.csv`);
+    }
+
+    // =========================================================================
+    // 2. 4-PILLAR GUILD EXPLORER
+    // =========================================================================
+    const PILLARS = {
+      health: {
+        name: `Healthcare Co-op (DPC & Risk Pool)`,
+        badge: `PILLAR 01`,
+        revenue: `Flat Direct Primary Care (DPC) family retainer ($225/mo = $2,700/yr; $2.7M/yr at 1,000 families). Exempt from commercial insurance underwriting via 30-day pro-rata cancellation safe harbors.`,
+        reserves: `8% of revenue funds individual MD Indemnity Capital Accounts ($54k/MD/yr). Once capped at $250,000 (Year 5), ongoing allocations overflow into personal retirement equity. 4% buys wholesale $250k–$2M excess coverage.`,
+        education: `12% of revenue ($324k/yr) funds the Health Corps Education Trust: $65,000/yr stipends for 5 simultaneous MD, RDN, and clinical research scholars, vesting 20%/yr over 5 local service years.`,
+        governance: `9-seat tricameral board (4 Class A Patients, 3 Class B Practitioners, 2 Class C Researchers). Independent clinician PLLCs contract with the non-clinical Co-op MSO to satisfy CPOM statutes.`
+      },
+      agrarian: {
+        name: `Agrarian Commons (Farm-Share & Soil Trust)`,
+        badge: `PILLAR 02`,
+        revenue: `Consumer families pay a predictable monthly farm-share retainer, eliminating retail middleman markups and providing local growers with guaranteed baseline income regardless of spot market swings.`,
+        reserves: `Dedicated weather, crop-failure, and soil-restoration capital reserves replace high-interest commercial operating loans, pairing local contingency buffers with regional Layer 2 federation risk pooling.`,
+        education: `10–12% Education Trust allocation sponsors young agronomists, regenerative soil scientists, and farm apprentices debt-free in exchange for 5-year regional stewardship and Class B equity vesting.`,
+        governance: `Multi-stakeholder board linking household consumers, independent family farms, and agricultural researchers. Regional Layer 2 federations jointly co-own cold storage, grain mills, and processing hubs.`
+      },
+      industrial: {
+        name: `Industrial & Craft Guilds (Shared MSO & Tooling)`,
+        badge: `PILLAR 03`,
+        revenue: `Independent artisans, machinists, and sole proprietors retain 100% ownership of client revenue while paying a mutualized guild MSO fee—cutting 20–30% administrative, tax, HR, and legal overhead.`,
+        reserves: `8% of guild throughput funds individual product/trade liability retention accounts (capped at $250k) that overflow into artisan retirement equity, rewarding quality craftsmanship and zero-defect safety.`,
+        education: `Vocational & precision manufacturing apprenticeships funded debt-free out of the Education Trust; graduates vest 20%/yr into Class B workshop co-ownership over a 5-year local service commitment.`,
+        governance: `Independent trade workshops contract with a non-manufacturing MSO for back-office compliance. Ostrom Layer 2 federations co-own CNC lathes, commercial kitchens, and heavy tooling without personal debt.`
+      },
+      housing: {
+        name: `Housing Commons (CLT & Limited-Equity Co-op)`,
+        badge: `PILLAR 04`,
+        revenue: `Residents pay predictable monthly housing co-op dues and ground-lease fees tied to local maintenance and debt service rather than speculative real-estate appreciation.`,
+        reserves: `Permanent capital replacement and stewardship reserves protect residential structures against maintenance shocks and insulate member households from predatory refinancing.`,
+        education: `Stewardship & building-trades fellowships train local carpenters, electricians, and co-op housing managers debt-free with 5-year equity vesting in regional guild maintenance workshops.`,
+        governance: `Dual-tier Commons: a non-profit Community Land Trust (CLT) holds underlying land title permanently off the speculative market, while residents govern structures democratically as Limited-Equity Housing Cooperatives (LEHCs).`
+      }
+    };
+
+    function selectPillar(key) {
+      appState.activePillar = key;
+      const tabs = [`matrix`, `health`, `agrarian`, `industrial`, `housing`];
+      tabs.forEach((t) => {
+        const el = document.getElementById(`tab-` + t);
+        if (el) {
+          el.classList.toggle(`active`, t === key);
+          el.setAttribute(`aria-selected`, t === key ? `true` : `false`);
+        }
+      });
+
+      const container = document.getElementById(`pillar-content`);
+      if (!container) return;
+
+      if (key === `matrix`) {
+        const order = [`health`, `agrarian`, `industrial`, `housing`];
+        container.innerHTML = `
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="min-width:150px;">Dimension</th>
+                  ${order.map((k) => `<th style="min-width:210px;">${PILLARS[k].name}</th>`).join(``)}
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Revenue Model</strong></td>
+                  ${order.map((k) => `<td>${PILLARS[k].revenue}</td>`).join(``)}
+                </tr>
+                <tr>
+                  <td><strong>Risk Reserves &amp; Self-Insurance</strong></td>
+                  ${order.map((k) => `<td>${PILLARS[k].reserves}</td>`).join(``)}
+                </tr>
+                <tr>
+                  <td><strong>Education &amp; Talent Trust</strong></td>
+                  ${order.map((k) => `<td>${PILLARS[k].education}</td>`).join(``)}
+                </tr>
+                <tr>
+                  <td><strong>Governance &amp; Legal Shield</strong></td>
+                  ${order.map((k) => `<td>${PILLARS[k].governance}</td>`).join(``)}
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `;
+      } else {
+        const p = PILLARS[key];
+        container.innerHTML = `
+          <div class="pillar-detail-grid">
+            <div class="pillar-card">
+              <div class="pillar-card-head">
+                <strong>Revenue &amp; Retainer Mechanics</strong>
+                <span class="tag tag-secondary">${p.badge}</span>
+              </div>
+              <p style="margin:0;">${p.revenue}</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-card-head">
+                <strong>Risk Reserves &amp; Wealth Overflow</strong>
+                <span class="tag">SUBCHAPTER T</span>
+              </div>
+              <p style="margin:0;">${p.reserves}</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-card-head">
+                <strong>Debt-Free Talent &amp; Vesting</strong>
+                <span class="tag tag-positive">5-YR VESTING</span>
+              </div>
+              <p style="margin:0;">${p.education}</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-card-head">
+                <strong>Governance &amp; Legal Partitioning</strong>
+                <span class="tag">MSO SHIELD</span>
+              </div>
+              <p style="margin:0;">${p.governance}</p>
+            </div>
+          </div>
+        `;
+      }
+      persistState();
+    }
+
+    const LAYERS = {
+      1: {
+        title: `Layer 1: Neighborhood / Municipal Co-op (~1,000 Families)`,
+        body: `High-trust, face-to-face community assembly electing the 9-seat tricameral board. Directly operates primary care clinics, clinical nutrition coaching, local farm-share distribution, and independent sole-proprietor MSO services without bureaucratic distance.`
+      },
+      2: {
+        title: `Layer 2: Regional Federation ("City-State" Tier, 10–20 Co-ops / 10,000–20,000 Families)`,
+        body: `Multiple autonomous Layer 1 guilds form a secondary federation to co-own capital-intensive assets no single neighborhood can afford alone: outpatient surgical suites, MRI/CT/DEXA imaging, compounding pharmacies, CNC fabrication labs, commercial cold storage, local open-source AI BEAM nodes, and a shared Captive Reinsurance Pool.`
+      },
+      3: {
+        title: `Layer 3: Global Open-Source Commons`,
+        body: `Non-proprietary global exchange of declarative YAML schemas, Elixir economic state engines, Subchapter T and SCIC legal templates, and anonymized preventative health protocols—allowing any community to fork and deploy locally without centralized corporate control.`
+      }
+    };
+
+    function selectLayer(num) {
+      appState.activeLayer = num;
+      [1, 2, 3].forEach((n) => {
+        const b = document.getElementById(`layer-btn-` + n);
+        if (b) b.classList.toggle(`active`, n === num);
+      });
+      const box = document.getElementById(`layer-detail-box`);
+      if (box && LAYERS[num]) {
+        box.innerHTML = `<strong>${LAYERS[num].title}</strong><p class="muted" style="margin:var(--space-xs) 0 0 0;">${LAYERS[num].body}</p>`;
+      }
+      persistState();
+    }
+
+    // =========================================================================
+    // 3. LEGAL & SOFTWARE HUB
+    // =========================================================================
+    function generateDynamicYaml() {
+      const sim = computeSimulation();
+      return `# Open Health Co-op - Master Declarative Configuration
+coop_identity:
+  name: "Community Health Cooperative"
+  jurisdiction: "US-NC"
+  entity_type: "Multi-Stakeholder Cooperative + MSO"
+
+membership_economics:
+  target_member_families: ${sim.families}
+  monthly_dues_per_family_usd: ${sim.dues}
+  annual_gross_revenue_usd: ${Math.round(sim.grossRev)}
+
+allocation_percentages:
+  clinical_operations_and_salaries: 0.62
+  physician_indemnity_accounts: 0.08
+  captive_excess_insurance: 0.04
+  health_corps_education_trust: 0.12
+  equipment_and_reserve_treasury: 0.14
+
+staffing_baseline:
+  physicians_count: ${sim.mds}
+  physician_annual_comp_usd: 260000
+  nutritionists_count: 2
+  nutritionist_annual_comp_usd: 95000
+  researchers_count: 1
+  researcher_annual_comp_usd: 110000
+  nurses_care_coordinators_count: 3
+  nurse_annual_comp_usd: 75000
+
+malpractice_ring_fence:
+  individual_capital_account_cap_usd: 250000
+  group_excess_coverage_per_claim_usd: 2000000
+  annual_reserve_yield_rate: ${(sim.r).toFixed(3)}
+  arbitration_forum: "Private Medical-Legal Panel"
+  criminal_forfeiture_trigger: "Immediate expulsion and 100% equity forfeiture"
+
+health_corps_sponsorship:
+  max_annual_tuition_and_stipend_usd: 65000
+  active_scholars_funded: ${sim.activeScholars}
+  service_commitment_years: 5
+  annual_vesting_forgiveness_rate: 0.20
+  clawback_interest_rate: 0.06
+  clawback_amortization_years: 10`;
+    }
+
+    const STATIC_DOCS = {
+      elixir: {
+        filename: `coop_economic_engine.ex`,
+        title: `lib/coop_economic_engine.ex`,
+        desc: `Functional Elixir state machine modeling Ray Dalio's rule-based flows, cap overflow, and fraud triggers.`,
+        content: `defmodule Coop.EconomicEngine do
+  @moduledoc """
+  Open Health Co-op Rule-Based Economic Machine.
+  Implements Ray Dalio's transaction-based framework and Subchapter T
+  cooperative patronage mechanics in pure, fault-tolerant Elixir.
+  """
+
+  defstruct [
+    member_families: 1000,
+    monthly_dues: 225.0,
+    allocation_vector: %{
+      clinical_ops: 0.62,
+      treasury_reserve: 0.14,
+      health_corps: 0.12,
+      indemnity_escrow: 0.08,
+      excess_insurance: 0.04
+    },
+    escrow_cap: 250_000.0,
+    annual_yield_rate: 0.04,
+    physicians: %{},
+    scholars: %{},
+    treasury_balance: 0.0,
+    health_corps_balance: 0.0,
+    cumulative_patient_rebates: 0.0,
+    year: 0
+  ]
+
+  def step_year(state, opts \\\\ []) do
+    claims = Keyword.get(opts, :claims, %{})
+    actual_operating_costs = Keyword.get(opts, :operating_costs, nil)
+
+    gross_revenue = state.member_families * state.monthly_dues * 12.0
+    allocations = calculate_allocations(gross_revenue, state.allocation_vector)
+
+    num_mds = max(map_size(state.physicians), 1)
+    annual_md_allocation = allocations.indemnity_escrow / num_mds
+
+    updated_physicians =
+      state.physicians
+      |> Enum.map(fn {id, md_acc} ->
+        claim_amount = Map.get(claims, id, 0.0)
+        updated = update_physician_account(md_acc, annual_md_allocation, claim_amount, state.escrow_cap, state.annual_yield_rate)
+        {id, updated}
+      end)
+      |> Enum.into(%{})
+
+    ops_cost = actual_operating_costs || allocations.clinical_ops
+    non_ops = allocations.treasury_reserve + allocations.health_corps + allocations.indemnity_escrow + allocations.excess_insurance
+    net_surplus = max(gross_revenue - ops_cost - non_ops, 0.0)
+
+    %{
+      state |
+      physicians: updated_physicians,
+      health_corps_balance: state.health_corps_balance + allocations.health_corps,
+      treasury_balance: state.treasury_balance + allocations.treasury_reserve + (net_surplus * 0.15),
+      cumulative_patient_rebates: state.cumulative_patient_rebates + (net_surplus * 0.50),
+      year: state.year + 1
+    }
+  end
+
+  def enforce_fraud_trigger(state, physician_id) do
+    case Map.pop(state.physicians, physician_id) do
+      {nil, _} -> state
+      {bad_actor, remaining_mds} ->
+        seized_capital = bad_actor.escrow_balance + bad_actor.retirement_equity
+        %{
+          state |
+          physicians: remaining_mds,
+          treasury_balance: state.treasury_balance + seized_capital
+        }
+    end
+  end
+end`
+      },
+      bylaws: {
+        filename: `01-articles-and-bylaws.md`,
+        title: `legal/01-articles-and-bylaws.md`,
+        desc: `Multi-stakeholder governance template (CC-BY-SA-4.0) partitioning MSO assets from clinical PLLC liability.`,
+        content: `# Multi-Stakeholder Cooperative Articles & Bylaws (Template)
+
+## Article I — Purpose & Entity Partitioning
+1. Non-Clinical Management Services Organization (MSO) Boundary:
+   The Cooperative operates strictly as an MSO providing facilities, diagnostics,
+   administrative infrastructure, and research coordination to independent
+   Professional LLCs (PLLCs) owned by licensed clinicians.
+
+## Article II — Multi-Stakeholder Membership Classes
+- Class A — Consumer Members (Patients & Families)
+- Class B — Practitioner Members (Physician PLLCs, Nutritionists, Clinicians)
+- Class C — Research & Stewardship Members (Clinical Outcomes Analysts, Scholars)
+
+## Article III — Board Governance & Anti-Oligarchy Safeguards
+1. Nine (9) Board Seats elected via one-member, one-vote within each class:
+   - 4 seats elected by Class A (Consumers)
+   - 3 seats elected by Class B (Practitioners)
+   - 2 seats elected by Class C (Researchers & Scholars)
+2. Staggered 2-year terms; maximum 3 consecutive terms; quarterly open ledgers.
+
+## Article IV — Subchapter T Patronage Dividends (26 U.S.C. §§ 1381–1388)
+- 50% returned or credited to Class A Members (patient dues rebates)
+- 35% distributed to Class B & C Members (service hours & preventative KPIs)
+- 15% retained in unallocated Cooperative treasury reserves
+
+## Article V — Automatic Expulsion & Equity Forfeiture
+Criminal acts, intentional fraud, or gross willful misconduct trigger
+automatic termination of membership and 100% forfeiture of voting rights,
+indemnity balances, and vested patronage equity back to Treasury/restitution.`
+      },
+      jurisdiction: {
+        filename: `jurisdictional-overlays.md`,
+        title: `jurisdictions/us-nc & eu-fr`,
+        desc: `Forkable statutory safe-harbor overlays for North Carolina (US-NC) and France/EU (SCIC).`,
+        content: `# Jurisdictional Overlays Summary
+
+## 1. North Carolina Overlay (US-NC)
+- Co-op Statute: N.C. Gen. Stat. Chapter 54, Subchapter IV (Cooperative Associations)
+- Practitioner Entity: Professional LLC (PLLC) under N.C.G.S. Chapter 55B
+- Tax Classification: IRS Subchapter T (26 U.S.C. §§ 1381–1388)
+- DPC Insurance Safe Harbor (N.C.G.S. § 58-1-10): Non-insurance routine care
+  retainers with 30-day termination notice and pro-rata refund.
+- Enforceable Arbitration (N.C.G.S. § 90-21.60 & King v. Bryant, 369 N.C. 451):
+  Standalone plain-language addendum at enrollment, explicit right to counsel,
+  emergency care carve-out, and 30-day post-signing revocation window.
+
+## 2. European / French Overlay (EU-FR)
+- Multi-Stakeholder Wrapper: SCIC (Société Coopérative d'Intérêt Collectif,
+  Law of 17 July 2001) or SCE (Societas Cooperativa Europaea).
+- Integration: Preventative Maison de Santé Pluriprofessionnelle (MSP) paired
+  with cooperative Mutuelle alongside Assurance Maladie.
+- Bourses de Santé Coopérative: Funds scholars from underserved communes
+  (déserts médicaux) with 5-year post-training local commitment.
+- GDPR Sovereignty: Explicit, revocable cryptographic consent (Articles 6 & 9).`
+      }
+    };
+
+    function getCurrentDocPayload() {
+      if (appState.activeDoc === `yaml`) {
+        return {
+          filename: `coop-parameters.yaml`,
+          title: `config/coop-parameters.yaml`,
+          desc: `Single source of truth synced to your current simulator parameters.`,
+          content: generateDynamicYaml(),
+          mime: `text/plain`
+        };
+      }
+      const d = STATIC_DOCS[appState.activeDoc] || STATIC_DOCS.elixir;
+      return Object.assign({ mime: `text/plain` }, d);
+    }
+
+    function selectDoc(docKey) {
+      appState.activeDoc = docKey;
+      [`yaml`, `elixir`, `bylaws`, `jurisdiction`].forEach((k) => {
+        const b = document.getElementById(`doc-` + k);
+        if (b) b.classList.toggle(`active`, k === docKey);
+      });
+      renderDocViewer();
+      persistState();
+    }
+
+    function renderDocViewer() {
+      const payload = getCurrentDocPayload();
+      const tEl = document.getElementById(`doc-title`);
+      const dEl = document.getElementById(`doc-desc`);
+      const cEl = document.getElementById(`doc-code-viewer`);
+      if (tEl) tEl.textContent = payload.title;
+      if (dEl) dEl.textContent = payload.desc;
+      if (cEl) cEl.textContent = payload.content;
+    }
+
+    function copyCurrentDoc() {
+      const payload = getCurrentDocPayload();
+      const statusEl = document.getElementById(`hub-status`);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(payload.content).then(() => {
+          if (statusEl) statusEl.textContent = `Copied ${payload.filename} to clipboard.`;
+        }).catch(() => {
+          if (statusEl) statusEl.textContent = `Clipboard restricted; use Download File instead.`;
+        });
+      } else if (statusEl) {
+        statusEl.textContent = `Use Download File to save ${payload.filename}.`;
+      }
+    }
+
+    function downloadCurrentDoc() {
+      const payload = getCurrentDocPayload();
+      triggerSafeDownload(payload.content, payload.mime, payload.filename);
+      const statusEl = document.getElementById(`hub-status`);
+      if (statusEl) statusEl.textContent = `Downloaded ${payload.filename}.`;
+    }
+
+    function triggerSafeDownload(content, contentType, filename) {
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content,
+          contentType,
+          encoding: `UTF-8`,
+          filename
+        });
+        return;
+      }
+      const blob = new Blob([content], { type: contentType });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement(`a`);
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function updateClawback(exitYrVal) {
+      appState.exitYear = Number(exitYrVal);
+      const sel = document.getElementById(`select-exit-year`);
+      if (sel) sel.value = String(appState.exitYear);
+      renderClawback();
+      persistState();
+    }
+
+    function updateClawbackYears(sponsorYrVal) {
+      appState.scholarYears = Number(sponsorYrVal);
+      const sel = document.getElementById(`input-scholar-years`);
+      if (sel) sel.value = String(appState.scholarYears);
+      renderClawback();
+      persistState();
+    }
+
+    function renderClawback() {
+      const exitY = Number(appState.exitYear);
+      const sponsorY = Number(appState.scholarYears) || 4;
+      const principal = sponsorY * 65000;
+      const vestedPct = Math.min(1, exitY * 0.20);
+      const forgiven = principal * vestedPct;
+      const unvested = principal - forgiven;
+      const totalClawback = unvested * (1 + 0.06 * 10);
+      const monthlyPayment = totalClawback / 120;
+
+      const out = document.getElementById(`clawback-output`);
+      if (!out) return;
+      out.innerHTML = `
+        <div style="display:flex; justify-content:space-between;">
+          <span>Total Principal Disbursed:</span>
+          <strong class="mono">${fmtUSD(principal)}</strong>
+        </div>
+        <div style="display:flex; justify-content:space-between;">
+          <span>Vested Class B/C Equity (${Math.round(vestedPct * 100)}%):</span>
+          <strong class="mono" style="color:var(--positive);">${fmtUSD(forgiven)}</strong>
+        </div>
+        <div style="display:flex; justify-content:space-between;">
+          <span>Unvested Principal Converted:</span>
+          <strong class="mono">${fmtUSD(unvested)}</strong>
+        </div>
+        <div style="display:flex; justify-content:space-between; border-top:1px solid var(--outline-variant); padding-top:var(--space-xs);">
+          <span>10-Yr Revolving Trust Note (6% Simple):</span>
+          <strong class="mono" style="color:var(--secondary);">${fmtUSD(totalClawback)} (${fmtUSD2(monthlyPayment)}/mo)</strong>
+        </div>
+      `;
+    }
+
+    const CLAIM_SCENARIOS = {
+      clean: {
+        title: `Tier 1 Satisfaction: Individual Physician Indemnity Escrow`,
+        detail: `Arbitration award of $180,000 is paid directly from the treating MD's Individual Indemnity Capital Account ($250k cap). Co-op clinic assets, equipment, fellow MDs, and Tier 3 excess insurance remain completely untouched.`
+      },
+      excess: {
+        title: `Tiers 1 → 2 → 3 Waterfall: Catastrophic Award ($850,000)`,
+        detail: `First $250,000 draws from the MD's Individual Indemnity Account; next tranche redeems the MD's vested Class B patronage equity at book value; remaining balance up to $2,000,000 is covered by the Co-op's wholesale Captive Excess Umbrella.`
+      },
+      fraud: {
+        title: `Zero-Tolerance Trigger: enforce_fraud_trigger/2`,
+        detail: `Upon felony, intentional fraud, or gross willful malice: Membership terminates automatically, Tier 3 excess coverage is voided as to the bad actor, and 100% of their escrow and vested equity is forfeited for victim restitution and Co-op Treasury recovery.`
+      }
+    };
+
+    function selectClaimScenario(key) {
+      appState.claimScenario = key;
+      [`clean`, `excess`, `fraud`].forEach((k) => {
+        const b = document.getElementById(`tier-btn-` + k);
+        if (b) b.classList.toggle(`active`, k === key);
+      });
+      const out = document.getElementById(`tier-output`);
+      const s = CLAIM_SCENARIOS[key];
+      if (out && s) {
+        out.innerHTML = `<strong>${s.title}</strong><p class="muted" style="margin:var(--space-xs) 0 0 0;">${s.detail}</p>`;
+      }
+      persistState();
+    }
+
+    // =========================================================================
+    // 4. EXPERT PEER-REVIEW & HISTORICAL SAFEGUARDS
+    // =========================================================================
+    const SAFEGUARDS = [
+      {
+        id: `oligarchy`,
+        category: `governance`,
+        tag: `GOVERNANCE & SOCIOLOGY`,
+        failure: `Iron Law of Oligarchy & Administrative Drift`,
+        citation: `Robert Michels (1911) — Political Parties`,
+        historical: `Member meeting fatigue allowed small insider cliques to capture cooperative boards, manipulate discretionary ledgers, and convert mutual societies into self-serving bureaucracies.`,
+        mitigation: `9-seat tricameral board (4 Class A Patients, 3 Class B Practitioners, 2 Class C Researchers) with staggered 2-year terms, 3-term limits, quarterly open ledgers, and deterministic Elixir state accounting.`
+      },
+      {
+        id: `mobile-law`,
+        category: `legal`,
+        tag: `LAW & LICENSING`,
+        failure: `Statutory Reserve Barriers ("Mobile Law")`,
+        citation: `1910s US Insurance Legislation`,
+        historical: `Commercial insurance lobbies passed statutory capital reserve mandates forcing small fraternal lodges to hold massive liquid reserves as if they were commercial underwriters.`,
+        mitigation: `Direct Primary Care (DPC) routine retainers stay exempt from insurance regulation via N.C.G.S. § 58-1-10 (30-day termination + pro-rata refund), while catastrophic risk sits with third-party wholesale stop-loss.`
+      },
+      {
+        id: `boycotts`,
+        category: `legal`,
+        tag: `LAW & LICENSING`,
+        failure: `Licensing Cartels & Corporate Practice Boycotts`,
+        citation: `Beito (2000); Starr (1982)`,
+        historical: `Medical societies historically expelled or revoked the licenses of physicians who accepted salaried contract positions with mutual aid lodges.`,
+        mitigation: `Clinicians practice through independent Professional LLCs (PLLCs under N.C.G.S. Ch. 55B) contracting with a non-clinical MSO cooperative, preserving clinical autonomy and CPOM compliance.`
+      },
+      {
+        id: `insular-pools`,
+        category: `actuarial`,
+        tag: `ACTUARIAL & RISK`,
+        failure: `Insular Risk Pools & Single-Clinic Bankruptcy`,
+        citation: `Elinor Ostrom (1990) — Governing the Commons`,
+        historical: `Standalone local lodges with narrow demographic membership suffered fragile risk pools; a localized epidemic or crop failure could bankrupt the entire society.`,
+        mitigation: `Ostrom nested subsidiarity connects Layer 1 neighborhood guilds (~1,000 families) into Layer 2 regional federations (10k–20k families) sharing captive reinsurance pools and capital infrastructure.`
+      },
+      {
+        id: `enterprise-liability`,
+        category: `actuarial`,
+        tag: `ACTUARIAL & RISK`,
+        failure: `Nuclear Jury Verdicts & Enterprise Liability`,
+        citation: `King v. Bryant, 369 N.C. 451 (2017)`,
+        historical: `Unpredictable multi-year jury litigation drains 30–40% of recoveries in legal fees and exposes shared clinic buildings and pooled member reserves to vicarious liability.`,
+        mitigation: `Standalone binding medical-legal arbitration (30-day revocation, right to counsel, emergency carve-out) plus Covenant of Individual-Only Recourse isolating claims to the individual MD's $250k escrow.`
+      },
+      {
+        id: `moral-hazard`,
+        category: `governance`,
+        tag: `GOVERNANCE & SOCIOLOGY`,
+        failure: `Bad-Actor Fraud & Malpractice Moral Hazard`,
+        citation: `Article V & Elixir Engine Spec`,
+        historical: `Pooled malpractice policies hide negligent outliers behind shared premiums, while commercial insurers write off premiums as sunk expenses.`,
+        mitigation: `Unspent 8% indemnity allocations overflow into personal retirement equity after $250k (rewarding safety), while enforce_fraud_trigger/2 immediately expels bad actors and forfeits 100% of their escrow and equity.`
+      }
+    ];
+
+    function filterSafeguards(cat) {
+      appState.safeguardFilter = cat;
+      [`all`, `governance`, `legal`, `actuarial`].forEach((c) => {
+        const b = document.getElementById(`filter-` + c);
+        if (b) b.classList.toggle(`active`, c === cat);
+      });
+      const grid = document.getElementById(`safeguard-grid`);
+      if (!grid) return;
+
+      const items = cat === `all` ? SAFEGUARDS : SAFEGUARDS.filter((s) => s.category === cat);
+      grid.innerHTML = items.map((s) => `
+        <article class="safeguard-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:var(--space-xs); flex-wrap:wrap;">
+            <span class="tag tag-secondary">${s.tag}</span>
+            <span class="mono muted" style="font-size:0.72rem;">${s.citation}</span>
+          </div>
+          <h3 style="font-family:var(--font-headline); font-size:1.15rem; margin:0;">${s.failure}</h3>
+          <div class="safeguard-split">
+            <div>
+              <div class="dossier-meta">HISTORICAL FAILURE MODE</div>
+              <p class="muted" style="margin:var(--space-xs) 0 0 0;">${s.historical}</p>
+            </div>
+            <div>
+              <div class="dossier-meta" style="color:var(--positive);">OPEN-SOURCE ARCHITECTURAL SAFEGUARD</div>
+              <p style="margin:var(--space-xs) 0 0 0; font-size:0.9rem;">${s.mitigation}</p>
+            </div>
+          </div>
+        </article>
+      `).join(``);
+      persistState();
+    }
+
+    // =========================================================================
+    // INITIALIZATION
+    // =========================================================================
+    async function initApp() {
+      await loadPersistedState();
+      updateSimulatorUI();
+      selectPillar(appState.activePillar);
+      selectLayer(appState.activeLayer);
+      selectDoc(appState.activeDoc);
+      updateClawback(appState.exitYear);
+      updateClawbackYears(appState.scholarYears);
+      selectClaimScenario(appState.claimScenario);
+      filterSafeguards(appState.safeguardFilter);
+
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>

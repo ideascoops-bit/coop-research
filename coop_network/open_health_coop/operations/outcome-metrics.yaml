@@ -1,0 +1,23 @@
+# Preventative & Longitudinal Outcome Metrics (Replacing Fee-for-Service Billing Codes)
+biomarker_panels:
+  metabolic:
+    - fasting_insulin_uIU_mL
+    - hba1c_pct
+    - triglycerides_hdl_ratio
+    - uric_acid_mg_dL
+  cardiovascular:
+    - apob_mg_dL
+    - lpa_nmol_L
+    - resting_blood_pressure_mmHg
+  inflammatory:
+    - hscrp_mg_L
+    - homocysteine_umol_L
+  body_composition:
+    - visceral_adipose_tissue_index
+    - appendicular_lean_mass_index
+
+cooperative_kpis:
+  preventable_er_visit_reduction_target_pct: 40
+  prediabetes_to_normoglycemia_remission_target_pct: 65
+  member_annual_retention_target_pct: 92
+  practitioner_burnout_attrition_target_pct: 5

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rounds - Coop Network</title>
+  <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css" />
+</head>
+<body>
+  <header>
+    <h1><a href="/">Coop Network</a></h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/members">Members</a>
+      <a href="/rounds">Rounds</a>
+      <a href="/nodes">Nodes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Escrow Rounds</h2>
+
+      <% if length(@rounds) > 0 do %>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Target (cents)</th>
+              <th>Min Members</th>
+              <th>Status</th>
+              <th>Total Pledged</th>
+              <th>Unique Members</th>
+            </tr>
+          </thead>
+          <tbody>
+            <%= for round <- @rounds do %>
+              <tr>
+                <td><%= round.id %></td>
+                <td><%= round.target_amount_cents %></td>
+                <td><%= round.min_members %></td>
+                <td><%= round.status %></td>
+                <td><%= Coop.Domain.EscrowRound.total_pledged(round) %></td>
+                <td><%= Coop.Domain.EscrowRound.unique_member_count(round) %></td>
+              </tr>
+            <% end %>
+          </tbody>
+        </table>
+      <% else %>
+        <p>No rounds found.</p>
+      <% end %>
+    </section>
+  </main>
+
+  <footer>
+    <p>Coop Network &mdash; Built with Elixir, OTP, and Phoenix</p>
+  </footer>
+</body>
+</html>

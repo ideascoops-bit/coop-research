@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Members - Coop Network</title>
+  <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css" />
+</head>
+<body>
+  <header>
+    <h1><a href="/">Coop Network</a></h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/members">Members</a>
+      <a href="/rounds">Rounds</a>
+      <a href="/nodes">Nodes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Members</h2>
+
+      <% if length(@members) > 0 do %>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Equity Shares</th>
+              <th>Skills</th>
+            </tr>
+          </thead>
+          <tbody>
+            <%= for member <- @members do %>
+              <tr>
+                <td><%= member.id %></td>
+                <td><%= link member.name, to: Routes.member_path(@conn, :show, member.id) %></td>
+                <td><%= member.email %></td>
+                <td><%= member.equity_shares %></td>
+                <td>
+                  <%= if map_size(member.skills) > 0 do %>
+                    <%= for {skill, level} <- member.skills do %>
+                      <span><%= skill %>: <%= level %></span><br />
+                    <% end %>
+                  <% else %>
+                    <em>none</em>
+                  <% end %>
+                </td>
+              </tr>
+            <% end %>
+          </tbody>
+        </table>
+      <% else %>
+        <p>No members found.</p>
+      <% end %>
+    </section>
+  </main>
+
+  <footer>
+    <p>Coop Network &mdash; Built with Elixir, OTP, and Phoenix</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+jurisdiction_code: "US-NC"
+jurisdiction_name: "State of North Carolina"
+
+entity_formation:
+  coop_statute: "N.C. Gen. Stat. Chapter 54, Subchapter IV (Cooperative Associations)"
+  practitioner_entity: "Professional LLC (PLLC) under N.C.G.S. Chapter 55B"
+  licensing_board: "North Carolina Medical Board (NCMB)"
+  tax_classification: "IRS Subchapter T Cooperative (Patronage Dividend Eligible)"
+
+regulatory_safe_harbors:
+  dpc_insurance_exemption:
+    status: "Permitted as non-insurance retainer"
+    mandatory_cancellation_notice_days: 30
+    pro_rata_refund_required: true
+    catastrophic_risk_handling: "Third-party stop-loss group purchasing or NCDOI-licensed Captive (N.C.G.S. Ch. 58, Art. 10)"
+
+malpractice_and_arbitration:
+  controlling_case_law: "King v. Bryant, 369 N.C. 451 (2017)"
+  governing_statute: "N.C. Gen. Stat. § 90-21.60"
+  execution_requirements:
+    standalone_agreement: true
+    plain_language_fiduciary_disclosure: true
+    post_signing_revocation_window_days: 30
+    emergency_care_carveout: true
+  non_economic_damages_cap_reference: "N.C. Gen. Stat. § 90-21.19"

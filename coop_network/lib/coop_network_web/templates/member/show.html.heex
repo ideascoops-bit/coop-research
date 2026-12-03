@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Member <%= @member.name %> - Coop Network</title>
+  <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css" />
+</head>
+<body>
+  <header>
+    <h1><a href="/">Coop Network</a></h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/members">Members</a>
+      <a href="/rounds">Rounds</a>
+      <a href="/nodes">Nodes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Member: <%= @member.name %></h2>
+
+      <table>
+        <tr>
+          <th>ID</th>
+          <td><%= @member.id %></td>
+        </tr>
+        <tr>
+          <th>Email</th>
+          <td><%= @member.email %></td>
+        </tr>
+        <tr>
+          <th>Equity Shares</th>
+          <td><%= @member.equity_shares %></td>
+        </tr>
+        <tr>
+          <th>Created At</th>
+          <td><%= @member.created_at %></td>
+        </tr>
+        <tr>
+          <th>Skills</th>
+          <td>
+            <%= if map_size(@member.skills) > 0 do %>
+              <ul>
+                <%= for {skill, level} <- @member.skills do %>
+                  <li><%= skill %>: <%= level %></li>
+                <% end %>
+              </ul>
+            <% else %>
+              <em>No skills recorded</em>
+            <% end %>
+          </td>
+        </tr>
+      </table>
+
+      <p><a href="/members">Back to members</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Coop Network &mdash; Built with Elixir, OTP, and Phoenix</p>
+  </footer>
+</body>
+</html>

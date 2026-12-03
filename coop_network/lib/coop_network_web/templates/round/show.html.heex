@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Round <%= @round.id %> - Coop Network</title>
+  <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css" />
+</head>
+<body>
+  <header>
+    <h1><a href="/">Coop Network</a></h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/members">Members</a>
+      <a href="/rounds">Rounds</a>
+      <a href="/nodes">Nodes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Escrow Round: <%= @round.id %></h2>
+
+      <table>
+        <tr>
+          <th>Target</th>
+          <td><%= @round.target_amount_cents %> cents</td>
+        </tr>
+        <tr>
+          <th>Min Members</th>
+          <td><%= @round.min_members %></td>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <td><%= @round.status %></td>
+        </tr>
+        <tr>
+          <th>Deadline</th>
+          <td><%= @round.deadline %></td>
+        </tr>
+        <tr>
+          <th>Total Pledged</th>
+          <td><%= Coop.Domain.EscrowRound.total_pledged(@round) %> cents</td>
+        </tr>
+        <tr>
+          <th>Unique Members</th>
+          <td><%= Coop.Domain.EscrowRound.unique_member_count(@round) %></td>
+        </tr>
+        <tr>
+          <th>Pledges</th>
+          <td>
+            <%= if length(@round.pledges) > 0 do %>
+              <ul>
+                <%= for pledge <- @round.pledges do %>
+                  <li>
+                    <%= pledge.member_id %> &mdash; <%= pledge.amount_cents %> cents
+                    (<%= pledge.status %>)
+                  </li>
+                <% end %>
+              </ul>
+            <% else %>
+              <em>No pledges yet</em>
+            <% end %>
+          </td>
+        </tr>
+      </table>
+
+      <p><a href="/rounds">Back to rounds</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Coop Network &mdash; Built with Elixir, OTP, and Phoenix</p>
+  </footer>
+</body>
+</html>

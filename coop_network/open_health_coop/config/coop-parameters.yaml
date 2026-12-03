@@ -1,0 +1,41 @@
+# Open Health Co-op - Master Declarative Configuration
+coop_identity:
+  name: "Community Health Cooperative"
+  jurisdiction: "US-NC"
+  entity_type: "Multi-Stakeholder Cooperative + MSO"
+
+membership_economics:
+  target_member_families: 1000
+  monthly_dues_per_family_usd: 225        # Covers DPC, nutrition, labs, and pool contributions
+  annual_gross_revenue_usd: 2700000
+
+allocation_percentages:
+  clinical_operations_and_salaries: 0.62 # MDs, nutritionists, nurses, researchers, clinic overhead
+  physician_indemnity_accounts: 0.08     # Individual self-insured malpractice reserves
+  captive_excess_insurance: 0.04         # Wholesale group catastrophic umbrella policy
+  health_corps_education_trust: 0.12     # Tuition & stipends for local medical/nutrition/research students
+  equipment_and_reserve_treasury: 0.14   # Diagnostics, facility upgrades, emergency buffer
+
+staffing_baseline:
+  physicians_count: 4
+  physician_annual_comp_usd: 260000
+  nutritionists_count: 2
+  nutritionist_annual_comp_usd: 95000
+  researchers_count: 1
+  researcher_annual_comp_usd: 110000
+  nurses_care_coordinators_count: 3
+  nurse_annual_comp_usd: 75000
+  clinic_facility_and_admin_usd: 109000
+
+malpractice_ring_fence:
+  individual_capital_account_cap_usd: 250000
+  group_excess_coverage_per_claim_usd: 2000000
+  arbitration_forum: "Private Medical-Legal Panel"
+  criminal_forfeiture_trigger: "Immediate expulsion and 100% equity/account forfeiture upon felony or gross malice finding"
+
+health_corps_sponsorship:
+  max_annual_tuition_and_stipend_usd: 65000
+  service_commitment_years: 5
+  annual_vesting_forgiveness_rate: 0.20
+  clawback_interest_rate: 0.06           # Converts to promissory note upon early exit
+  clawback_amortization_years: 10
