@@ -1,0 +1,105 @@
+syntax = "proto3";
+
+package coop.federation.v1;
+
+// Configure Elixir module prefixes in the code generator, not as a custom
+// protobuf option, so this file remains valid with standard protoc tooling.
+
+service FederationNodeService {
+  // Synchronize local reserve and allocation status with a regional pool.
+  rpc SyncReservePool(SyncReserveRequest) returns (SyncReserveResponse);
+
+  // Submit a request for catastrophic reinsurance review.
+  rpc RequestReinsuranceClaim(ReinsuranceClaimRequest)
+      returns (ReinsuranceClaimResponse);
+
+  // Advertise available shared regional asset capacity.
+  rpc RegisterAssetCapacity(AssetCapacityRequest)
+      returns (AssetCapacityResponse);
+
+  // Verify a member eligibility proof without transmitting member PII.
+  rpc VerifyMemberProof(MemberProofRequest) returns (MemberProofResponse);
+}
+
+message AllocationVector {
+  double ops_salaries_pct = 1;
+  double capital_reserve_pct = 2;
+  double education_trust_pct = 3;
+  double risk_escrow_pct = 4;
+  double excess_umbrella_pct = 5;
+}
+
+message SyncReserveRequest {
+  string node_id = 1;
+  uint64 active_member_count = 2;
+  int64 monthly_gross_revenue_cents = 3;
+  AllocationVector vector = 4;
+  int64 current_escrow_balance_cents = 5;
+  int64 escrow_cap_cents = 6;
+  // SHA-256 digest bytes; canonicalization is defined out of band.
+  bytes state_hash = 7;
+}
+
+message SyncReserveResponse {
+  bool status_ok = 1;
+  int64 regional_pool_health_score = 2;
+  int64 net_patronage_credit_cents = 3;
+  bytes acknowledgment_signature = 4;
+}
+
+message ReinsuranceClaimRequest {
+  enum ClaimType {
+    CLAIM_TYPE_UNSPECIFIED = 0;
+    CLAIM_TYPE_CATASTROPHIC_MEDICAL = 1;
+    CLAIM_TYPE_CROP_LOSS = 2;
+    CLAIM_TYPE_PROPERTY_DISASTER = 3;
+    CLAIM_TYPE_PRODUCT_LIABILITY = 4;
+  }
+
+  string claim_id = 1;
+  string node_id = 2;
+  ClaimType type = 3;
+  int64 claim_amount_cents = 4;
+  // Encoded proof bytes. The proof system and verification key are not
+  // specified by this schema.
+  bytes zk_proof = 5;
+  // Unix timestamp in seconds.
+  int64 timestamp = 6;
+}
+
+message ReinsuranceClaimResponse {
+  enum ClaimStatus {
+    STATUS_UNSPECIFIED = 0;
+    STATUS_APPROVED = 1;
+    STATUS_UNDER_REVIEW = 2;
+    STATUS_DENIED = 3;
+  }
+
+  ClaimStatus status = 1;
+  int64 approved_payout_cents = 2;
+  string transaction_tx_hash = 3;
+}
+
+message AssetCapacityRequest {
+  string node_id = 1;
+  string asset_type = 2;
+  uint32 total_hours_available = 3;
+  int64 hourly_member_rate_cents = 4;
+  string location_geo_hash = 5;
+}
+
+message AssetCapacityResponse {
+  bool registered = 1;
+  string asset_global_id = 2;
+}
+
+message MemberProofRequest {
+  bytes zk_merkle_root = 1;
+  bytes nullifier_hash = 2;
+  bytes proof_payload = 3;
+}
+
+message MemberProofResponse {
+  bool is_valid_member = 1;
+  string tier_grant = 2;
+}

@@ -12,6 +12,10 @@ community-owned cooperative networks.
   and integrated Open Health Co-op blueprint
 - `economics/`: simulation results and sector economics workbook
 - `documents/`: PDF and PowerPoint blueprint deliverables
+- `docs/`: Sector legal overlays, federation architecture, and academic research drafts
+- `schemas/`: Protocol Buffers and OpenAPI federation interface schemas
+- `LICENSE`: Dual licensing terms for code and written materials
+- `CONTRIBUTING.md`: Contribution and review guidelines
 - `web/`: interactive cooperative explorer
 - `engine/`: standalone Elixir module examples
 

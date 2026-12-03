@@ -1,0 +1,305 @@
+openapi: 3.0.3
+info:
+  title: Open Guild Layer 2 Federation API
+  version: 1.0.0
+  description: >-
+    Draft REST interface for Layer 1 to Layer 2 reserve synchronization,
+    reinsurance review, shared asset capacity, and member-proof verification.
+    Security, proof verification, and claim adjudication policies are not
+    defined by this schema.
+servers:
+  - url: https://federation.example.invalid
+    description: Placeholder; configure an approved federation endpoint.
+paths:
+  /v1/federation/reserve-sync:
+    post:
+      operationId: syncReservePool
+      summary: Synchronize local reserve and allocation status
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SyncReserveRequest'
+      responses:
+        '200':
+          description: Synchronization result
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SyncReserveResponse'
+        '400':
+          $ref: '#/components/responses/InvalidRequest'
+  /v1/federation/claims:
+    post:
+      operationId: requestReinsuranceClaim
+      summary: Submit a catastrophic reinsurance claim for review
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReinsuranceClaimRequest'
+      responses:
+        '200':
+          description: Claim review result
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReinsuranceClaimResponse'
+        '400':
+          $ref: '#/components/responses/InvalidRequest'
+  /v1/federation/assets/capacity:
+    post:
+      operationId: registerAssetCapacity
+      summary: Register available regional asset capacity
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AssetCapacityRequest'
+      responses:
+        '200':
+          description: Asset registration result
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AssetCapacityResponse'
+        '400':
+          $ref: '#/components/responses/InvalidRequest'
+  /v1/federation/members/proof-verification:
+    post:
+      operationId: verifyMemberProof
+      summary: Verify member eligibility without transmitting PII
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MemberProofRequest'
+      responses:
+        '200':
+          description: Proof verification result
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/MemberProofResponse'
+        '400':
+          $ref: '#/components/responses/InvalidRequest'
+components:
+  responses:
+    InvalidRequest:
+      description: Request is malformed or fails basic schema validation.
+  schemas:
+    AllocationVector:
+      type: object
+      required:
+        - ops_salaries_pct
+        - capital_reserve_pct
+        - education_trust_pct
+        - risk_escrow_pct
+        - excess_umbrella_pct
+      properties:
+        ops_salaries_pct:
+          type: number
+          format: double
+          minimum: 0
+          maximum: 1
+        capital_reserve_pct:
+          type: number
+          format: double
+          minimum: 0
+          maximum: 1
+        education_trust_pct:
+          type: number
+          format: double
+          minimum: 0
+          maximum: 1
+        risk_escrow_pct:
+          type: number
+          format: double
+          minimum: 0
+          maximum: 1
+        excess_umbrella_pct:
+          type: number
+          format: double
+          minimum: 0
+          maximum: 1
+    SyncReserveRequest:
+      type: object
+      required:
+        - node_id
+        - active_member_count
+        - monthly_gross_revenue_cents
+        - vector
+        - current_escrow_balance_cents
+        - escrow_cap_cents
+        - state_hash
+      properties:
+        node_id:
+          type: string
+          format: uuid
+        active_member_count:
+          type: integer
+          format: int64
+          minimum: 0
+        monthly_gross_revenue_cents:
+          type: integer
+          format: int64
+          minimum: 0
+        vector:
+          $ref: '#/components/schemas/AllocationVector'
+        current_escrow_balance_cents:
+          type: integer
+          format: int64
+          minimum: 0
+        escrow_cap_cents:
+          type: integer
+          format: int64
+          minimum: 0
+        state_hash:
+          type: string
+          format: byte
+          description: SHA-256 digest bytes, base64-encoded in JSON.
+    SyncReserveResponse:
+      type: object
+      required:
+        - status_ok
+        - regional_pool_health_score
+        - net_patronage_credit_cents
+        - acknowledgment_signature
+      properties:
+        status_ok:
+          type: boolean
+        regional_pool_health_score:
+          type: integer
+          format: int64
+          minimum: 0
+          maximum: 100
+        net_patronage_credit_cents:
+          type: integer
+          format: int64
+        acknowledgment_signature:
+          type: string
+          format: byte
+          description: Signature bytes, base64-encoded in JSON.
+    ReinsuranceClaimRequest:
+      type: object
+      required:
+        - claim_id
+        - node_id
+        - type
+        - claim_amount_cents
+        - zk_proof
+        - timestamp
+      properties:
+        claim_id:
+          type: string
+          minLength: 1
+        node_id:
+          type: string
+          format: uuid
+        type:
+          type: string
+          enum:
+            - CLAIM_TYPE_CATASTROPHIC_MEDICAL
+            - CLAIM_TYPE_CROP_LOSS
+            - CLAIM_TYPE_PROPERTY_DISASTER
+            - CLAIM_TYPE_PRODUCT_LIABILITY
+        claim_amount_cents:
+          type: integer
+          format: int64
+          minimum: 0
+        zk_proof:
+          type: string
+          format: byte
+          description: Encoded proof bytes; proof verification is unspecified.
+        timestamp:
+          type: integer
+          format: int64
+          description: Unix timestamp in seconds.
+    ReinsuranceClaimResponse:
+      type: object
+      required:
+        - status
+        - approved_payout_cents
+        - transaction_tx_hash
+      properties:
+        status:
+          type: string
+          enum:
+            - STATUS_APPROVED
+            - STATUS_UNDER_REVIEW
+            - STATUS_DENIED
+        approved_payout_cents:
+          type: integer
+          format: int64
+          minimum: 0
+        transaction_tx_hash:
+          type: string
+    AssetCapacityRequest:
+      type: object
+      required:
+        - node_id
+        - asset_type
+        - total_hours_available
+        - hourly_member_rate_cents
+        - location_geo_hash
+      properties:
+        node_id:
+          type: string
+          format: uuid
+        asset_type:
+          type: string
+          minLength: 1
+        total_hours_available:
+          type: integer
+          format: int32
+          minimum: 0
+        hourly_member_rate_cents:
+          type: integer
+          format: int64
+          minimum: 0
+        location_geo_hash:
+          type: string
+          minLength: 1
+    AssetCapacityResponse:
+      type: object
+      required:
+        - registered
+        - asset_global_id
+      properties:
+        registered:
+          type: boolean
+        asset_global_id:
+          type: string
+    MemberProofRequest:
+      type: object
+      required:
+        - zk_merkle_root
+        - nullifier_hash
+        - proof_payload
+      properties:
+        zk_merkle_root:
+          type: string
+          format: byte
+          description: Root bytes, base64-encoded in JSON.
+        nullifier_hash:
+          type: string
+          format: byte
+          description: Nullifier bytes, base64-encoded in JSON.
+        proof_payload:
+          type: string
+          format: byte
+          description: Proof bytes, base64-encoded in JSON.
+    MemberProofResponse:
+      type: object
+      required:
+        - is_valid_member
+        - tier_grant
+      properties:
+        is_valid_member:
+          type: boolean
+        tier_grant:
+          type: string

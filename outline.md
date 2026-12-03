@@ -74,6 +74,13 @@ To comply with Corporate Practice rules and protect cooperative assets:
 - `economics/coop_simulation_results.csv`: Ten-year economic simulation scenarios
 - `economics/sector_coop_economic_matrix.xlsx`: Editable sector and economic calculator workbook
 - `web/co-op-explorer.html`: Interactive economic and guild explorer
+- `docs/05-sector-legal-overlays.md`: Draft legal structures for agrarian, industrial, and housing cooperatives
+- `docs/06-federation-protocol-schema.md`: Federation architecture and schema documentation
+- `docs/07-academic-research-papers.md`: Working papers marked for peer review
+- `schemas/coop_federation.proto`: Protocol Buffers v3 federation service schema
+- `schemas/coop_federation.yaml`: OpenAPI 3.0.3 REST schema
+- `LICENSE`: Dual licensing terms
+- `CONTRIBUTING.md`: Contributor workflow and review guidance
 
 ## 6. Deployment Workflow
 

@@ -65,6 +65,15 @@ $$
 4. **`03-historical-postmortem.md`**: Analysis of 19th-century mutual aid lodge failures and Ostrom's 3-tier nested subsidiarity.
 5. **`04-local-ai-sovereignty.md`**: Local BEAM/Elixir state nodes, zero-knowledge data consent, and AI surplus distribution.
 6. **`coop_network/`**: Runnable Elixir/OTP application with Phoenix views, the economic engine, data-sovereignty modules, and the integrated Open Health Co-op blueprint.
+7. **`docs/05-sector-legal-overlays.md`**: Draft Agrarian Commons, Industrial Guild, and Housing Commons legal structures.
+8. **`docs/06-federation-protocol-schema.md`**: Layer 2 federation design and schema references.
+9. **`docs/07-academic-research-papers.md`**: Three working papers for academic review.
+
+## Federation Schemas and Contribution
+
+- **`schemas/coop_federation.proto`** and **`schemas/coop_federation.yaml`** define the proposed gRPC and REST interfaces.
+- **`LICENSE`** describes the MIT and CC BY-SA 4.0 licensing split.
+- **`CONTRIBUTING.md`** documents contribution paths and review expectations.
 
 ## Integrated Downloaded Assets
 
