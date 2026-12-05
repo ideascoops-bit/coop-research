@@ -1,4 +1,4 @@
-# Open Health Co-op (`open-health-coop`)
+# Open Health Co-op
 
 > **A forkable legal, actuarial, clinical, and historical blueprint for community-owned healthcare cooperatives.**
 
@@ -28,17 +28,12 @@ Modern healthcare is strained by three misaligned incentives:
 ```text
 open-health-coop/
 ├── README.md
-├── LICENSE
-├── CONTRIBUTING.md
-├── config/
-│   └── coop-parameters.yaml           # Declarative single source of truth for dues, caps, vesting
 ├── legal/
 │   ├── 01-articles-and-bylaws.md      # Multi-stakeholder governance (Consumer, Practitioner, Researcher)
 │   ├── 02-member-agreement.md         # Patient DPC membership, arbitration, covenant not to sue entity
 │   ├── 03-practitioner-pllc-msa.md    # Independent PLLC agreement, indemnity accounts, criminal forfeiture
 │   └── 04-health-corps-contract.md    # Student tuition sponsorship, service commitment, clawback terms
 ├── economics/
-│   ├── actuarial-model.py             # Executable 10-year financial & cohort simulation
 │   ├── malpractice-risk-pool.md       # Mechanics of Physician Capital Accounts + Captive Excess Layer
 │   └── unit-economics-1000-families.md# Cash flow breakdown at 1,000-family scale
 ├── operations/
@@ -54,10 +49,10 @@ open-health-coop/
 ```
 
 ## Quickstart
-1. **Configure Parameters:** Edit `config/coop-parameters.yaml` to match your community's target family count, monthly dues, and tuition caps.
+1. **Configure Parameters:** Edit `../../economics/open-health-coop.yaml` to match your community's target family count, monthly dues, and tuition caps.
 2. **Run the Actuarial Model:**
    ```bash
-   python3 economics/actuarial-model.py
+   python3 ../../economics/open-health-coop.py
    ```
 3. **Select or Fork a Jurisdictional Overlay:** Review `jurisdictions/us-nc/` or `jurisdictions/eu-fr/`, or submit a Pull Request for your state/country.
 4. **Local Legal Review:** Have local healthcare and cooperative counsel review `legal/` templates prior to entity formation.

@@ -12,16 +12,9 @@ models, milestone-gated escrow, and a Subchapter T economic engine.
 - `Coop.Crypto.ConsentManager`: Cryptographic consent signature verification
 - `Coop.Accounting.PatronageEngine`: Declarative patronage allocations
 - Phoenix web views for members, rounds, nodes, and `/economics`
-- `open_health_coop/`: Full Open Health Co-op blueprint
-  - `config/coop-parameters.yaml`: Master dues, staffing, allocation, and vesting configuration
-  - `economics/`: Actuarial model and malpractice/unit-economic specifications
-  - `legal/`: Cooperative bylaws and member, practitioner, and Health Corps agreements
-  - `operations/`: Clinical workflow, outcome metrics, and data-consent rules
-  - `research/`: Historical precedents and federated scaling architecture
-  - `jurisdictions/`: North Carolina and France/EU overlays
 
-The detailed architectural specification is also maintained in
-`../coop-research/`. Legal, economic, clinical, and jurisdictional templates
+The detailed architectural specification is maintained in `../../docs/`.
+Legal, economic, clinical, and jurisdictional templates
 require review by qualified local professionals before real-world use.
 
 ## Installation

@@ -16,9 +16,9 @@ The protocol supports three subsidiarity layers:
 
 ## Schema files
 
-- [`../schemas/coop_federation.proto`](../schemas/coop_federation.proto):
+- [`schemas/coop_federation.proto`](schemas/coop_federation.proto):
   Protocol Buffers v3 service and message definitions.
-- [`../schemas/coop_federation.yaml`](../schemas/coop_federation.yaml):
+- [`schemas/coop_federation.yaml`](schemas/coop_federation.yaml):
   OpenAPI 3.0.3 REST mapping for the same operations.
 
 The REST schema uses snake_case JSON property names. Protobuf clients should

@@ -60,15 +60,15 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 
 ## Federation Schemas and Contribution
 
-- **`schemas/coop_federation.proto`** and **`schemas/coop_federation.yaml`** define the proposed gRPC and REST interfaces.
+- **`schemas/coop_federation.proto`** and **`schemas/coop_federation.yaml`** describe the proposed gRPC and REST interfaces.
 - **`LICENSE`** describes the MIT and CC BY-SA 4.0 licensing split.
 - **`CONTRIBUTING.md`** documents contribution paths and review expectations.
 
 ## Integrated Downloaded Assets
 
-- **`documents/Open_Health_Co-op_Blueprint.pdf`**: 15-page visual blueprint.
-- **`documents/Open_Health_Co-op_Blueprint.pptx`**: Presentation edition of the blueprint.
+- **`assets/Open_Health_Co-op_Blueprint.pdf`**: 15-page visual blueprint.
+- **`assets/Open_Health_Co-op_Blueprint.pptx`**: Presentation edition of the blueprint.
 - **`economics/coop_simulation_results.csv`**: Ten-year baseline, growth, claim-shock, and inflation scenarios.
 - **`economics/sector_coop_economic_matrix.xlsx`**: Sector Guild Matrix and editable economic calculator.
 - **`../coop_network/lib/coop/economic_engine.ex`**: Elixir economic state machine implementing allocations, escrow, scholar vesting, patronage, and forfeiture.
-- **`web/co-op-explorer.html`**: Interactive economic simulator and regional guild explorer.
+- **`/co-op-explorer.html`**: Interactive economic simulator and regional guild explorer, served by the Phoenix app.

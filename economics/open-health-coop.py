@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Open Health Co-op - 10-Year Actuarial & Cohort Simulation Model
-Reads config/coop-parameters.yaml (or uses built-in defaults if PyYAML is absent)
+Reads open-health-coop.yaml (or uses built-in defaults if PyYAML is absent)
 and projects cash flows, Physician Indemnity Capital Accounts, and Health Corps cohorts.
 """
 
@@ -22,7 +22,7 @@ def load_config():
         "tuition_stipend_usd": 65000,
         "service_years": 5,
     }
-    yaml_path = os.path.join(os.path.dirname(__file__), "..", "config", "coop-parameters.yaml")
+    yaml_path = os.path.join(os.path.dirname(__file__), "open-health-coop.yaml")
     try:
         import yaml
         if os.path.exists(yaml_path):

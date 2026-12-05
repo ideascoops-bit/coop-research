@@ -12,5 +12,11 @@ defmodule CoopNetworkWeb.Endpoint do
   plug Plug.MethodOverride
   plug Plug.Head
 
+  plug Plug.Static,
+    at: "/",
+    from: :coop_network,
+    gzip: false,
+    only: ~w(co-op-explorer.html)
+
   plug CoopNetworkWeb.Router
 end

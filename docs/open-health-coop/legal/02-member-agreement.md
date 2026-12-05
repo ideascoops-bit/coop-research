@@ -1,7 +1,7 @@
 # Consumer Member Agreement & Recourse-Bounded Covenant
 
 ## 1. Direct Preventative Care & Wellness Scope
-Member enrolls in the Cooperative's Direct Primary Care (DPC), Clinical Nutrition, and Longitudinal Biomarker Program for a flat monthly fee defined in `config/coop-parameters.yaml`.
+Member enrolls in the Cooperative's Direct Primary Care (DPC), Clinical Nutrition, and Longitudinal Biomarker Program for a flat monthly fee defined in `../../../../economics/open-health-coop.yaml`.
 * **Non-Insurance Notice:** This Agreement is a direct retainer for routine primary care, nutritional counseling, and preventative diagnostics. It is **not** a contract of health insurance. For catastrophic hospitalization or specialist surgery, Member is advised to maintain high-deductible catastrophic coverage or participate in the Cooperative's group stop-loss purchasing pool.
 * **Termination at Will:** Either party may terminate this Agreement upon thirty (30) days' written notice, with a pro-rata refund of any unearned monthly fees.
 

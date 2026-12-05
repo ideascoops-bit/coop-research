@@ -4,7 +4,7 @@ This repository is dual-licensed to foster open-source software development whil
 
 ## 1. Software & Code Assets (MIT License)
 
-All software source code, Elixir modules, Python simulation scripts, gRPC/OpenAPI schemas, configuration templates, and the interactive web application contained in `coop_network/`, `economics/`, `schemas/`, and `web/` are licensed under the **MIT License**.
+All software source code, Elixir modules, Python simulation scripts, gRPC/OpenAPI schemas, configuration templates, and the interactive web application contained in `coop_network/`, `economics/`, `docs/schemas/`, and `coop_network/priv/static/` are licensed under the **MIT License**.
 
 Copyright (c) 2026 Open Guild Framework Contributors
 
@@ -32,7 +32,7 @@ SOFTWARE.
 
 ## 2. Documentation, Legal Bylaws, and Academic Papers (CC-BY-SA 4.0)
 
-All written documentation, legal bylaws, sector overlays, architectural whitepapers, research documents, and economic datasets contained in `docs/`, `coop_network/open_health_coop/`, `documents/`, `economics/`, top-level Markdown files, and `README.md` are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International Public License (CC-BY-SA 4.0)**.
+All written documentation, legal bylaws, sector overlays, architectural whitepapers, research documents, and economic datasets contained in `docs/` (excluding the MIT-licensed schemas in `docs/schemas/`), `economics/`, top-level Markdown files, and `README.md` are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International Public License (CC-BY-SA 4.0)**.
 
 To view a copy of this license, visit: https://creativecommons.org/licenses/by-sa/4.0/
 

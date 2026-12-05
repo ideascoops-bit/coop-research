@@ -1006,7 +1006,7 @@
       <p class="prose">Inspect and export the declarative YAML configuration (dynamically synced with your simulator settings), the fault-tolerant <span class="mono">Coop.EconomicEngine</span> Elixir state machine, and the multi-stakeholder Subchapter T bylaws.</p>
 
       <div class="tab-bar" role="tablist" aria-label="Repository Documents" style="margin-top:var(--space-md);">
-        <button type="button" role="tab" class="btn btn-secondary btn-tab active" id="doc-yaml" onclick="selectDoc('yaml')">coop-parameters.yaml (Live)</button>
+        <button type="button" role="tab" class="btn btn-secondary btn-tab active" id="doc-yaml" onclick="selectDoc('yaml')">open-health-coop.yaml (Live)</button>
         <button type="button" role="tab" class="btn btn-secondary btn-tab" id="doc-elixir" onclick="selectDoc('elixir')">coop_economic_engine.ex</button>
         <button type="button" role="tab" class="btn btn-secondary btn-tab" id="doc-bylaws" onclick="selectDoc('bylaws')">01-articles-and-bylaws.md</button>
         <button type="button" role="tab" class="btn btn-secondary btn-tab" id="doc-jurisdiction" onclick="selectDoc('jurisdiction')">US-NC &amp; EU-FR Overlays</button>
@@ -1016,7 +1016,7 @@
         <div class="figure-card">
           <div class="hub-toolbar">
             <div>
-              <strong id="doc-title" style="font-family:var(--font-headline); font-size:1.05rem;">config/coop-parameters.yaml</strong>
+              <strong id="doc-title" style="font-family:var(--font-headline); font-size:1.05rem;">economics/open-health-coop.yaml</strong>
               <div class="muted" id="doc-desc">Single source of truth synced to your current simulator parameters.</div>
             </div>
             <div style="display:flex; gap:var(--space-xs); flex-wrap:wrap;">
@@ -1105,7 +1105,7 @@
     <!-- FOOTER -->
     <footer class="source-footer">
       <div>
-        <strong>Sources &amp; Grounding:</strong> Open Health Co-op Master Repository (coop-parameters.yaml, actuarial-model.py, legal/01&ndash;04, jurisdictions/us-nc &amp; eu-fr), Coop.EconomicEngine Elixir Spec, and historical institutional studies (Beito 2000; Michels 1911; Ostrom 1990; Starr 1982).
+        <strong>Sources &amp; Grounding:</strong> Open Health Co-op Master Repository (economics/open-health-coop.yaml, economics/open-health-coop.py, docs/open-health-coop/legal/01&ndash;04, docs/open-health-coop/jurisdictions/us-nc &amp; eu-fr), Coop.EconomicEngine Elixir Spec, and historical institutional studies (Beito 2000; Michels 1911; Ostrom 1990; Starr 1982).
       </div>
       <div class="mono">DUAL LICENSE: CODE (MIT) &bull; TEMPLATES &amp; RESEARCH (CC-BY-SA-4.0)</div>
     </footer>
@@ -1981,8 +1981,8 @@ indemnity balances, and vested patronage equity back to Treasury/restitution.`
     function getCurrentDocPayload() {
       if (appState.activeDoc === `yaml`) {
         return {
-          filename: `coop-parameters.yaml`,
-          title: `config/coop-parameters.yaml`,
+          filename: `open-health-coop.yaml`,
+          title: `economics/open-health-coop.yaml`,
           desc: `Single source of truth synced to your current simulator parameters.`,
           content: generateDynamicYaml(),
           mime: `text/plain`

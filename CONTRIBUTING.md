@@ -13,16 +13,16 @@ We actively seek contributions across four main domains:
 - Running Python/Elixir actuarial simulations under high-inflation, severe crop loss, or unexpected claim shock scenarios.
 - Refining the $250,000 risk escrow cap and retirement wealth conversion parameters.
 
-### B. Legal & Governance Overlays (`/coop_network/open_health_coop/legal` & `/docs`)
+### B. Legal & Governance Overlays (`/docs/open-health-coop/legal` & `/docs`)
 - Stress-testing state-specific Direct Primary Care (DPC) safe-harbor compliance.
 - Auditing MSO non-clinical service agreements to ensure 100% compliance with Corporate Practice of Medicine (CPOM) regulations across different jurisdictions.
 - Expanding legal overlays for international jurisdictions (e.g., French SCIC, UK Community Benefit Societies, Canadian Co-ops).
 
-### C. Software Engine & Data Protocols (`/coop_network` & `/schemas`)
+### C. Software Engine & Data Protocols (`/coop_network` & `/docs/schemas`)
 - Expanding the Elixir BEAM state machine implementation (`Coop.EconomicEngine`).
 - Writing unit and integration tests (`mix test`) for zero-tolerance fraud triggers and Subchapter T allocation edge cases.
 - Enhancing the Layer 2 gRPC/OpenAPI federation protocol schemas
-  (`schemas/coop_federation.proto` and `schemas/coop_federation.yaml`).
+  (`docs/schemas/coop_federation.proto` and `docs/schemas/coop_federation.yaml`).
 
 ### D. Documentation & Case Studies (`/docs`)
 - Editing research papers for clarity, academic rigor, and peer review.
