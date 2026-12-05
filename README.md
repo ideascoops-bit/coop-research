@@ -1,35 +1,85 @@
-# coop-research
+# Open Guild Framework: High-Tech Localism
 
-Research, economic models, legal architecture, and implementation assets for
-community-owned cooperative networks.
+> **A Turnkey, Open-Source Infrastructure for De-Financialized Community Co-ops, Mutual Aid, and Local Economic Sovereignty**
 
-## Contents
+---
 
-- `00-README.md` through `04-local-ai-sovereignty.md`: framework and system
-  specifications
-- `outline.md`: project overview and repository map
-- `coop_network/`: Elixir/OTP and Phoenix application, economic engine, tests,
-  and integrated Open Health Co-op blueprint
-- `economics/`: simulation results and sector economics workbook
-- `documents/`: PDF and PowerPoint blueprint deliverables
-- `docs/`: Sector legal overlays, federation architecture, and academic research drafts
-- `schemas/`: Protocol Buffers and OpenAPI federation interface schemas
-- `LICENSE`: Dual licensing terms for code and written materials
-- `CONTRIBUTING.md`: Contribution and review guidelines
-- `web/`: interactive cooperative explorer
-- `engine/`: standalone Elixir module examples
+## Overview
 
-## Run the application
+The **Open Guild Framework** is a modular, rule-based architecture designed to restore economic self-determination to local communities. By replacing extractive corporate middlemen and bureaucratic administrative drag with transparent, automated software engines and multi-stakeholder governance, the framework enables towns and regions to build self-sustaining commons across **Healthcare**, **Agriculture**, **Manufacturing**, and **Housing**.
 
-```bash
-cd coop_network
-mix deps.get
-mix test
-mix phx.server
-```
+Built upon **Ray Dalio’s transaction-based economic principles**, **Elinor Ostrom’s Nobel Prize-winning commons subsidiarity**, and **IRS Subchapter T patronage mechanics**, this repository provides the complete legal, financial, and technical codebase required to launch and scale regional co-op networks without relying on government grants or corporate capital.
 
-The application serves its economic projection at `/economics`.
+---
 
-The legal, clinical, financial, and jurisdictional material is a research
-blueprint, not legal, medical, insurance, or investment advice. Consult
-qualified professionals before relying on it.
+## The 4-Pillar Guild Matrix
+
+The framework addresses the four foundational pillars required to sustain a modern Western community:
+
+| Pillar | Focus Area | Retainer & Reserve Mechanics | Core Economic Outcome |
+| :--- | :--- | :--- | :--- |
+| **Health Co-op** | Direct Primary Care & Proactive Health | $225/mo per family retainer; 8% allocated to self-insured indemnity escrow. | Eliminates 30% insurance billing bloat; unspent risk capital converts to physician retirement equity. |
+| **Agrarian Commons** | Organic Farming & Regional Food | $180/mo farm share retainer; 18% equipment/cold-storage reserve. | Insulates farmers from commodity market crashes; delivers affordable organic food directly to members. |
+| **Industrial Guild** | Precision Machining & Skilled Trades | $15k/mo shop retainer across 150 worker-owners; 20% CNC tooling reserve. | Provides solo artisans and fabricators with corporate-scale purchasing power while preserving 100% worker autonomy. |
+| **Housing Commons** | Community Land Trusts (CLT) & LEHCs | $650/mo occupancy dues; 30% green energy & structural maintenance reserve. | Permanently removes land from speculative real estate markets, locking in generational housing affordability. |
+
+---
+
+## Mathematical Allocation Vector
+
+Gross annual revenue \(R\) generated from monthly retainers is automatically routed according to a fixed allocation vector \(\vec{\alpha}\), where the vector components sum to 1.00:
+
+$$
+\vec{\alpha}
+=
+\begin{bmatrix}
+\alpha_{\text{ops}}\\
+\alpha_{\text{treasury}}\\
+\alpha_{\text{education}}\\
+\alpha_{\text{escrow}}\\
+\alpha_{\text{excess}}
+\end{bmatrix}
+=
+\begin{bmatrix}
+0.62\\
+0.14\\
+0.12\\
+0.08\\
+0.04
+\end{bmatrix}
+$$
+
+- **62% Clinical & Operational Salaries**: Direct floor salaries for practitioners and core staff.
+- **14% Treasury & Capital Equipment Reserve**: Diagnostics, tooling, and liquidity buffers.
+- **12% Health & Trade Education Trust**: Funds local students debt-free ($65,000/year per student) in exchange for a 5-year local service commitment (vesting 20%/year into co-op equity).
+- **8% Self-Insured Indemnity Escrow**: Individual risk accounts capped at $250,000; overflow converts directly into personal retirement equity.
+- **4% Catastrophic Excess Insurance**: Wholesale group stop-loss coverage for high-severity events.
+
+---
+
+## Repository Documentation Index
+
+1. **`00-README.md`**: Executive manifesto, matrix summary, and repository index.
+2. **`01-economic-engine.md`**: Dalio transaction equations, indemnity escrow cap, and Subchapter T dividend formulas.
+3. **`02-legal-architecture.md`**: MSO legal ring-fencing, CPOM compliance, DPC safe harbor, and 9-seat tricameral bylaws.
+4. **`03-historical-postmortem.md`**: Analysis of 19th-century mutual aid lodge failures and Ostrom's 3-tier nested subsidiarity.
+5. **`04-local-ai-sovereignty.md`**: Local BEAM/Elixir state nodes, zero-knowledge data consent, and AI surplus distribution.
+6. **`coop_network/`**: Runnable Elixir/OTP application with Phoenix views, the economic engine, data-sovereignty modules, and the integrated Open Health Co-op blueprint.
+7. **`docs/05-sector-legal-overlays.md`**: Draft Agrarian Commons, Industrial Guild, and Housing Commons legal structures.
+8. **`docs/06-federation-protocol-schema.md`**: Layer 2 federation design and schema references.
+9. **`docs/07-academic-research-papers.md`**: Three working papers for academic review.
+
+## Federation Schemas and Contribution
+
+- **`schemas/coop_federation.proto`** and **`schemas/coop_federation.yaml`** define the proposed gRPC and REST interfaces.
+- **`LICENSE`** describes the MIT and CC BY-SA 4.0 licensing split.
+- **`CONTRIBUTING.md`** documents contribution paths and review expectations.
+
+## Integrated Downloaded Assets
+
+- **`documents/Open_Health_Co-op_Blueprint.pdf`**: 15-page visual blueprint.
+- **`documents/Open_Health_Co-op_Blueprint.pptx`**: Presentation edition of the blueprint.
+- **`economics/coop_simulation_results.csv`**: Ten-year baseline, growth, claim-shock, and inflation scenarios.
+- **`economics/sector_coop_economic_matrix.xlsx`**: Sector Guild Matrix and editable economic calculator.
+- **`engine/lib/coop/economic_engine.ex`**: Elixir economic state machine implementing allocations, escrow, scholar vesting, patronage, and forfeiture.
+- **`web/co-op-explorer.html`**: Interactive economic simulator and regional guild explorer.

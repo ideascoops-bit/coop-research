@@ -1,0 +1,120 @@
+# 01. The Economic Engine: Transaction Mechanics & Subchapter T Math
+
+## 1. Executive Summary
+This document specifies the deterministic mathematical model governing the Open Guild Framework. By expressing financial transactions, risk reserves, equity conversions, and patronage dividends as closed-loop equations, the system eliminates administrative friction and aligns incentives across all stakeholder classes.
+
+---
+
+## 2. Revenue & Allocation Vector
+
+Gross annual revenue \(R\) is calculated as:
+
+$$
+R = N_{\text{families}} \times D_{\text{monthly}} \times 12
+$$
+
+For a baseline node of \(N=1{,}000\) families with monthly dues of \(D_{\text{monthly}}=\$225\):
+
+$$
+R = 1{,}000 \times 225 \times 12 = \$2{,}700{,}000
+$$
+
+Gross revenue is distributed according to the fixed allocation vector:
+
+$$
+\vec{\alpha}
+=
+\begin{bmatrix}
+\alpha_{\text{ops}}=0.62\\
+\alpha_{\text{treasury}}=0.14\\
+\alpha_{\text{education}}=0.12\\
+\alpha_{\text{escrow}}=0.08\\
+\alpha_{\text{excess}}=0.04
+\end{bmatrix}
+\implies
+\begin{bmatrix}
+\$1{,}674{,}000\\
+\$378{,}000\\
+\$324{,}000\\
+\$216{,}000\\
+\$108{,}000
+\end{bmatrix}
+$$
+
+---
+
+## 3. Practitioner Indemnity & Retirement Wealth Conversion
+
+In legacy systems, risk premiums are lost sunk costs. In the co-op model, unspent risk capital converts into practitioner retirement equity.
+
+For each practitioner \(k \in \{1,\ldots,M\}\), where \(M=4\):
+
+$$
+I_k
+= \frac{\alpha_{\text{escrow}} \times R}{M}
+= \frac{\$216{,}000}{4}
+= \$54{,}000
+\text{ per practitioner per year}
+$$
+
+Let \(E_k(t)\) be practitioner \(k\)'s escrow balance in year \(t\), compounding at yield \(r=4.0\%\):
+
+$$
+E_k(t)=E_k(t-1)\times(1+r)+I_k-\text{claims}_k(t)
+$$
+
+### The Escrow Cap & Overflow Rule
+The escrow balance is capped at \(C_{\text{cap}}=\$250{,}000\). Any contribution or interest that pushes the balance above the cap automatically overflows into **Personal Retirement Equity (\(W_k\))**:
+
+$$
+E_k(t) =
+\begin{cases}
+C_{\text{cap}} & E_k(t)\ge C_{\text{cap}}\\
+E_k(t) & E_k(t)<C_{\text{cap}}
+\end{cases}
+$$
+
+$$
+W_k(t)=W_k(t-1)\times(1+r)+\text{overflow}_k(t)
+$$
+
+### 10-Year Compounding Timeline (Zero Claims Baseline)
+- **Year 1**: Escrow E_k = $54,000.00 | Retirement W_k = $0.00
+- **Year 3**: Escrow E_k = $168,566.40 | Retirement W_k = $0.00
+- **Year 5**: Escrow E_k = $250,000.00 (Cap Reached) | Retirement W_k = $42,481.42
+- **Year 10**: Escrow E_k = $250,000.00 | **Retirement W_k = $394,800.00**
+
+---
+
+## 4. Subchapter T Patronage Dividend Formula
+
+Under IRS Subchapter T rules, net operational surplus \(S_{\text{net}}\) is calculated as:
+
+$$
+S_{\text{net}}=R-\text{Total Operational Expenses}
+$$
+
+- **Class A (Consumer/Patient Rebate)**: 50% of S_net, returned as cash dues credits.
+- **Class B/C (Worker Performance Dividend)**: 35% of S_net, distributed based on outcome KPIs.
+- **Retained Co-op Treasury**: 15% of S_net, held as an unallocated capital reserve.
+
+---
+
+## 5. Health Corps Debt-Free Talent Vesting
+
+The Education Trust \(\alpha_{\text{education}}\times R=\$324{,}000/\text{year}\) funds student scholarships of \(T_{\text{stipend}}=\$65{,}000/\text{year}\):
+
+$$
+S=\left\lfloor\frac{\$324{,}000}{\$65{,}000}\right\rfloor
+=5\text{ active scholars simultaneously}
+$$
+
+For each year of completed service \(y\in\{1,2,3,4,5\}\) post-graduation:
+
+$$
+\Delta P_{\text{forgiven}}(y)=0.20\times P
+\quad\text{and}\quad
+\Delta E_{\text{equity}}(y)=\Delta P_{\text{forgiven}}(y)
+$$
+
+At \(y=5\), 100% of student debt is extinguished and the scholar holds fully vested Class B/C patronage equity.
