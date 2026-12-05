@@ -6,9 +6,8 @@
 
 This directory is an integrated copy of the blueprint in
 `wiggy-ideas/open-health-coop`. It complements the BEAM runtime modules and
-`/economics` view in `coop_network`. `repomix-output.md` is a packed reference
-snapshot; the original files in this directory are the canonical editable copy
-within this repository.
+`/economics` view in `coop_network`. The files in this directory are the
+canonical editable blueprint copy within this repository.
 
 ## The Problem
 Modern healthcare is strained by three misaligned incentives:

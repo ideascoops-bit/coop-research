@@ -48,7 +48,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 
 ## Repository Documentation Index
 
-1. **`00-README.md`**: Executive manifesto, matrix summary, and repository index.
+1. **`docs/README.md`**: Executive manifesto, matrix summary, and documentation index.
 2. **`01-economic-engine.md`**: Dalio transaction equations, indemnity escrow cap, and Subchapter T dividend formulas.
 3. **`02-legal-architecture.md`**: MSO legal ring-fencing, CPOM compliance, DPC safe harbor, and 9-seat tricameral bylaws.
 4. **`03-historical-postmortem.md`**: Analysis of 19th-century mutual aid lodge failures and Ostrom's 3-tier nested subsidiarity.
@@ -70,5 +70,5 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 - **`documents/Open_Health_Co-op_Blueprint.pptx`**: Presentation edition of the blueprint.
 - **`economics/coop_simulation_results.csv`**: Ten-year baseline, growth, claim-shock, and inflation scenarios.
 - **`economics/sector_coop_economic_matrix.xlsx`**: Sector Guild Matrix and editable economic calculator.
-- **`engine/lib/coop/economic_engine.ex`**: Elixir economic state machine implementing allocations, escrow, scholar vesting, patronage, and forfeiture.
+- **`coop_network/lib/coop/economic_engine.ex`**: Elixir economic state machine implementing allocations, escrow, scholar vesting, patronage, and forfeiture.
 - **`web/co-op-explorer.html`**: Interactive economic simulator and regional guild explorer.

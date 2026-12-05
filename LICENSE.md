@@ -4,7 +4,7 @@ This repository is dual-licensed to foster open-source software development whil
 
 ## 1. Software & Code Assets (MIT License)
 
-All software source code, Elixir modules, Python simulation scripts, gRPC/OpenAPI schemas, configuration templates, and the interactive web application contained in `coop_network/`, `engine/`, `economics/`, `schemas/`, and `web/` are licensed under the **MIT License**.
+All software source code, Elixir modules, Python simulation scripts, gRPC/OpenAPI schemas, configuration templates, and the interactive web application contained in `coop_network/`, `economics/`, `schemas/`, and `web/` are licensed under the **MIT License**.
 
 Copyright (c) 2026 Open Guild Framework Contributors
 

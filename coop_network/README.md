@@ -19,7 +19,6 @@ models, milestone-gated escrow, and a Subchapter T economic engine.
   - `operations/`: Clinical workflow, outcome metrics, and data-consent rules
   - `research/`: Historical precedents and federated scaling architecture
   - `jurisdictions/`: North Carolina and France/EU overlays
-  - `repomix-output.md`: Packed repository reference snapshot
 
 The detailed architectural specification is also maintained in
 `../coop-research/`. Legal, economic, clinical, and jurisdictional templates
