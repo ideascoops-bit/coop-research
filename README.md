@@ -29,25 +29,14 @@ The framework addresses the four foundational pillars required to sustain a mode
 
 Gross annual revenue \(R\) generated from monthly retainers is automatically routed according to a fixed allocation vector \(\vec{\alpha}\), where the vector components sum to 1.00:
 
-$$
-\vec{\alpha}
-=
-\begin{bmatrix}
-\alpha_{\text{ops}}\\
-\alpha_{\text{treasury}}\\
-\alpha_{\text{education}}\\
-\alpha_{\text{escrow}}\\
-\alpha_{\text{excess}}
-\end{bmatrix}
-=
-\begin{bmatrix}
-0.62\\
-0.14\\
-0.12\\
-0.08\\
-0.04
-\end{bmatrix}
-$$
+| Allocation component | Share |
+| :--- | ---: |
+| Clinical and operational salaries | 62% |
+| Treasury and capital equipment reserve | 14% |
+| Health and trade education trust | 12% |
+| Self-insured indemnity escrow | 8% |
+| Catastrophic excess insurance | 4% |
+| **Total** | **100%** |
 
 - **62% Clinical & Operational Salaries**: Direct floor salaries for practitioners and core staff.
 - **14% Treasury & Capital Equipment Reserve**: Diagnostics, tooling, and liquidity buffers.
