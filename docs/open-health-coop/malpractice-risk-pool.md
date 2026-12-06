@@ -18,4 +18,4 @@ In traditional fee-for-service healthcare:
 ### Tier 3: Cooperative Captive Excess Policy (`$250,000 – $2,000,000`)
 * **Mechanism:** 4% of Cooperative gross revenue (`$108,000/yr`) purchases a wholesale group excess liability policy covering claims above the `$250,000` individual retention.
 * **Why Premiums Drop Dramatically:** Because the excess carrier sits behind a `$250,000` first-loss deductible *and* claims are resolved via standalone binding medical-legal arbitration rather than unpredictable jury trials, excess premiums are a fraction of standard primary malpractice coverage.
-* **Criminal Carve-Out:** Any felony, intentional fraud, or gross malice automatically voids Tier 3 coverage, leaving the bad actor personally liable and protecting the Cooperative's loss history.
+* **Misconduct Procedure:** A felony, intentional fraud, or gross malice matter requires a hearing and written adjudicator or arbitration-panel finding. Coverage treatment remains subject to policy terms and specialist review. Verified victim restitution is paid first; only residual amounts may be retained by the Cooperative.

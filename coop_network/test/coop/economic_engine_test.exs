@@ -33,4 +33,20 @@ defmodule Coop.EconomicEngineTest do
     assert vested.years_served == 5
     assert vested.vested_equity == 65_000.0
   end
+
+  test "pays restitution before retaining misconduct-account residual in treasury" do
+    state = EconomicEngine.new()
+
+    physician = %EconomicEngine.PhysicianAccount{
+      escrow_balance: 100_000.0,
+      retirement_equity: 50_000.0
+    }
+    state = %{state | physicians: Map.put(state.physicians, 1, physician)}
+
+    result = EconomicEngine.enforce_fraud_trigger(state, 1, 40_000.0)
+
+    assert result.treasury_balance == 110_000.0
+    assert result.physicians[1].escrow_balance == 0.0
+    assert result.physicians[1].retirement_equity == 0.0
+  end
 end

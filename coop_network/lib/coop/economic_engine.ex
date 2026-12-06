@@ -202,13 +202,14 @@ defmodule Coop.EconomicEngine do
     unvested_principal * (1.0 + interest_rate * 10.0)
   end
 
-  @doc "Enforces zero-tolerance fraud trigger resulting in immediate equity forfeiture."
-  def enforce_fraud_trigger(state, physician_id) do
+  @doc "Enforces a misconduct finding, paying restitution before retaining the residual in treasury."
+  def enforce_fraud_trigger(state, physician_id, restitution_amount \\ 0.0) do
     case Map.fetch(state.physicians, physician_id) do
       {:ok, bad_actor} ->
-        forfeited_amount = bad_actor.escrow_balance + bad_actor.retirement_equity
-        # Forfeited equity shifts into co-op treasury reserve
-        updated_treasury = state.treasury_balance + forfeited_amount
+        available_amount = bad_actor.escrow_balance + bad_actor.retirement_equity
+        restitution_paid = min(max(restitution_amount, 0.0), available_amount)
+        residual_to_treasury = available_amount - restitution_paid
+        updated_treasury = state.treasury_balance + residual_to_treasury
 
         updated_physicians =
           Map.put(state.physicians, physician_id, %PhysicianAccount{id: physician_id})

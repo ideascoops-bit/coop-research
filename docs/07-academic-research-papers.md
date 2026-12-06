@@ -10,7 +10,7 @@ specific review before publication or operational use.
 # Paper 1: Macroeconomic Architecture & Actuarial Modeling of Closed-Loop Cooperative Guilds
 
 ## Abstract
-Traditional fee-for-service and third-party insurance frameworks inject substantial friction into essential consumer markets—consuming 20% to 30% of top-line revenue in administrative processing, claim adjudication, and executive extraction. This paper presents a closed-loop macroeconomic model grounded in transaction-based accounting principles (Ray Dalio framework) and IRS Subchapter T cooperative taxation (`26 U.S.C. §§ 1381–1388`). We prove mathematically that a deterministic revenue allocation vector ($\vec{\alpha}$) paired with capped self-insured risk accounts ($250,000 threshold) eliminates third-party extraction while converting unspent risk capital into individual practitioner retirement equity.
+Traditional fee-for-service and third-party insurance frameworks inject substantial friction into essential consumer markets—consuming 20% to 30% of top-line revenue in administrative processing, claim adjudication, and executive extraction. This working paper presents a modeled transaction framework grounded in transaction-based accounting principles (the Ray Dalio framework) and IRS Subchapter T cooperative taxation (`26 U.S.C. §§ 1381–1388`). It can demonstrate arithmetic consistency for a deterministic allocation vector ($\vec{\alpha}$) paired with capped risk accounts ($250,000 threshold), but it does not prove legal validity, insurance viability, tax treatment, or elimination of third-party extraction.
 
 ## 1. Mathematical Formulation of the Allocation Vector ($\vec{\alpha}$)
 
@@ -81,13 +81,15 @@ To prevent board capture by either demagogic consumer blocs or self-serving work
 - **Class B (Worker / Clinician Members)**: 3 Seats (33.3% vote). Focus: Fair compensation, clinical autonomy, and workplace safety.
 - **Class C (Research / Stewardship Members)**: 2 Seats (22.2% vote). Focus: Soil health, academic rigor, data privacy, and long-term capital preservation.
 
-No single class holds an absolute majority. Major capital expenditures, fee adjustments, or policy changes require a supermajority (6 of 9 seats), forcing consensus across stakeholder classes.
+No single class holds an absolute majority. Major capital expenditures, fee adjustments, or policy changes require a supermajority of 7 of 9 seats plus approval by a majority of both Class A and Class B.
 
-## 3. Zero-Tolerance Fraud & Felony Expulsion Triggers
+## 3. Misconduct Findings & Restitution
 
-To protect co-op assets from bad-actor malfeasance or regulatory sabotage, Article VII of the Master Bylaws establishes automated equity forfeiture triggers:
-- Any member or practitioner convicted of felony fraud, intentional malpractice, or severe breach of fiduciary duty is immediately terminated from membership.
-- Upon felony termination, the bad actor's accrued Class B equity and risk escrow accounts are automatically forfeited back to the Co-op Capital Treasury for **zero consideration**, eliminating financial incentives for internal corruption.
+To protect co-op assets from bad-actor malfeasance or regulatory sabotage, Article VII of the Master Bylaws establishes a due-process misconduct procedure:
+- An alleged violation is heard by the applicable adjudicator or arbitration panel.
+- Membership and voting rights may be revoked only after a written finding of misconduct.
+- Verified victim restitution is paid first from applicable escrow, equity, and other responsible-party funds.
+- Only balances remaining after restitution may be retained in the Co-op Capital Treasury.
 
 ---
 

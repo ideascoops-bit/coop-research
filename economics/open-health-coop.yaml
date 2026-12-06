@@ -31,7 +31,7 @@ malpractice_ring_fence:
   individual_capital_account_cap_usd: 250000
   group_excess_coverage_per_claim_usd: 2000000
   arbitration_forum: "Private Medical-Legal Panel"
-  criminal_forfeiture_trigger: "Immediate expulsion and 100% equity/account forfeiture upon felony or gross malice finding"
+  misconduct_trigger: "Written adjudicator or arbitration-panel finding after a hearing; restitution first, then remaining balance may go to treasury"
 
 health_corps_sponsorship:
   max_annual_tuition_and_stipend_usd: 65000

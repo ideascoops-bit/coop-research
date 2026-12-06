@@ -173,7 +173,7 @@ end
 
 - **Clinical & Research Operations (62%)**: Compensates 4 primary care physicians at $260,000 each, 2 clinical nutritionists at $95,000 each, 1 clinical outcomes researcher at $110,000, 3 care coordinators at $75,000 each, and $109,000 in clinic overhead.
 - **Equipment & Treasury Reserve (14%)**: Funds point-of-care diagnostic equipment, local server node hardware, and liquidity reserves.
-- **Health Corps Education Trust (12%)**: Funds up to 5 full-time local scholars simultaneously at $65,000 per year for tuition and living stipends.
+- **Health Corps Education Trust (12%)**: The modeled $324,000 annual allocation covers four $65,000 scholar-years per year. The number of overlapping five-year commitments and their continuing funding remain to be modeled.
 - **Physician Indemnity Escrow (8%)**: Deposits $54,000 per year into each physician's escrow account. Accounts cap at $250,000; overflow compounds into physician retirement equity.
 - **Captive Excess Umbrella (4%)**: Purchases wholesale catastrophic group excess liability policies covering claims from $250,000 to $2,000,000 or more.
 
@@ -203,7 +203,7 @@ Voting power is distributed proportionally among consumers, clinical practitione
 
 1. **One-Member, One-Vote**: Governance power is decoupled from financial capital contributions. Every member within a class holds exactly one vote.
 2. **Staggered Term Limits**: Directors serve staggered two-year terms, capped at a maximum of three consecutive terms (6 years total).
-3. **Automated Fraud & Felony Triggers**: Any intentional data falsification, felony conviction, or gross malice executes an immediate, software-enforced termination of membership. All unvested and vested patronage equity is forfeited to satisfy victim restitution and treasury recovery.
+3. **Misconduct Findings**: Alleged intentional data falsification or gross malice is heard before the applicable adjudicator or arbitration panel. A written finding may lead to termination. Verified victim restitution is paid first, and only residual account balances may be retained by the treasury.
 
 ## 7. Technical Implementation Roadmap
 

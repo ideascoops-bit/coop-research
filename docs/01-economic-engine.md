@@ -82,7 +82,7 @@ $$
 - **Year 1**: Escrow E_k = $54,000.00 | Retirement W_k = $0.00
 - **Year 3**: Escrow E_k = $168,566.40 | Retirement W_k = $0.00
 - **Year 5**: Escrow E_k = $250,000.00 (Cap Reached) | Retirement W_k = $42,481.42
-- **Year 10**: Escrow E_k = $250,000.00 | **Retirement W_k = $394,800.00**
+- **Year 10**: Escrow E_k = $250,000.00 | **Retirement W_k = $398,330.00** (reported by the current engine/CSV; model consistency still needs validation)
 
 ---
 
@@ -106,8 +106,12 @@ The Education Trust \(\alpha_{\text{education}}\times R=\$324{,}000/\text{year}\
 
 $$
 S=\left\lfloor\frac{\$324{,}000}{\$65{,}000}\right\rfloor
-=5\text{ active scholars simultaneously}
+=4\text{ scholar-years funded per year}
 $$
+
+This annual allocation does not by itself establish how many overlapping
+five-year commitments the Trust can sustain. Cohort size and the funding source
+for continuing commitments remain to be modeled.
 
 For each year of completed service \(y\in\{1,2,3,4,5\}\) post-graduation:
 

@@ -2,6 +2,15 @@
 
 This document serves as the master academic citation index and annotated bibliography for the Open Guild Framework repository context (`ideascoops-bit/coop-research`). It compiles the primary empirical studies, working papers, legal statutes, and policy reports supporting the cooperative models for housing, healthcare, student debt relief, childcare, and local economic development.
 
+## Source-quality legend
+
+- **Primary / authoritative**: statutes, court opinions, regulator or government publications, or peer-reviewed primary research.
+- **Secondary / corroborating**: reputable institutional, nonprofit, or academic summaries that support but do not independently establish a model assumption.
+- **Weak / provisional**: marketing reports, campus projects, media, capstones, or uncited metrics requiring independent verification.
+
+The repository and its generated code are implementation artifacts, not sources of
+empirical or legal support, and are tracked separately under project status.
+
 ---
 
 ## Section I: Housing, Credit Lotteries, and Demographic Renewal
@@ -59,6 +68,7 @@ This document serves as the master academic citation index and annotated bibliog
 ## Section II: Student Debt, Higher Education, and Opportunity Costs
 
 ### 7. Catherine, Sylvain, and Constantine Yannelis. (2021)
+* **Source Quality**: Primary / authoritative
 * **Full Title**: *The Distributional Effects of Student Loan Forgiveness*
 * **Publication**: NBER Working Paper 28175 / University of Chicago Booth School of Business
 * **Direct Web Link**: [NBER Working Paper 28175](https://www.nber.org/papers/w28175)
@@ -72,6 +82,7 @@ This document serves as the master academic citation index and annotated bibliog
 * **Key Findings**: Tracks the 20% decline in U.S. total fertility rates between 2007 and 2020. Confirms that fertility declines are widespread across demographic groups and driven by cumulative financial pressure during prime childbearing years.
 
 ### 9. Future Family Research Group. (2021)
+* **Source Quality**: Weak / provisional
 * **Full Title**: *New Data From Future Family Shows Student Debt Crisis Holds Back American Fertility Rates*
 * **Publication**: Future Family Research Series
 * **Direct Web Link**: [Future Family Research Press Release](https://www.futurefamily.com/)
@@ -132,12 +143,14 @@ This document serves as the master academic citation index and annotated bibliog
 * **Key Findings**: Details PCPI governance covering 50,000 families, where parent co-teaching reduces tuition overhead while building local social capital.
 
 ### 18. Barton, Isabela, Nadia Cheng, Emi Miyazaki, and Natalie Seah. (2024)
+* **Source Quality**: Weak / provisional
 * **Full Title**: *Declining Fertility Rates in the United States*
 * **Publication**: RPubs Capstone / RStudio
 * **Direct Web Link**: [RPubs Capstone Series](https://rpubs.com/)
 * **Key Findings**: County-level predictive modeling identifies annual housing costs, childcare expenses, and healthcare overhead as the three strongest statistical predictors of birth rate declines.
 
 ### 19. Family Care & Logistics Research Series. (2025)
+* **Source Quality**: Weak / provisional
 * **Full Title**: *Childcare Equality and Progress Report*
 * **Publication**: Family Logistics Media
 * **Direct Web Link**: [Childcare Equality & Progress Brief](https://us.coop/)
@@ -145,9 +158,24 @@ This document serves as the master academic citation index and annotated bibliog
 
 ---
 
-## Section V: Repository Assets & Codebase
+## Section V: Legal Authorities
 
-### 20. Open Guild Framework Repository. (2026)
-* **Full Title**: *coop-research: Open Guild Framework & High-Tech Localism Implementation Codebase*
-* **Repository Identifier**: `ideascoops-bit/coop-research`
-* **Contents**: Elixir/OTP state engine, Phoenix economic web explorer, Subchapter T legal templates, Protocol Buffer v3 schemas, and 10-year actuarial simulation models.
+### 20. North Carolina General Statutes, § 58-3-8
+* **Source Quality**: Primary / authoritative
+* **Topic**: Qualifying medical direct primary care agreements and insurance regulation.
+* **Use**: Statutory requirements and exclusions require counsel review before relying on the project overlay.
+
+### 21. *King v. Bryant*, 369 N.C. 451 (2017)
+* **Source Quality**: Primary / authoritative
+* **Topic**: North Carolina medical arbitration agreements and fiduciary-duty analysis.
+* **Use**: Drafting guidance only; enforceability depends on the complete agreement and implementation.
+
+### 22. 26 U.S.C. §§ 1381-1388
+* **Source Quality**: Primary / authoritative
+* **Topic**: Subchapter T cooperative taxation and patronage distributions.
+* **Use**: Requires co-op tax counsel to determine the project's allocation, notice, and distribution mechanics.
+
+### 23. *American Medical Association v. United States*, 317 U.S. 519 (1943)
+* **Source Quality**: Primary / authoritative
+* **Topic**: Antitrust proceedings involving Group Health Association and physician boycott activity.
+* **Use**: Historical and antitrust context; not a blanket safe harbor for this project.

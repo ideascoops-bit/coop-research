@@ -32,8 +32,10 @@ To solve Robert Michels' *Iron Law of Oligarchy* (where administrative cliques h
 
 ---
 
-## 4. Zero-Tolerance Fraud & Expulsion Triggers
+## 4. Fraud Findings, Expulsion & Restitution
 
-If a member, practitioner, or officer commits financial fraud or breaches co-op bylaws:
-1. Membership and voting rights are immediately revoked.
-2. Unvested equity is forfeited, and escrow balances are swept back into the general treasury reserve.
+If a member, practitioner, or officer is accused of fraud or a bylaw breach:
+1. The matter proceeds to a hearing before the applicable adjudicator or arbitration panel.
+2. Membership and voting rights may be revoked only upon a written finding of misconduct.
+3. Verified victim restitution is paid first from the affected account and escrow balances.
+4. Only amounts remaining after restitution may be retained in the general treasury reserve.

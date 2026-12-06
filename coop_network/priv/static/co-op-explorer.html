@@ -1646,9 +1646,9 @@
       health: {
         name: `Healthcare Co-op (DPC & Risk Pool)`,
         badge: `PILLAR 01`,
-        revenue: `Flat Direct Primary Care (DPC) family retainer ($225/mo = $2,700/yr; $2.7M/yr at 1,000 families). Exempt from commercial insurance underwriting via 30-day pro-rata cancellation safe harbors.`,
+        revenue: `Flat Direct Primary Care (DPC) family retainer ($225/mo = $2,700/yr; $2.7M/yr at 1,000 families). The North Carolina statutory treatment applies to qualifying agreements; Co-op/MSO contracting and fee collection require counsel review.`,
         reserves: `8% of revenue funds individual MD Indemnity Capital Accounts ($54k/MD/yr). Once capped at $250,000 (Year 5), ongoing allocations overflow into personal retirement equity. 4% buys wholesale $250k–$2M excess coverage.`,
-        education: `12% of revenue ($324k/yr) funds the Health Corps Education Trust: $65,000/yr stipends for 5 simultaneous MD, RDN, and clinical research scholars, vesting 20%/yr over 5 local service years.`,
+        education: `12% of revenue ($324k/yr) covers four $65,000 scholar-years annually. The number of overlapping five-year commitments and their continuing funding remain to be modeled.`,
         governance: `9-seat tricameral board (4 Class A Patients, 3 Class B Practitioners, 2 Class C Researchers). Independent clinician PLLCs contract with the non-clinical Co-op MSO to satisfy CPOM statutes.`
       },
       agrarian: {
@@ -1827,7 +1827,7 @@ malpractice_ring_fence:
   group_excess_coverage_per_claim_usd: 2000000
   annual_reserve_yield_rate: ${(sim.r).toFixed(3)}
   arbitration_forum: "Private Medical-Legal Panel"
-  criminal_forfeiture_trigger: "Immediate expulsion and 100% equity forfeiture"
+  misconduct_trigger: "Written finding after a hearing; restitution first, then residual to treasury"
 
 health_corps_sponsorship:
   max_annual_tuition_and_stipend_usd: 65000
@@ -1946,10 +1946,11 @@ end`
 - 35% distributed to Class B & C Members (service hours & preventative KPIs)
 - 15% retained in unallocated Cooperative treasury reserves
 
-## Article V — Automatic Expulsion & Equity Forfeiture
-Criminal acts, intentional fraud, or gross willful misconduct trigger
-automatic termination of membership and 100% forfeiture of voting rights,
-indemnity balances, and vested patronage equity back to Treasury/restitution.`
+## Article V — Misconduct Findings, Expulsion & Restitution
+Criminal acts, intentional fraud, or gross willful misconduct are decided
+through a hearing and written finding. Verified victim restitution is paid
+first from applicable accounts and equity; only residual amounts may go to the
+Treasury.`
       },
       jurisdiction: {
         filename: `jurisdictional-overlays.md`,
@@ -1961,8 +1962,7 @@ indemnity balances, and vested patronage equity back to Treasury/restitution.`
 - Co-op Statute: N.C. Gen. Stat. Chapter 54, Subchapter IV (Cooperative Associations)
 - Practitioner Entity: Professional LLC (PLLC) under N.C.G.S. Chapter 55B
 - Tax Classification: IRS Subchapter T (26 U.S.C. §§ 1381–1388)
-- DPC Insurance Safe Harbor (N.C.G.S. § 58-1-10): Non-insurance routine care
-  retainers with 30-day termination notice and pro-rata refund.
+- DPC agreements (N.C.G.S. § 58-3-8): qualifying written provider-patient agreements meeting the statutory terms are not insurance; the proposed Co-op/MSO contract and fee flow require counsel review.
 - Enforceable Arbitration (N.C.G.S. § 90-21.60 & King v. Bryant, 369 N.C. 451):
   Standalone plain-language addendum at enrollment, explicit right to counsel,
   emergency care carve-out, and 30-day post-signing revocation window.
@@ -2112,8 +2112,8 @@ indemnity balances, and vested patronage equity back to Treasury/restitution.`
         detail: `First $250,000 draws from the MD's Individual Indemnity Account; next tranche redeems the MD's vested Class B patronage equity at book value; remaining balance up to $2,000,000 is covered by the Co-op's wholesale Captive Excess Umbrella.`
       },
       fraud: {
-        title: `Zero-Tolerance Trigger: enforce_fraud_trigger/2`,
-        detail: `Upon felony, intentional fraud, or gross willful malice: Membership terminates automatically, Tier 3 excess coverage is voided as to the bad actor, and 100% of their escrow and vested equity is forfeited for victim restitution and Co-op Treasury recovery.`
+        title: `Misconduct Finding: enforce_fraud_trigger/3`,
+        detail: `Felony, intentional fraud, or gross willful malice requires a hearing and written finding. Coverage treatment remains subject to policy terms; verified victim restitution is paid first, and only residual escrow and vested equity may go to Co-op Treasury recovery.`
       }
     };
 
@@ -2151,7 +2151,7 @@ indemnity balances, and vested patronage equity back to Treasury/restitution.`
         failure: `Statutory Reserve Barriers ("Mobile Law")`,
         citation: `1910s US Insurance Legislation`,
         historical: `Commercial insurance lobbies passed statutory capital reserve mandates forcing small fraternal lodges to hold massive liquid reserves as if they were commercial underwriters.`,
-        mitigation: `Direct Primary Care (DPC) routine retainers stay exempt from insurance regulation via N.C.G.S. § 58-1-10 (30-day termination + pro-rata refund), while catastrophic risk sits with third-party wholesale stop-loss.`
+        mitigation: `N.C.G.S. § 58-3-8 addresses qualifying medical direct primary care agreements. It does not establish the proposed 30-day termination or pro-rata refund terms; Co-op/MSO contracting and catastrophic risk treatment require specialist review.`
       },
       {
         id: `boycotts`,
@@ -2187,7 +2187,7 @@ indemnity balances, and vested patronage equity back to Treasury/restitution.`
         failure: `Bad-Actor Fraud & Malpractice Moral Hazard`,
         citation: `Article V & Elixir Engine Spec`,
         historical: `Pooled malpractice policies hide negligent outliers behind shared premiums, while commercial insurers write off premiums as sunk expenses.`,
-        mitigation: `Unspent 8% indemnity allocations overflow into personal retirement equity after $250k (rewarding safety), while enforce_fraud_trigger/2 immediately expels bad actors and forfeits 100% of their escrow and equity.`
+        mitigation: `Unspent 8% indemnity allocations overflow into personal retirement equity after $250k (rewarding safety). For misconduct, enforce_fraud_trigger/3 applies restitution first and retains only the residual balance.`
       }
     ];
 

@@ -7,8 +7,8 @@
 * North Carolina prohibits lay corporations from employing physicians to practice medicine.
 * Each physician forms an independent **Professional LLC (PLLC)** registered with the North Carolina Medical Board (`N.C.G.S. § 55B-14`) and contracts with the Co-op MSO for facilities and administrative support.
 
-## 3. Direct Primary Care (DPC) Safe Harbor (`N.C.G.S. § 58-1-10`)
-* Routine DPC membership retainers are exempt from NC Department of Insurance (NCDOI) insurance regulation provided they are in writing, allow 30-day termination with pro-rata refund, and do not underwrite catastrophic hospital risk on the Co-op's balance sheet.
+## 3. Direct Primary Care (DPC) Agreements (`N.C.G.S. § 58-3-8`)
+* Section 58-3-8 provides that a qualifying medical direct primary care agreement is not insurance and is not subject to Chapter 58. It requires a written agreement signed by the primary care provider or the provider's agent and the patient or a qualifying family representative. The agreement must allow either party to terminate by written notice, specify the periodic fee, included services, duration and any automatic renewal periods, and prominently state that it is not health insurance. It does not itself establish a 30-day termination period, pro-rata refund, or the proposed allocation of catastrophic risk. The Co-op/MSO contracting and fee-collection structure requires North Carolina counsel review.
 
 ## 4. Enforceable Medical Arbitration (`N.C.G.S. § 90-21.60` & *King v. Bryant*)
 * Under *King v. Bryant*, 369 N.C. 451 (2017), medical arbitration agreements must be presented at initial membership enrollment as a **standalone, plain-language document**—never buried in intake fine print—with explicit notice of voluntary execution, right to counsel, emergency care carve-out, and a 30-day revocation window.

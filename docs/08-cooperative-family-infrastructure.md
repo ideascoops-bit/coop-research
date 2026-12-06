@@ -11,7 +11,7 @@ Total fertility rates across developed nations have fallen precipitously below t
 This demographic contraction is driven by compound financial friction points that hit young adults simultaneously:
 
 * **Housing Inflation & Space Constraints**: Housing represents the single largest expenditure item associated with child-rearing. High real estate values and escalating rents force young couples to delay marriage and first births, or remain co-residing with parents.
-* **The Student Debt Burden**: U.S. higher education debt stands at \$1.6 trillion, disproportionately carried by women who hold two-thirds of all outstanding balances. Longitudinal research confirms that holding \$60,000 in student debt cuts a young woman's probability of transitioning to her first birth almost in half (from 4.3% down to 2.5%), an effect equivalent to dropping into the lowest socioeconomic quartile.
+* **The Student Debt Burden**: U.S. higher education debt stands at \$1.6 trillion, disproportionately carried by women who hold two-thirds of all outstanding balances. The prior 4.3% to 2.5% fertility estimate was unsupported by the cited source and has been removed pending a verified primary study and a precise population specification.
 * **Crippling Childcare Overhead**: In most U.S. states, center-based childcare costs now exceed four-year public university tuition, ranging from \$400 to over \$1,000+ per month per child. This lack of affordable care forces an estimated 2 million parents annually to make severe career sacrifices or exit the labor force entirely.
 * **Unpredictable Healthcare Costs**: High-deductible health plans and out-of-pocket medical expenses introduce financial anxiety around pregnancy, delivery, and early pediatric care.
 

@@ -14,7 +14,7 @@ Member acknowledges and agrees that:
 In consideration of mutual cooperative ownership and reduced membership fees, Member agrees that any legal or equitable claim arising out of clinical diagnosis, treatment, or medical advice shall be brought **solely and exclusively against**:
 1. The individual treating Practitioner's PLLC;
 2. The Practitioner's dedicated **Individual Indemnity Capital Account**; and
-3. The Practitioner's vested Cooperative patronage equity share (subject to automatic forfeiture/redemption for the Member's benefit upon an adverse judgment).
+3. The Practitioner's vested Cooperative patronage equity share (subject to a hearing-based misconduct finding and restitution-first distribution upon an adverse judgment).
 
 Member expressly waives any claim of vicarious liability, ostensible agency, or enterprise liability against the Cooperative entity, its Board of Directors, or non-treating Members.
 

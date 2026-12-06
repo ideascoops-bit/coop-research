@@ -8,7 +8,14 @@
 
 The **Open Guild Framework** is a modular, rule-based architecture designed to restore economic self-determination to local communities. By replacing extractive corporate middlemen and bureaucratic administrative drag with transparent, automated software engines and multi-stakeholder governance, the framework enables towns and regions to build self-sustaining commons across **Healthcare**, **Agriculture**, **Manufacturing**, and **Housing**.
 
-Built upon **Ray Dalio’s transaction-based economic principles**, **Elinor Ostrom’s Nobel Prize-winning commons subsidiarity**, and **IRS Subchapter T patronage mechanics**, this repository provides the complete legal, financial, and technical codebase required to launch and scale regional co-op networks without relying on government grants or corporate capital.
+This repository is a **research and design framework** drawing on **Elinor Ostrom’s commons governance** and exploring cooperative economics, legal structures, and software. It is not a complete or launch-ready legal, financial, or technical package. The models and templates require validation, and several core questions remain open in [the feedback tracker](../feedback/findings.md).
+
+### Status legend
+
+- **Spec** — proposed architecture or behavior.
+- **Draft** — working documentation or legal template that needs review.
+- **Modeled** — represented by assumptions and calculations that need validation.
+- **Implemented** — present in the repository code; this label does not imply production readiness.
 
 ---
 
@@ -40,7 +47,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 
 - **62% Clinical & Operational Salaries**: Direct floor salaries for practitioners and core staff.
 - **14% Treasury & Capital Equipment Reserve**: Diagnostics, tooling, and liquidity buffers.
-- **12% Health & Trade Education Trust**: Funds local students debt-free ($65,000/year per student) in exchange for a 5-year local service commitment (vesting 20%/year into co-op equity).
+- **12% Health & Trade Education Trust**: Models up to four $65,000 scholar-years annually; the five-year service commitments and their funding need reconciliation.
 - **8% Self-Insured Indemnity Escrow**: Individual risk accounts capped at $250,000; overflow converts directly into personal retirement equity.
 - **4% Catastrophic Excess Insurance**: Wholesale group stop-loss coverage for high-severity events.
 
@@ -61,7 +68,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 ## Federation Schemas and Contribution
 
 - **`schemas/coop_federation.proto`** and **`schemas/coop_federation.yaml`** describe the proposed gRPC and REST interfaces.
-- **`LICENSE`** describes the MIT and CC BY-SA 4.0 licensing split.
+- **`LICENSE.md`** describes the MIT and CC BY-SA 4.0 licensing split.
 - **`CONTRIBUTING.md`** documents contribution paths and review expectations.
 
 ## Integrated Downloaded Assets

@@ -25,6 +25,8 @@ Membership is divided into three distinct stakeholder classes, each bound by the
    * **35%** distributed to Class B & C Members proportional to clinical/research service hours and verified community health outcome metrics.
    * **15%** retained in the Cooperative's unallocated capital reserve.
 
-## Article V — Automatic Expulsion & Equity Forfeiture for Criminal Conduct
-1. **Zero-Tolerance Trigger:** Any Member whose criminal act, intentional fraud, billing/data falsification, or gross willful misconduct harms the Cooperative, a patient, or public safety suffers **automatic, self-executing termination of Membership**.
-2. **Forfeiture of Ownership:** Upon termination for cause under this Article, the offending Member immediately forfeits 100% of their voting rights, unvested and vested patronage equity accounts, and claims to Cooperative surpluses for zero consideration. Forfeited equity reverts to the Cooperative Treasury or, where applicable, to satisfy restitution owed to harmed Members.
+## Article V — Misconduct Findings, Expulsion & Restitution
+1. **Due-Process Trigger:** Alleged criminal conduct, intentional fraud, billing/data falsification, or gross willful misconduct is resolved through a hearing before the applicable adjudicator or arbitration panel.
+2. **Finding and Suspension:** Membership and voting rights may be suspended pending the written finding and revoked if misconduct is established.
+3. **Restitution-First Distribution:** Verified victim restitution is paid first from applicable escrow, equity, and responsible-party funds.
+4. **Residual Treasury Amount:** Only the amount remaining after restitution may be retained in the Cooperative Treasury. Unvested and vested accounts are not forfeited outside this distribution process.

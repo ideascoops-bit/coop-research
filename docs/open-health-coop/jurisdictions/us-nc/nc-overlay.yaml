@@ -9,10 +9,18 @@ entity_formation:
 
 regulatory_safe_harbors:
   dpc_insurance_exemption:
-    status: "Permitted as non-insurance retainer"
-    mandatory_cancellation_notice_days: 30
-    pro_rata_refund_required: true
-    catastrophic_risk_handling: "Third-party stop-loss group purchasing or NCDOI-licensed Captive (N.C.G.S. Ch. 58, Art. 10)"
+    statute: "N.C. Gen. Stat. § 58-3-8"
+    status: "Statutory treatment applies to qualifying medical direct primary care agreements; counsel review required for this model"
+    agreement_requirements:
+      written: true
+      signed_by_provider_or_agent_and_patient_or_qualifying_representative: true
+      termination_by_either_party_on_written_notice: true
+      specify_periodic_fee: true
+      specify_included_services: true
+      specify_duration_and_automatic_renewal_periods: true
+      state_not_health_insurance: true
+    cooperative_contracting_and_fee_collection: "Requires North Carolina health-law counsel review"
+    catastrophic_risk_handling: "Design assumption; regulatory and coverage treatment requires specialist review"
 
 malpractice_and_arbitration:
   controlling_case_law: "King v. Bryant, 369 N.C. 451 (2017)"
