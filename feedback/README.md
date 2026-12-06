@@ -22,3 +22,10 @@ dated appendices rather than replacing the original review.
 - [2026-12-04 Cross-Model Review](2026-12-04-cross-model-review.md) -
   Review of the repository concept, economic model, legal citations, code, and
   evidence base.
+- [2026-12-04 Repository Additions and Updates](2026-12-04-repo-additions-and-updates.md) -
+  Follow-up review based on commit `d4b5ec6`, with quick fixes, additions,
+  design changes, and housekeeping recommendations.
+
+## Tracking
+
+- [Finding tracker](findings.md) - Shared status record for review findings.

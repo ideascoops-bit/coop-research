@@ -3,6 +3,9 @@
 **Date:** 2026-12-04
 **Scope:** Repository documentation, legal templates, Elixir code, economic
 simulation, CSV outputs, and the North Carolina overlay
+**Reviewer/provenance:** GitHub Copilot CLI. Repository files were read directly;
+the standalone Elixir file and original repository test suite were checked in the
+work session.
 
 GitHub blocked direct page fetching, so the repository was cloned and the
 documentation, legal templates, Elixir code, simulation scripts and CSVs, and
