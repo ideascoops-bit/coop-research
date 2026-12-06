@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Open Health Co-op - 10-Year Actuarial & Cohort Simulation Model
+LEGACY allocation-only console projection. Use open-health-coop-v2.py for the
+YAML-driven bottom-up model and generated CSV scenarios.
 Reads open-health-coop.yaml (or uses built-in defaults if PyYAML is absent)
 and projects cash flows, Physician Indemnity Capital Accounts, and Health Corps cohorts.
 """

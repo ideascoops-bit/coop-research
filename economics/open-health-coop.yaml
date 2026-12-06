@@ -9,6 +9,18 @@ membership_economics:
   monthly_dues_per_family_usd: 225        # Covers DPC, nutrition, labs, and pool contributions
   annual_gross_revenue_usd: 2700000
 
+operating_assumptions:
+  source: "Modeled bottom-up staffing and overhead assumptions; validate before use"
+  payroll_tax_rate: 0.0765
+  benefits_rate: 0.12
+  facility_and_admin_usd: 109000
+  ehr_usd: 48000
+  supplies_and_lab_usd: 90000
+  legal_and_audit_usd: 45000
+  annual_cost_inflation: 0.03
+  annual_dues_growth: 0.03
+  annual_reserve_yield: 0.04
+
 allocation_percentages:
   clinical_operations_and_salaries: 0.62 # MDs, nutritionists, nurses, researchers, clinic overhead
   physician_indemnity_accounts: 0.08     # Individual self-insured malpractice reserves
@@ -29,6 +41,7 @@ staffing_baseline:
 
 malpractice_ring_fence:
   individual_capital_account_cap_usd: 250000
+  claim_retention_usd: 250000
   group_excess_coverage_per_claim_usd: 2000000
   arbitration_forum: "Private Medical-Legal Panel"
   misconduct_trigger: "Written adjudicator or arbitration-panel finding after a hearing; restitution first, then remaining balance may go to treasury"

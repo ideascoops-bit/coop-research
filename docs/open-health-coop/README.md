@@ -52,7 +52,8 @@ open-health-coop/
 1. **Configure Parameters:** Edit `../../economics/open-health-coop.yaml` to match your community's target family count, monthly dues, and tuition caps.
 2. **Run the Actuarial Model:**
    ```bash
-   python3 ../../economics/open-health-coop.py
+   python3 -m pip install PyYAML
+   python3 ../../economics/open-health-coop-v2.py
    ```
 3. **Select or Fork a Jurisdictional Overlay:** Review `jurisdictions/us-nc/` or `jurisdictions/eu-fr/`, or submit a Pull Request for your state/country.
 4. **Local Legal Review:** Have local healthcare and cooperative counsel review `legal/` templates prior to entity formation.

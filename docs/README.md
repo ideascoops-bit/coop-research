@@ -75,7 +75,8 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 
 - **`assets/Open_Health_Co-op_Blueprint.pdf`**: 15-page visual blueprint.
 - **`assets/Open_Health_Co-op_Blueprint.pptx`**: Presentation edition of the blueprint.
-- **`economics/coop_simulation_results.csv`**: Ten-year baseline, growth, claim-shock, and inflation scenarios.
+- **`economics/coop_model_v2_results.csv`**: YAML-driven ten-year bottom-up, claim, and deficit scenarios.
+- **`economics/coop_simulation_results_repo_as_written.csv`**: Retained repo-as-written historical baseline.
 - **`economics/sector_coop_economic_matrix.xlsx`**: Sector Guild Matrix and editable economic calculator.
 - **`../coop_network/lib/coop/economic_engine.ex`**: Elixir economic state machine implementing allocations, escrow, scholar vesting, patronage, and forfeiture.
 - **`/co-op-explorer.html`**: Interactive economic simulator and regional guild explorer, served by the Phoenix app.

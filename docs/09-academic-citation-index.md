@@ -16,6 +16,7 @@ empirical or legal support, and are tracked separately under project status.
 ## Section I: Housing, Credit Lotteries, and Demographic Renewal
 
 ### 1. van Doornik, Bernardus, Dimas Fazio, Tarun Ramadorai, and Jānis Skrastiņš. (2025)
+* **Source Quality**: Primary / authoritative
 * **Full Title**: *Housing and Fertility*
 * **Publication / Forum**: American Finance Association (AFA) / Central Bank of Brazil Working Paper Series / NBER Fertility & Declining Population Growth Meeting
 * **Direct Web Link**: [American Finance Association](https://afajof.org/)
@@ -28,6 +29,7 @@ empirical or legal support, and are tracked separately under project status.
   * Effects are strongest for households initially in congested or low-quality housing; winners exhibit upward residential mobility into zip codes with lower crime rates and higher homeownership rates.
 
 ### 2. Archipel GmbH. (2022)
+* **Source Quality**: Secondary / corroborating
 * **Full Title**: *Cooperative Housing: Social-Ecological Projects in German-Speaking Regions*
 * **Publication**: Archipel GmbH Digital Series / jovis Verlag (Berlin)
 * **Direct Web Link**: [Archipel Housing Series](https://www.archipel.ch/)
@@ -38,6 +40,7 @@ empirical or legal support, and are tracked separately under project status.
   * Analyzes long-term heritable leases (*Erbbaurecht* / *Baurecht*) of 60 to 99 years granted by foundations and municipalities to prevent land commodification.
 
 ### 3. European Housing Coop. (2026)
+* **Source Quality**: Weak / provisional
 * **Full Title**: *Cooperative Housing in Zurich: City Profile and Institutional Mechanisms*
 * **Publication**: European Housing Coop (EHC) Knowledge Series
 * **Direct Web Link**: [European Housing Coop](https://www.housingcoop.eu/)
@@ -47,18 +50,21 @@ empirical or legal support, and are tracked separately under project status.
   * Residential vacancy sits at an ultra-low 0.1%, demonstrating high residential stability and zero vacancy risk for non-profit co-ops.
 
 ### 4. Urban Institute. (2021)
+* **Source Quality**: Secondary / corroborating
 * **Full Title**: *Expanding Affordable Homeownership Through Shared Equity*
 * **Publication**: Urban Institute Policy Brief
 * **Direct Web Link**: [Urban Institute Shared Equity Analysis](https://www.urban.org/)
 * **Key Findings**: Evaluates Limited-Equity Cooperatives, Community Land Trusts, and deed-restricted housing. Demonstrates how initial public capital subsidies are recycled indefinitely across generations by capping resale appreciation formulas.
 
 ### 5. Saegert, Susan, and Lymari Benítez. (2005)
+* **Source Quality**: Secondary / corroborating
 * **Full Title**: *Limited Equity Housing Cooperatives: Defining a Niche in the Low-Income Housing Market*
 * **Publication**: LEAP / Journal of Planning Literature
 * **Direct Web Link**: [LEAP Housing Policy Series](https://leap-ny.org/)
 * **Key Findings**: Demonstrates that Limited-Equity Cooperative shareholders achieve higher personal savings accumulation than cost-burdened private market renters due to low purchase prices and formula-capped carrying charges.
 
 ### 6. The New School Budget Equity Project. (2024)
+* **Source Quality**: Weak / provisional
 * **Full Title**: *Community Land Trusts and Permanent Affordability*
 * **Publication**: Race, Power & Policy Case Studies
 * **Direct Web Link**: [The New School Race, Power & Policy Center](https://budgetequity.racepowerpolicy.org/)
@@ -76,6 +82,7 @@ empirical or legal support, and are tracked separately under project status.
 * **Key Findings**: U.S. higher education debt stands at 1.6 trillion USD. Documents that universal loan forgiveness disproportionately benefits high earners who took on debt for professional graduate degrees, whereas expanding Income-Driven Repayment provides progressive relief to lower- and middle-income households.
 
 ### 8. Kearney, Melissa S., Phillip B. Levine, and Luke W. Pardue. (2021)
+* **Source Quality**: Primary / authoritative
 * **Full Title**: *The Puzzle of Falling US Birth Rates Since the Great Recession*
 * **Publication**: NBER Working Paper 29286 / Journal of Economic Perspectives
 * **Direct Web Link**: [NBER Working Paper 29286](https://www.nber.org/papers/w29286)
@@ -89,12 +96,14 @@ empirical or legal support, and are tracked separately under project status.
 * **Key Findings**: Survey data reveals 50% of young female student debt holders report educational loan obligations directly force them to delay or forgo having children.
 
 ### 10. Xu, Jingfeng, Laile Tang, Qijun Huang, and Xiaojia Wang. (2026)
+* **Source Quality**: Primary / authoritative
 * **Full Title**: *The Impact of Women's Opportunity Costs on Household Fertility Decisions: Evidence from China*
 * **Publication**: Behavioral Sciences (MDPI) / PMC
 * **Direct Web Link**: [PubMed Central Article PMC13296346](https://pmc.ncbi.nlm.nih.gov/articles/PMC13296346/)
 * **Key Findings**: Structural estimation proves motherhood wage penalties and career disruptions reduce birth choices; continuous subsidies and free childcare policies outperform lump-sum payouts.
 
 ### 11. ProSPER Science Policy Series. (2024)
+* **Source Quality**: Weak / provisional
 * **Full Title**: *The Privilege of Delayed Motherhood – Who Gets More Time?*
 * **Publication**: Washington University in St. Louis
 * **Direct Web Link**: [WUSTL ProSPER Policy Series](https://sites.wustl.edu/prosper/)
@@ -104,24 +113,28 @@ empirical or legal support, and are tracked separately under project status.
 ## Section III: Healthcare Infrastructure, Risk Pooling, and Pediatric Care
 
 ### 12. National Academies of Sciences, Engineering, and Medicine. (2024)
+* **Source Quality**: Primary / authoritative
 * **Full Title**: *Child Health and Health Care: Uniqueness, Societal Importance, and Vision for the Future*
 * **Publication**: National Academies Press / NCBI Bookshelf
 * **Direct Web Link**: [NCBI Bookshelf Bookshelf NBK610738](https://www.ncbi.nlm.nih.gov/books/NBK610738/)
 * **Key Findings**: Establishes the "5 Ds" framework of pediatric health (Development, Dependency, Differential Epidemiology, Demographic Patterns, Disparities) and outlines systemic reform away from fee-for-service sick-care.
 
 ### 13. Kumarasamy, Hannah E., Felesia Bowen, Becca Billings, and Patricia A. Patrician. (2025)
+* **Source Quality**: Primary / authoritative
 * **Full Title**: *Pregnancy Burden: An Integrative Review and Dimensional Analysis of Pregnancy's Hidden Challenges*
 * **Publication**: Journal of Midwifery & Women's Health / PMC
 * **Direct Web Link**: [PubMed Central Article PMC12529887](https://pmc.ncbi.nlm.nih.gov/articles/PMC12529887/)
 * **Key Findings**: Defines the five dimensions of pregnancy burden (health, education, financial, inequity, social support), proving maternal care must address non-clinical financial and social friction.
 
 ### 14. National Cooperative Business Association. (2020)
+* **Source Quality**: Secondary / corroborating
 * **Full Title**: *Healthcare Co-ops - U.S. Co-ops*
 * **Publication**: NCBA CLUSA Research Brief
 * **Direct Web Link**: [NCBA CLUSA Healthcare Sector Brief](https://ncbaclusa.coop/)
 * **Key Findings**: Evaluates patient- and provider-owned health co-ops, demonstrating that direct membership risk pooling lowers out-of-pocket medical costs by 41%.
 
 ### 15. USAID & HealthPartners. (2023)
+* **Source Quality**: Secondary / corroborating
 * **Full Title**: *USAID HealthPartners Annual Performance Report*
 * **Publication**: USAID / HealthPartners Uganda Project
 * **Direct Web Link**: [HealthPartners Annual Report Archive](https://www.healthpartners.com/)
@@ -131,12 +144,14 @@ empirical or legal support, and are tracked separately under project status.
 ## Section IV: Childcare Equity and Early Education
 
 ### 16. California Center for Cooperative Development. (2021)
+* **Source Quality**: Secondary / corroborating
 * **Full Title**: *California Childcare Cooperatives: Landscape Analysis and Policy Recommendations*
 * **Publication**: CCCD / James Irvine Foundation
 * **Direct Web Link**: [California Center for Cooperative Development](https://cccd.coop/)
 * **Key Findings**: Examines parent participation preschools and care centers in California, showing 75%+ director retention and superior wage scales compared to commercial private centers.
 
 ### 17. Parent Cooperative Preschools International. (2020)
+* **Source Quality**: Weak / provisional
 * **Full Title**: *At Parent Cooperative Preschools International, Parents and Children Learn Together*
 * **Publication**: U.S. Co-ops Member Spotlight Series
 * **Direct Web Link**: [Parent Cooperative Preschools International](https://us.coop/)

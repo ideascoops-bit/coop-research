@@ -10,9 +10,9 @@ priority because they affect whether the concept is viable.
 - [x] Replace launch-ready claims with explicit Spec / Draft / Modeled /
       Implemented status definitions in top-level documentation and qualify the
       launch-readiness claim in both READMEs.
-- [ ] Add source-quality metadata consistently to bibliography entries and
-      remove the repository self-citation. (Self-citation removed; metadata is
-      present on only a subset of entries.)
+- [x] Add source-quality metadata consistently to bibliography entries and
+      remove the repository self-citation. (All 23 citation-index entries now
+      have a quality label; the labels themselves may still need source review.)
 - [ ] Add issue links to the findings tracker when corresponding issues exist.
 
 ## Phase 1 — Launch-critical design
@@ -25,17 +25,21 @@ priority because they affect whether the concept is viable.
       flow; compare alternatives in a decision record.
 - [ ] **F-002:** Prepare North Carolina health-law questions and obtain counsel
       review of the contract/fee flow.
-- [ ] **F-003:** Build bottom-up operating costs and show deficits without
-      clamping or labeling them as surplus.
-- [ ] **F-003:** Reconcile allocations, operating costs, and cash balances to
-      revenue.
+- [x] **F-003:** Build bottom-up operating costs and show deficits without
+      clamping or labeling them as surplus. (V2 shows a modeled $490,522
+      year-one shortfall against the 62% operations allocation.)
+- [x] **F-003:** Reconcile allocations, operating costs, and cash balances to
+      revenue in the scenario model. (The budget still does not close; validate
+      assumptions and decide how to fund the gap.)
 
 ## Phase 2 — Model and document consistency
 
 - [x] Create `docs/assumptions.md` with value, units, source, confidence, owner,
       and affected model outputs.
-- [ ] Add source metadata to the YAML configuration and make the model consume
-      the declared assumptions.
+- [x] Make the V2 model read its numeric assumptions from YAML.
+- [ ] Mirror source, confidence, and owner metadata for assumptions in YAML.
+- [x] Label the original allocation-only Python script as legacy and preserve
+      its historical CSV under an explicit repo-as-written name.
 - [x] Correct the $324k / $65k annual capacity from five to four scholar-years
       in the core documents and simulator copy.
 - [ ] Model how many overlapping five-year commitments the annual funding can
