@@ -65,7 +65,8 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 8. **`docs/06-federation-protocol-schema.md`**: Layer 2 federation design and schema references.
 9. **`docs/07-academic-research-papers.md`**: Three working papers for academic review.
 10. **`docs/10-culinary-and-artisan-guild-mso.md`**: Draft culinary and artisan guild MSO architecture covering shared kitchen operations, local supply chains, financial flows, and a sample service agreement.
-11. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
+11. **`docs/11-hsa-hdhp-coop-framework.md`**: Draft framework for pairing HSA-qualified HDHPs with cooperative DPC operations, HSA spending, and insurer superbill submissions; eligibility and deductible treatment require tax and payer validation.
+12. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
 
 ## Federation Schemas and Contribution
 
