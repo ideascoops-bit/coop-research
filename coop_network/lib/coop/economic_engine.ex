@@ -21,6 +21,8 @@ defmodule Coop.EconomicEngine do
               excess_insurance: 0.04
             },
             escrow_cap: 250_000.0,
+            claim_retention: 250_000.0,
+            excess_policy_limit: 2_000_000.0,
             annual_yield_rate: 0.04,
             physicians: %{},
             scholars: %{},
@@ -28,6 +30,9 @@ defmodule Coop.EconomicEngine do
             health_corps_balance: 0.0,
             cumulative_patient_rebates: 0.0,
             cumulative_practitioner_dividends: 0.0,
+            cumulative_retention_gap: 0.0,
+            cumulative_uncovered_claims: 0.0,
+            cumulative_excess_paid: 0.0,
             year: 0
 
   defmodule PhysicianAccount do
@@ -80,7 +85,7 @@ defmodule Coop.EconomicEngine do
     num_mds = map_size(state.physicians)
     annual_md_allocation = allocations.indemnity_escrow / max(num_mds, 1)
 
-    updated_physicians =
+    {updated_physicians, claim_totals} =
       state.physicians
       |> Enum.map(fn {id, md_acc} ->
         claim_amount = Map.get(claims, id, 0.0)
@@ -91,12 +96,30 @@ defmodule Coop.EconomicEngine do
             annual_md_allocation,
             claim_amount,
             state.escrow_cap,
+            state.claim_retention,
+            state.excess_policy_limit,
             state.annual_yield_rate
           )
 
-        {id, updated_acc}
+        {{id, updated_acc.account}, updated_acc.totals}
       end)
-      |> Enum.into(%{})
+      |> Enum.unzip()
+      |> then(fn {physicians, totals} ->
+        {Map.new(physicians), totals}
+      end)
+
+    claim_totals =
+      Enum.reduce(
+        claim_totals,
+        %{retention_gap: 0.0, excess_paid: 0.0, uncovered: 0.0},
+        fn totals, sum ->
+          %{
+            retention_gap: sum.retention_gap + totals.retention_gap,
+            excess_paid: sum.excess_paid + totals.excess_paid,
+            uncovered: sum.uncovered + totals.uncovered
+          }
+        end
+      )
 
     # 2. Update Health Corps Education Trust
     new_health_corps_balance = state.health_corps_balance + allocations.health_corps
@@ -113,10 +136,15 @@ defmodule Coop.EconomicEngine do
 
     patient_rebate = net_surplus * 0.50
     clinician_dividend = net_surplus * 0.35
-    retained_surplus = net_surplus * 0.15
+
+    treasury_remainder =
+      gross_revenue - ops_cost - allocations.health_corps -
+        allocations.indemnity_escrow - allocations.excess_insurance - patient_rebate -
+        clinician_dividend
 
     new_treasury_balance =
-      state.treasury_balance + allocations.treasury_reserve + retained_surplus
+      state.treasury_balance + treasury_remainder -
+        claim_totals.retention_gap - claim_totals.uncovered
 
     %{
       state
@@ -126,6 +154,9 @@ defmodule Coop.EconomicEngine do
         cumulative_patient_rebates: state.cumulative_patient_rebates + patient_rebate,
         cumulative_practitioner_dividends:
           state.cumulative_practitioner_dividends + clinician_dividend,
+        cumulative_retention_gap: state.cumulative_retention_gap + claim_totals.retention_gap,
+        cumulative_uncovered_claims: state.cumulative_uncovered_claims + claim_totals.uncovered,
+        cumulative_excess_paid: state.cumulative_excess_paid + claim_totals.excess_paid,
         year: state.year + 1
     }
   end
@@ -142,11 +173,23 @@ defmodule Coop.EconomicEngine do
     }
   end
 
-  defp update_physician_account(acc, allocation, claim, cap, yield_rate) do
-    # Deduct claim from existing escrow
-    escrow_after_claim = max(acc.escrow_balance - claim, 0.0)
+  defp update_physician_account(acc, allocation, claim, cap, retention, policy_limit, yield_rate) do
+    claim = max(claim, 0.0)
+    from_escrow = min(acc.escrow_balance, claim)
+    escrow_after_claim = acc.escrow_balance - from_escrow
 
-    # Apply yield to escrow and add annual allocation
+    retention_remaining =
+      max(min(claim, retention) - from_escrow, 0.0)
+
+    from_equity = min(acc.retirement_equity, retention_remaining)
+    equity_after_claim = acc.retirement_equity - from_equity
+    retention_gap = retention_remaining - from_equity
+
+    above_retention = max(claim - retention, 0.0)
+    policy_remaining = max(policy_limit - retention, 0.0)
+    excess_paid = min(above_retention, policy_remaining)
+    uncovered = max(above_retention - policy_remaining, 0.0)
+
     interest = escrow_after_claim * yield_rate
     total_escrow_candidate = escrow_after_claim + interest + allocation
 
@@ -159,16 +202,23 @@ defmodule Coop.EconomicEngine do
       end
 
     # Compound yield on existing retirement equity + add new overflow
-    existing_equity_yield = acc.retirement_equity * yield_rate
-    final_retirement_equity = acc.retirement_equity + existing_equity_yield + overflow
+    existing_equity_yield = equity_after_claim * yield_rate
+    final_retirement_equity = equity_after_claim + existing_equity_yield + overflow
 
     claims_log = if claim > 0, do: [claim | acc.claims_history], else: acc.claims_history
 
     %{
-      acc
-      | escrow_balance: final_escrow,
-        retirement_equity: final_retirement_equity,
-        claims_history: claims_log
+      account: %{
+        acc
+        | escrow_balance: final_escrow,
+          retirement_equity: final_retirement_equity,
+          claims_history: claims_log
+      },
+      totals: %{
+        retention_gap: retention_gap,
+        excess_paid: excess_paid,
+        uncovered: uncovered
+      }
     }
   end
 

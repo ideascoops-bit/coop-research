@@ -139,6 +139,14 @@ uncovered losses. It also leaves the practitioner dividend unused. The existing
 repo test suite passes 70 tests, but the follow-up files add no claim or deficit
 coverage.
 
+### Follow-up update (2026-12-07)
+
+The repository Elixir engine now has a modeled claim waterfall covering escrow,
+retention equity, excess coverage, and uncovered loss. The implementation adds
+explicit cumulative counters and exposes operating deficits. These changes
+remain modeling improvements, not evidence of insurance viability or legal
+fitness, and specialist review is still required.
+
 ## Recommended next steps
 
 1. Generate every modeled number from source parameters or fail CI on drift.

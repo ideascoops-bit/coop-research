@@ -17,8 +17,10 @@ priority because they affect whether the concept is viable.
 
 ## Phase 1 — Launch-critical design
 
-- [ ] **F-001:** Rework malpractice funding and claim waterfall, including early
-      years, policy attachment, tail coverage, and uncovered loss treatment.
+- [ ] **F-001:** Resolve malpractice funding for early years, retention,
+      policy attachment, tail coverage, and uncovered losses. (Elixir now models
+      a claim waterfall and exposes the funding gaps; the design itself remains
+      unresolved.)
 - [ ] **F-001:** Ask malpractice/captive specialist to review the proposed risk
       structure; record unresolved assumptions.
 - [ ] **F-002:** Map the patient-provider contract, MSO role, and dues collection
@@ -64,9 +66,13 @@ priority because they affect whether the concept is viable.
 ## Phase 3 — Implementation and evidence
 
 - [ ] Use integer cents or decimal arithmetic for money in the economic engine.
-- [ ] Implement a claim waterfall and make uncovered balances explicit.
+- [x] Implement modeled claim waterfall accounting for escrow, retention,
+      excess coverage, and uncovered amounts in the Elixir engine. (Coverage and
+      funding assumptions remain unvalidated.)
 - [ ] Add tests for claims, deficits, restitution, clawback, scholar vesting, and
-      conservation; cover cap-pending-claims behavior.
+      conservation; cover cap-pending-claims behavior. (Claims, deficit, and
+      restitution examples are present; clawback, conservation, and pending
+      claim coverage remain.)
 - [ ] Add CI for Elixir checks, model generation, and documented-number drift.
 - [x] Add `SECURITY.md` describing non-production status, patient-data limits,
       unauthenticated state-changing endpoints, and snapshot exposure.
@@ -76,6 +82,12 @@ priority because they affect whether the concept is viable.
       encryption, ZK proofs, differential privacy, and mTLS.
 
 ## Phase 4 — Counsel, risks, and housekeeping
+
+- [x] Add the culinary and artisan MSO draft to both README indexes and qualify
+      its cross-jurisdiction food-safety and Subchapter T claims.
+- [ ] Validate culinary MSO food licensing, seller-of-record, tax treatment,
+      cost assumptions, and member contract with jurisdiction-specific counsel
+      and regulators.
 
 - [x] Add `docs/questions-for-counsel.md` for health-law, cooperative-tax, and
       malpractice/captive specialists.

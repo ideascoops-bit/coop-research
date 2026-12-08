@@ -4,7 +4,7 @@ Status values: `open`, `accepted`, `fixed`, `won't fix`.
 
 | ID | Finding | Priority | Status | Evidence / review |
 |---|---|---|---|---|
-| F-001 | Malpractice escrow does not fund early-year claims or the full retention layer | Critical | open | [Cross-model review](2026-12-04-cross-model-review.md#1-the-malpractice-structure-has-a-funding-gap) |
+| F-001 | Malpractice escrow does not fund early-year claims or the full retention layer | Critical | open | [Cross-model review](2026-12-04-cross-model-review.md#1-the-malpractice-structure-has-a-funding-gap); Elixir now models escrow, equity, retention, excess, uncovered, and deficit balances, but the early-year funding gap remains and actuarial/coverage review is outstanding |
 | F-002 | NC statute citations and DPC contracting/fee collection need counsel review | Critical | open | [Cross-model review](2026-12-04-cross-model-review.md#2-cash-flow-and-contracts-do-not-match-the-cited-nc-statutes) |
 | F-003 | Operating budget does not close; deficits are hidden or misreported | Critical | open | [Cross-model review](2026-12-04-cross-model-review.md#3-the-operating-budget-does-not-close); V2 exposes a modeled $490,522 year-one operations-bucket shortfall and negative treasury balances, but the budget remains unclosed and assumptions need validation |
 | F-004 | Subchapter T, escrow, reserve, and scholar-debt tax claims need analysis | High | open | [Cross-model review](2026-12-04-cross-model-review.md#4-subchapter-t-claims-are-overstated) |

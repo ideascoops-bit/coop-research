@@ -1,6 +1,6 @@
 # Open Guild Framework: High-Tech Localism
 
-> **A Turnkey, Open-Source Infrastructure for De-Financialized Community Co-ops, Mutual Aid, and Local Economic Sovereignty**
+> **An Open-Source Research Framework for Cooperative Infrastructure, Mutual Aid, and Local Economic Sovereignty**
 
 ---
 
@@ -64,7 +64,8 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 7. **`docs/05-sector-legal-overlays.md`**: Draft Agrarian Commons, Industrial Guild, and Housing Commons legal structures.
 8. **`docs/06-federation-protocol-schema.md`**: Layer 2 federation design and schema references.
 9. **`docs/07-academic-research-papers.md`**: Three working papers for academic review.
-10. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
+10. **`docs/10-culinary-and-artisan-guild-mso.md`**: Draft culinary and artisan guild MSO architecture covering shared kitchen operations, local supply chains, financial flows, and a sample service agreement.
+11. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
 
 ## Federation Schemas and Contribution
 
