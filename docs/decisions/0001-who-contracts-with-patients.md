@@ -1,6 +1,7 @@
 # 0001 - Who Contracts With Patients
 
-Status: proposed; decision required.
+Status: draft proposal; decision required.
+**Recommended target:** Option A, pending North Carolina counsel.
 
 ## Context
 
@@ -19,6 +20,16 @@ reviewed flat-fee agreement.
 **Risks:** MSO collection, PLLC collection, payer, and malpractice structures
 must be documented and coordinated.
 
+**Proposed flow:**
+
+1. The patient signs a DPC agreement with the treating Practitioner PLLC.
+2. The PLLC receives the periodic DPC fee from the patient.
+3. The PLLC pays the Cooperative/MSO a fixed flat fee for facilities,
+   non-clinical staffing, and administrative services.
+4. The Cooperative/MSO does not employ or direct the practitioner or collect
+   clinical fees on behalf of the PLLC except where counsel confirms it is
+   permissible.
+
 ## Option B: Cooperative/MSO party structure
 
 Counsel may propose a cooperative, patient, MSO, or combined contracting
@@ -28,6 +39,7 @@ structure with specific fee and agency allocations.
 **Risks:** must be tested against CPOM, fee-split, DPC, insurance, and tax rules.
 
 ## Decision
-
-No decision is made. North Carolina health counsel must evaluate the alternatives
-and identify the controlling documents before implementation.
+No legal decision is made. Option A is the current drafting target because it
+more directly follows the statutory provider-patient structure. North Carolina
+health counsel must verify CPOM, fee-splitting, agency, insurance, and MSO terms
+and identify all controlling agreements before implementation.

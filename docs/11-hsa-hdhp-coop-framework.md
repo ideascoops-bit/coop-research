@@ -1,109 +1,127 @@
-# HSA & High-Deductible Health Plan Optimization via Cooperative MSOs
+# Draft HSA & High-Deductible Health Plan Model for Cooperative Care
 
-High-Deductible Health Plans (HDHPs) are frequently viewed by working families as an intimidating financial burden due to steep out-of-pocket deductibles ranging from \$3,000 to \$8,000+ before commercial insurance coverage begins. In traditional fee-for-service healthcare, an HDHP forces families to pay inflated "in-network" commercial rates for routine doctor visits, basic bloodwork, and medical equipment until their deductible is satisfied.
+> **Status: Draft / unverified.** HSA eligibility, qualified medical expenses,
+> DPC/DPCSA fee limits, HDHP network terms, and insurer deductible credit vary
+> by plan and change over time. Do not rely on this draft until a tax professional
+> and the member's plan/insurer confirm the applicable terms.
 
-When paired with a community-owned **Direct Primary Care (DPC) Cooperative and Management Services Organization (MSO)**, the HDHP is transformed into a strategic advantage. By shifting routine wellness, preventative care, and equipment procurement into a low-cost, member-owned direct retainer model, the HDHP is reduced to what health insurance was originally designed to be: **pure catastrophic coverage**. Simultaneously, the associated **Health Savings Account (HSA)** becomes a compounding family wealth reserve.
+This draft explores a possible pairing of a qualifying HDHP with a community-owned Direct Primary Care cooperative and Management Services Organization (MSO). It does not establish that a specific plan is catastrophic-only coverage or that co-op services lower costs.
 
 ---
 
 ## 1. The Strategic Realignment: Turning HDHP Precarity into Family Capital
 
-In commercial healthcare, high deductibles generate constant financial anxiety surrounding early disease detection, pregnancy, and pediatric care. Families routinely delay seeking treatment to avoid unexpected out-of-pocket bills, leading to higher downstream medical crises and medical debt.
-
-Integrating an HDHP with a Direct Primary Care Health Cooperative flips this dynamic by decoupling routine care from commercial insurance claims while maximizing the statutory tax advantages of the HSA.
+The proposal separates some direct-care payments from insurance claims. Whether
+that lowers costs or preserves HSA contribution eligibility depends on the
+specific services, arrangement, plan, and member circumstances.
 
 ```text
 [ High-Deductible Health Plan (HDHP) ] ──> Catastrophic Hospitalization & Major Trauma Umbrella
                  │
                  ▼
-[ Pre-Tax HSA Contributions ] ────────────> Tax-Free Compound Growth in Family Capital Account
+[ Eligible HSA Contributions ] ───────────> Potential tax-advantaged account growth
                  │
                  ▼
-[ Direct Co-op MSO Retainer ($225/mo) ] ──> Direct Primary Care, Nutrition, Labs & Wholesale DME at Cost
+[ Proposed Co-op Retainer ($225/mo) ] ────> Proposed services; coverage and costs unverified
                  │
                  ▼
-[ Open-Source Superbill Platform ] ───────> Direct Claims Filed to Insurer → Satisfies HDHP Deductible
+[ Open-Source Superbill Platform ] ───────> Optional, Plan-Dependent Claim Submission
 ```
 
-### The Triple-Tax Advantage of Health Savings Accounts
-Under Internal Revenue Code § 223, individuals enrolled in a qualifying HDHP can contribute pre-tax dollars to an HSA. HSAs offer a unique triple-tax benefit that outperforms traditional retirement accounts:
+### Potential Federal HSA Tax Treatment
+Under Internal Revenue Code § 223, eligible individuals enrolled in a qualifying HDHP may contribute to an HSA subject to current contribution limits and eligibility rules.
 
-* **Pre-Tax Contributions**: Contributions made via payroll deduction are exempt from federal income tax, state income tax, and FICA taxes (Social Security and Medicare), providing an immediate 25% to 40% discount depending on tax bracket.
-* **Tax-Free Growth**: Capital held within an HSA can be invested in low-cost index funds, accumulating interest and capital gains completely tax-free.
-* **Tax-Free Withdrawals**: Funds withdrawn to pay for qualified medical expenses—including direct primary care retainers, prescription drugs, diagnostic labs, and durable medical equipment—are 100% tax-free.
+* **Pre-Tax Contributions**: Eligible HSA contributions generally receive the
+  federal tax treatment described by IRC § 223, subject to eligibility limits,
+  employer rules, and state tax treatment.
+* **Growth**: HSA investment earnings and gains may receive tax treatment
+  different from the HSA's cash balance; consult current IRS guidance.
+* **Withdrawals**: Withdrawals for qualified medical expenses may be tax-free,
+  subject to current eligibility rules. DPC and DPCSA fee treatment must be
+  verified rather than assumed for every retainer.
 
-Unlike Flexible Spending Accounts (FSAs), HSA funds carry no "use-it-or-lose-it" expiration dates. Unspent HSA capital rolls over indefinitely from year to year, establishing a permanent, tax-advantaged family health reserve that can be carried into retirement.
+HSA balances generally remain in the account from year to year. Account fees,
+investment choices, eligibility, and distribution rules still apply.
 
 ---
 
-## 2. De-Financializing Routine Care & Wholesale Equipment Sourcing
+## 2. Illustrative Care and Equipment Cost Assumptions
 
-The fundamental flaw of commercial HDHPs is that insurers negotiate "discounted" rates with hospital systems that remain significantly higher than true wholesale operational costs. A routine metabolic blood panel billed at \$600 to commercial insurance may cost an independent laboratory less than \$25 to process.
+The model assumes direct purchasing may reduce some costs. The price comparisons
+below are illustrative placeholders and require dated, like-for-like sources;
+they are not verified market prices or promised member savings.
 
 ### Direct Primary Care Retainers at Cost
-Inside a multi-stakeholder health cooperative, members pay a flat monthly retainer—such as **\$225 per family per month**—directly to the co-op. This retainer covers comprehensive primary care with board-certified physicians, clinical nutrition counseling, routine diagnostic screenings, and point-of-care ultrasound without copays or insurance claims.
+The model uses a **\$225 per-family monthly retainer** as an assumption. Actual
+covered services, provider contracts, and out-of-pocket costs would depend on
+final agreements and the operating model.
 
-Because the co-op operates on a non-profit, member-owned basis under IRS Subchapter T rules, there are no corporate profit margins, billing clearinghouse fees, or claims-adjuster overheads.
+Member ownership or proposed Subchapter T treatment does not by itself establish
+nonprofit status, eliminate operating costs, or determine tax treatment. The
+cost model must account for billing, administration, and procurement expenses.
 
 ### Bypassing Commercial DME Markup Traps
-Durable Medical Equipment (DME) represents one of the most marked-up sectors in commercial healthcare. Continuous glucose monitors (CGMs), CPAP machines, pediatric orthotics, crutches, nebulizers, and home recovery equipment are routinely marked up 300% to 1,000% by in-network commercial DME suppliers.
-
-The Cooperative MSO utilizes its collective purchasing power and equipment treasury to purchase DME directly from manufacturers at wholesale cost:
-
-| Medical Supply / Equipment Item | Commercial In-Network Retail Price | Co-op Wholesale Sourcing Price | Member HSA Purchasing Savings |
-| :--- | :---: | :---: | :---: |
-| **Continuous Glucose Monitor (3-Month Supply)** | \$600 – \$900 | \$120 – \$180 | **75% – 80% Savings** |
-| **CPAP Machine & Mask Assembly** | \$1,200 – \$1,800 | \$350 – \$450 | **70% – 75% Savings** |
-| **Comprehensive Metabolic & Lipid Biomarker Panel** | \$450 – \$750 | \$28 – \$45 | **90% – 94% Savings** |
-| **Pediatric Orthotic Knee/Ankle Brace** | \$350 – \$550 | \$65 – \$90 | **80% – 81% Savings** |
-| **Point-of-Care Ultrasound Diagnostic Scan** | \$500 – \$1,200 | Included in DPC Retainer (\$0) | **100% Out-of-Pocket Reduction** |
-
-By using HSA funds to purchase care and DME at wholesale cost through the co-op, a family's HSA dollars achieve **3x to 5x the real purchasing power** compared to commercial insurance channels.
+Durable Medical Equipment (DME) may have substantial price variation across
+manufacturers, insurance networks, and benefits. No market-price or member-savings
+comparison is established until dated, like-for-like sources are available.
 
 ---
 
 ## 3. Open-Source Claims Engine & Direct-to-Insurer Superbill Protocol
 
-To maximize the benefits of an HDHP, members must ensure that their out-of-pocket expenditures for co-op care and wholesale DME are credited toward their annual health plan deductible.
+Members should check whether any co-op expense qualifies for submission under
+their plan before relying on it for deductible credit.
 
-Federal regulations and state insurance laws increasingly mandate that commercial health insurance carriers provide direct, online member portals allowing policyholders to submit out-of-network claims and superbills electronically at zero cost.
+Insurer support for electronic or paper submission of out-of-network claims
+is plan-specific. Federal and state rules do not establish a universal guarantee
+that every HDHP will accept or credit a co-op superbill.
 
-### Automated Superbill Generation
-The Co-op MSO administrative software platform automates the creation of compliant medical superbills for every transaction:
+### Proposed Superbill Support
+A future administrative platform could help prepare itemized receipts or
+superbills. This does not establish that claims are compliant, accepted, or
+reimbursed; qualified billing review and plan-specific workflows would be needed:
 
 1. **Transaction Capture**: When a member purchases wholesale DME or receives specialized diagnostic services, the co-op system generates an itemized receipt.
 2. **Medical Code Mapping**: Local open-source software automatically maps the service or equipment to standardized clinical code sets:
    * **CPT (Current Procedural Terminology)** for clinical evaluation and management.
    * **HCPCS (Healthcare Common Procedure Coding System)** Level II codes for DME and medical supplies (e.g., `A4253` for glucose test strips, `E0601` for CPAP devices).
    * **ICD-10-CM** diagnosis codes assigned by the treating physician.
-3. **Electronic Claim Export**: The platform generates a standardized electronic claim file (EDI 837P format) or a clean PDF superbill containing the provider's NPI, Tax ID, and rendering facility details.
+3. **Claim Export (Proposed)**: Any EDI 837P or PDF export would need validation
+   against payer submission rules and rendering-provider credentials.
 
-### Satisfying the HDHP Deductible at Wholesale Cost
+### Plan-Dependent Deductible Treatment
 The member uploads the generated superbill directly to their insurer's online portal. The insurer processes the claim:
 
 ```text
 [ Co-op Member Pays $150 Wholesale for DME ] ──> Insurer Processes Out-of-Network Superbill
                                                                │
                                                                ▼
-[ Insurer Applies $150 Toward Annual Deductible ] ──> Deductible Progress Without Commercial Markup
+[ Plan Applies Credit Only if the Plan and Claim Qualify ] ──> Plan-Dependent Deductible Treatment
 ```
 
-Even if the insurer pays \$0 out-of-pocket because the deductible has not yet been met, the entire \$150 purchase is **credited toward satisfying the member's annual HDHP deductible**. 
-
-If a catastrophic medical event occurs later in the year, the family's deductible has already been substantially satisfied using low-cost, wholesale co-op purchases, ensuring that full catastrophic insurance coverage kicks in rapidly without incurring inflated commercial debt.
+Whether an expense counts toward a deductible depends on the plan terms,
+network status, covered-benefit rules, and claim adjudication. Insurer payment
+of \$0 before a deductible is met does not guarantee that the purchase will
+receive deductible credit. Members and claims processors must verify plan
+treatment before relying on the claimed credit.
 
 ---
 
 ## 4. Catastrophic Protection & Long-Term Wealth Accumulation Mechanics
 
-Combining an HDHP, an HSA, and a Cooperative MSO creates a self-reinforcing financial flywheel that de-risks family formation and builds long-term household wealth.
+The following is a scenario illustration, not a demonstrated financial outcome.
 
 ### The Household Financial Flywheel
 
-1. **Low Fixed Monthly Premiums**: HDHPs carry the lowest monthly insurance premiums on the commercial market. The savings in monthly premiums compared to a high-deductible PPO plan (often \$400–\$800/month saved) fully funds both the co-op monthly retainer (\$225/month) and direct HSA contributions.
-2. **Predictable Primary Care Costs**: Routine family health, pediatric visits, and preventative nutrition are completely covered by the co-op retainer, eliminating surprise medical bills.
-3. **Compounding HSA Reserves**: Unused HSA funds remain invested in market index funds. Over a 10-year period, a family contributing \$5,000 annually to an HSA at a 7% average investment return accumulates over **\$70,000 in tax-free health equity**.
-4. **Subchapter T Patronage Dividends**: At the co-op level, net operating surpluses from administrative efficiencies are returned to member-families as annual patronage rebates under IRS Subchapter T, further reducing net annual healthcare expenditures.
+1. **Premiums**: HDHP pricing and premium savings vary by plan, employer, market,
+   family size, and subsidy; do not assume the premium difference will fund a retainer.
+2. **Care Costs**: Retainer coverage and member costs depend on final service
+   terms; the model does not establish that all routine care is covered.
+3. **Illustrative Account Projection**: A contribution and return projection
+   requires stated timing, fees, tax assumptions, and market risk. It is not a
+   guaranteed balance or tax-free outcome.
+4. **Proposed Surplus Allocation**: Any member allocation is a draft accounting
+   scenario. Subchapter T eligibility and tax treatment remain unresolved.
 
 ---
 
@@ -112,10 +130,20 @@ Combining an HDHP, an HSA, and a Cooperative MSO creates a self-reinforcing fina
 To execute this model safely, the cooperative architecture must adhere strictly to federal tax law, state Direct Primary Care safe harbors, and Corporate Practice of Medicine (CPOM) regulations.
 
 ### IRS Code § 223 & DPC Compatibility
-Historically, the IRS considered direct primary care retainers to be "impermissible medical plans" that could disqualify a taxpayer from contributing to an HSA if the retainer covered complex medical care. To maintain strict § 223 compliance:
+For tax years beginning in 2026, IRS guidance allows certain DPC service
+arrangements without disqualifying HSA contribution eligibility, subject to
+service-definition and monthly fee limits (currently $150 per individual, or
+$300 for an arrangement covering more than one individual). Exceeding the limit
+may still allow HSA reimbursement of the fee while disqualifying HSA
+contributions during enrollment. These rules do not make every co-op retainer
+qualifying: the arrangement must meet the applicable primary-care definition,
+and the services and fees must be reviewed. See [IRS Notice 2026-5](https://www.irs.gov/pub/irs-drop/n-26-05.pdf)
+and the [IRS summary of 2026 HSA changes](https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-new-tax-benefits-for-health-savings-account-participants-under-the-one-big-beautiful-bill).
 
-* **Routine & Preventative Care Exemption**: Co-op retainers are structured around periodic preventative health examinations, nutritional counseling, and routine screening diagnostics that qualify under IRS § 223(c)(2)(C) as permitted preventative care.
-* **Fee-for-Service Unbundling**: Non-preventative procedures or specialized DME items are billed separately at cost as individual fee-for-service transactions paid directly via HSA funds, maintaining clear separation from the monthly retainer.
+* **DPCSA Review**: Confirm that covered services, practitioners, periodic fee,
+  and aggregate monthly fees satisfy the applicable DPCSA definition and limits.
+* **Separate Transactions**: Non-preventive procedures or specialized DME may
+  require separate transactions and plan/IRS verification before HSA use.
 
 ### Corporate Practice of Medicine (CPOM) Legal Partitioning
 Where state law prohibits non-physician-owned corporations from practicing medicine, the cooperative operates as a non-clinical **Management Services Organization (MSO)**:
@@ -137,7 +165,8 @@ Where state law prohibits non-physician-owned corporations from practicing medic
 
 ### Standalone Member Reimbursement Covenant Template
 
-Below is the standardized legal agreement addendum governing direct claims submission and HSA optimization for inclusion in the repository:
+Below is a draft addendum for review. It is not a standardized or approved
+agreement and requires legal, tax, billing, and plan review before use:
 
 ```markdown
 # Member Claims Submission & HSA Optimization Covenant Addendum
@@ -146,14 +175,25 @@ Below is the standardized legal agreement addendum governing direct claims submi
 Member acknowledges that the monthly Cooperative retainer covers routine primary care, preventative diagnostic screening, and nutritional counseling provided by independent Practitioner PLLCs. The Cooperative is a non-clinical Management Services Organization (MSO) and is not an insurance company.
 
 ## 2. Health Savings Account (HSA) & Superbill Authorization
-1. Member authorizes the Cooperative MSO software engine to generate standardized electronic superbills (incorporating valid CPT, HCPCS Level II, and ICD-10 codes) for all eligible fee-for-service transactions, lab testing, and wholesale Durable Medical Equipment (DME) purchases.
+1. Member may authorize a future MSO system to prepare itemized claim
+   documentation. Codes, provider identifiers, and claim content require
+   validation by qualified billing personnel before submission.
 2. Member remains solely responsible for submitting generated superbills to their respective High-Deductible Health Plan (HDHP) or commercial insurer for out-of-network deductible credit or indemnity reimbursement.
-3. The Cooperative MSO guarantees that all wholesale DME and diagnostic fees charged to Member represent actual direct procurement costs without commercial administrative markup.
+3. The Cooperative MSO may state direct procurement or benchmark information,
+   but makes no guarantee that every fee is equal to procurement cost or that
+   the member's plan will recognize the charge for deductible, HSA, or benefit
+   purposes.
 
 ## 3. IRS Code § 223 Compliance & Tax Responsibility
-Member acknowledges that HSA eligibility rules are governed by Internal Revenue Code § 223. While preventative primary care retainers and itemized DME purchases are designed to qualify as eligible medical expenses, Member is advised to consult a qualified tax professional regarding individual HSA deduction compliance.
+Member acknowledges that HSA contribution eligibility and qualified medical
+expenses are governed by applicable law and individual circumstances. No
+representation is made that the retainer, labs, DME, or any other charge is
+HSA-qualified; the member should confirm treatment with a qualified tax
+professional and the HSA trustee.
 ```
 
 ---
 
-By integrating HDHPs, HSAs, and open-source claims processing into the Cooperative Guild MSO, communities can dismantle commercial insurance extraction, eliminate out-of-pocket debt anxiety, and build sustainable local health sovereignty.
+This draft does not establish that the proposed model will reduce insurance
+costs, eliminate medical debt, or produce a particular health or financial
+outcome.

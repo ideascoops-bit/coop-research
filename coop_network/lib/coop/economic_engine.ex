@@ -33,6 +33,10 @@ defmodule Coop.EconomicEngine do
             cumulative_retention_gap: 0.0,
             cumulative_uncovered_claims: 0.0,
             cumulative_excess_paid: 0.0,
+            patronage_ledger: %{},
+            cumulative_restitution_paid: 0.0,
+            cumulative_restitution_shortfall: 0.0,
+            misconduct_status: :none,
             year: 0
 
   defmodule PhysicianAccount do
@@ -47,6 +51,7 @@ defmodule Coop.EconomicEngine do
     @moduledoc "Tracks Health Corps scholar tuition funding, service vesting, and equity conversion."
     defstruct id: nil,
               total_funded: 0.0,
+              contract_principal: nil,
               years_served: 0,
               vested_equity: 0.0,
               # :active | :completed | :defaulted
@@ -70,6 +75,24 @@ defmodule Coop.EconomicEngine do
   @doc "Calculates total annual gross revenue."
   def calculate_gross_revenue(%__MODULE__{member_families: n, monthly_dues: d}) do
     n * d * 12.0
+  end
+
+  @doc """
+  Records a modeled, not-yet-tax-qualified patronage credit in a per-patron ledger.
+  Tax qualification and distribution mechanics remain subject to co-op tax review.
+  """
+  def record_patronage(state, patron_id, amount, basis \\ :draft) do
+    amount = max(amount, 0.0)
+
+    entry = %{
+      amount: amount,
+      basis: basis,
+      year: state.year + 1,
+      tax_qualified: false
+    }
+
+    existing = Map.get(state.patronage_ledger, patron_id, [])
+    %{state | patronage_ledger: Map.put(state.patronage_ledger, patron_id, [entry | existing])}
   end
 
   @doc "Executes a single annual cycle of the economic engine."
@@ -227,7 +250,11 @@ defmodule Coop.EconomicEngine do
     new_funded = scholar.total_funded + annual_stipend
     new_years = scholar.years_served + 1
 
-    vested_delta = annual_stipend * 0.20
+    contract_principal =
+      scholar.contract_principal ||
+        annual_stipend * 5
+
+    vested_delta = contract_principal * 0.20
     new_vested = scholar.vested_equity + vested_delta
 
     status = if new_years >= 5, do: :completed, else: :active
@@ -235,6 +262,7 @@ defmodule Coop.EconomicEngine do
     %{
       scholar
       | total_funded: new_funded,
+        contract_principal: contract_principal,
         years_served: new_years,
         vested_equity: new_vested,
         status: status
@@ -243,31 +271,54 @@ defmodule Coop.EconomicEngine do
 
   @doc "Calculates clawback promissory note if scholar exits prior to 5-year commitment."
   def calculate_scholar_clawback(
-        %Scholar{total_funded: funded, years_served: years},
+        %Scholar{
+          contract_principal: contract_principal,
+          total_funded: funded,
+          years_served: years
+        },
         interest_rate \\ 0.06
       ) do
     unvested_ratio = max(1.0 - years * 0.20, 0.0)
-    unvested_principal = funded * unvested_ratio
+    principal = contract_principal || funded
+    unvested_principal = principal * unvested_ratio
     # 10-year simple interest promissory note return
     unvested_principal * (1.0 + interest_rate * 10.0)
   end
 
   @doc "Enforces a misconduct finding, paying restitution before retaining the residual in treasury."
-  def enforce_fraud_trigger(state, physician_id, restitution_amount \\ 0.0) do
-    case Map.fetch(state.physicians, physician_id) do
-      {:ok, bad_actor} ->
-        available_amount = bad_actor.escrow_balance + bad_actor.retirement_equity
-        restitution_paid = min(max(restitution_amount, 0.0), available_amount)
-        residual_to_treasury = available_amount - restitution_paid
-        updated_treasury = state.treasury_balance + residual_to_treasury
+  def enforce_fraud_trigger(
+        state,
+        physician_id,
+        restitution_amount \\ 0.0,
+        finding_status \\ :pending
+      ) do
+    if finding_status != :confirmed do
+      Map.put(state, :misconduct_status, :hearing_required)
+    else
+      case Map.fetch(state.physicians, physician_id) do
+        {:ok, bad_actor} ->
+          available_amount = bad_actor.escrow_balance + bad_actor.retirement_equity
+          restitution_paid = min(max(restitution_amount, 0.0), available_amount)
+          restitution_shortfall = max(restitution_amount - restitution_paid, 0.0)
+          residual_to_treasury = available_amount - restitution_paid
+          updated_treasury = state.treasury_balance + residual_to_treasury
 
-        updated_physicians =
-          Map.put(state.physicians, physician_id, %PhysicianAccount{id: physician_id})
+          updated_physicians =
+            Map.put(state.physicians, physician_id, %PhysicianAccount{id: physician_id})
 
-        %{state | physicians: updated_physicians, treasury_balance: updated_treasury}
+          %{
+            state
+            | physicians: updated_physicians,
+              treasury_balance: updated_treasury,
+              cumulative_restitution_paid: state.cumulative_restitution_paid + restitution_paid,
+              cumulative_restitution_shortfall:
+                state.cumulative_restitution_shortfall + restitution_shortfall,
+              misconduct_status: :confirmed
+          }
 
-      :error ->
-        state
+        :error ->
+          state
+      end
     end
   end
 end

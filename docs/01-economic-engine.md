@@ -88,15 +88,19 @@ $$
 
 ## 4. Subchapter T Patronage Dividend Formula
 
-Under IRS Subchapter T rules, net operational surplus \(S_{\text{net}}\) is calculated as:
+**Draft tax model:** Whether an amount qualifies as patronage surplus under
+IRS Subchapter T must be confirmed by cooperative-tax counsel. The equation
+below is an accounting allocation example, not a tax conclusion.
+
+Under the proposed accounting convention, net operational surplus \(S_{\text{net}}\) is calculated as:
 
 $$
 S_{\text{net}}=R-\text{Total Operational Expenses}
 $$
 
-- **Class A (Consumer/Patient Rebate)**: 50% of S_net, returned as cash dues credits.
-- **Class B/C (Worker Performance Dividend)**: 35% of S_net, distributed based on outcome KPIs.
-- **Retained Co-op Treasury**: 15% of S_net, held as an unallocated capital reserve.
+- **Class A (Consumer/Patient Rebate)**: Proposed 50% allocation to dues credits or other distributions. Patronage eligibility, cash payment, written notices, and per-patron records require tax review.
+- **Class B/C (Worker Performance Dividend)**: Proposed 35% allocation. Service hours or outcome KPIs do not by themselves establish patronage status.
+- **Retained Co-op Treasury**: Proposed 15% reserve. It is not automatically deductible and is not a completed tax conclusion.
 
 ---
 
@@ -121,4 +125,7 @@ $$
 \Delta E_{\text{equity}}(y)=\Delta P_{\text{forgiven}}(y)
 $$
 
-At \(y=5\), 100% of student debt is extinguished and the scholar holds fully vested Class B/C patronage equity.
+If a scholar completes five years under the final validated contract and all
+debt-forgiveness terms are enforceable, the modeled education principal and
+equity vesting are complete. This document does not establish tax-free debt
+forgiveness or loan extinguishment until professional and contract review.

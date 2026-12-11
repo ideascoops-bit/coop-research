@@ -1,7 +1,7 @@
 # North Carolina Jurisdictional Overlay (`US-NC`)
 
 ## 1. Cooperative Entity Formation (`N.C. Gen. Stat. Chapter 54`)
-* Form the Cooperative as a **non-clinical Management Services Organization (MSO)** under `N.C.G.S. § 54-111` et seq. (or a cooperative-governed LLC under Chapter 57D), taxed under **IRS Subchapter T** (`26 U.S.C. §§ 1381–1388`) so patronage dividends are deductible at the entity level.
+* Proposed entity options include a **non-clinical Management Services Organization (MSO)** under `N.C.G.S. § 54-111` et seq. or a cooperative-governed LLC under Chapter 57D. Subchapter T classification and any patronage deduction depend on entity and transaction eligibility; this overlay is not a tax determination and requires cooperative-tax counsel.
 
 ## 2. Corporate Practice of Medicine (CPOM) Compliance (`N.C.G.S. § 55B` & `§ 90-18`)
 * North Carolina prohibits lay corporations from employing physicians to practice medicine.

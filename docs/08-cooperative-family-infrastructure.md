@@ -6,7 +6,7 @@ Traditional state transfer payments and pro-natal cash subsidies have largely fa
 
 ## 1. The Macroeconomic Landscape of Youth Precarity
 
-Total fertility rates across developed nations have fallen precipitously below the replacement threshold of 2.1 births per woman required for population stability. In the United States, the total fertility rate plummeted from roughly 65–70 births per 1,000 women aged 15–44 prior to 2007 down to 55.8 in 2020—a 20% contraction over 13 years. Globally, countries accounting for 73% of the world's population now operate beneath replacement fertility rates.
+Total fertility rate (TFR) is expressed as births per woman; the general fertility rate (GFR) is annual births per 1,000 women ages 15–44. In 2020, the U.S. GFR was 55.8 per 1,000 women, while the TFR was 1,637.5 per 1,000 women (about 1.64 births per woman). These measures are distinct and should not be compared as the same series ([CDC/NCHS, 2020](https://www.cdc.gov/nchs/data/vsrr/vsrr012-508.pdf)). Globally, countries accounting for 73% of the world's population now operate beneath replacement fertility rates.
 
 This demographic contraction is driven by compound financial friction points that hit young adults simultaneously:
 
@@ -42,7 +42,7 @@ Educational debt directly collides with biological childbearing windows. Survey 
 Cooperative health structures and education trusts eliminate these financial barriers through two interconnected mechanisms:
 
 * **Direct Primary Care & Health Cooperatives**: Consumer- and provider-owned health co-ops (such as HealthPartners in Minnesota or USAID-sponsored health co-ops in Uganda) eliminate third-party commercial insurance bloat. Prepaying dues into member-owned risk pools reduces out-of-pocket medical costs by **41%** and increases safe antenatal and facility-based delivery access **7-to-8-fold** for women members.
-* **The Health Corps Education Trust**: To eliminate medical student debt while securing local clinical talent, 12% of co-op revenue is channeled into a revolving Education Trust (\$65,000/year per student). Local scholars receive fully funded degrees in exchange for a 5-year community service commitment. Each completed year forgives 20% of the loan principal while vesting an equivalent credit into Class B co-op patronage equity. Upon completing Year 5, 100% of educational debt is extinguished, and the scholar becomes a full co-owner.
+* **The Health Corps Education Trust**: A draft model proposes channeling 12% of co-op revenue into an Education Trust (\$65,000/year per student). Local scholars would receive proposed education funding in exchange for a 5-year community service commitment. The contract could forgive 20% of principal annually while vesting an equity credit, but debt extinguishment, tax treatment, funding capacity, and enforceability remain unresolved.
 
 ## 4. Pillar III: Collectivizing Early Childhood Care & Restoring Social Capital
 
@@ -63,7 +63,7 @@ Early childhood care represents an acute financial bottleneck for young parents.
 | **Limited-Equity Housing Co-op (LEHC)** | Resident shareholding corporation; formula-capped share appreciation. | Low down-payment; shared underlying blanket mortgage. | Lowers homeownership entry barriers for 20-35 age cohort. |
 | **Community Land Trust (CLT)** | Dual-ownership: CLT owns land; resident owns structure via 99-year lease. | Removes land cost from purchase price; formula-capped resale. | 60% of residents report improved economic security for child-rearing. |
 | **HealthPartners / Health Co-op** | Consumer/provider co-governed health plan; non-profit risk pooling. | 41% lower out-of-pocket costs; eliminates corporate insurance bloat. | 7-8x increase in safe antenatal/delivery care seeking. |
-| **Health Corps Education Trust** | Co-op revenue funded (\$65k/yr scholar stipend); 5-year local service. | 20%/yr debt forgiveness + equity vesting; 100% debt elimination at Year 5. | Removes $60k+ student loan barrier that cuts early fertility in half. |
+| **Health Corps Education Trust** | Proposed co-op revenue funding (\$65k/yr scholar stipend); 5-year local service. | Proposed 20%/yr debt forgiveness + equity vesting; final debt and tax treatment unresolved. | Modeled potential to reduce a student-debt barrier, not a validated outcome. |
 | **Parent Co-op Preschool (PCPI)** | Parent-elected board; professional director + rotational parent co-teachers. | Lower tuition via labor substitution; 501(c)(3) tax-exempt status. | Reduces parent burnout (1.63 vs 2.35 Utrecht score); builds social capital. |
 | **Quebec CPE Network** | Non-profit co-op with 2/3 parent board majority; universal state subsidy. | Flat \$8.50/day parent fee; self-funding via maternal tax contributions. | Drives maternal labor force participation to 87%; de-risks family planning. |
 

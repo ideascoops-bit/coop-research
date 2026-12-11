@@ -49,6 +49,12 @@ malpractice_ring_fence:
 health_corps_sponsorship:
   max_annual_tuition_and_stipend_usd: 65000
   service_commitment_years: 5
+  award_duration_years: null # undefined until training/degree award terms are specified
   annual_vesting_forgiveness_rate: 0.20
   clawback_interest_rate: 0.06           # Converts to promissory note upon early exit
   clawback_amortization_years: 10
+  funded_intake_policy:
+    status: "draft"
+    annual_scholar_intake_cap: 4
+    require_reserve_for_full_commitment: true
+    funding_reserve_months: 60

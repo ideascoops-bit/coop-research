@@ -55,6 +55,11 @@ def load_config():
         "retention": malpractice["claim_retention_usd"],
         "policy_limit": malpractice["group_excess_coverage_per_claim_usd"],
         "stipend": data["health_corps_sponsorship"]["max_annual_tuition_and_stipend_usd"],
+        "service_years": data["health_corps_sponsorship"]["service_commitment_years"],
+        "award_duration_years": data["health_corps_sponsorship"].get("award_duration_years"),
+        "scholar_intake_cap": data["health_corps_sponsorship"]["funded_intake_policy"]["annual_scholar_intake_cap"],
+        "require_full_commitment_reserve": data["health_corps_sponsorship"]["funded_intake_policy"]["require_reserve_for_full_commitment"],
+        "funding_reserve_months": data["health_corps_sponsorship"]["funded_intake_policy"]["funding_reserve_months"],
     }
 
 
@@ -71,12 +76,77 @@ def ops_cost_year1(p):
     )
 
 
+def project_scholar_cohorts(cohorts, year, service_years, award_duration_years, funded_intake, stipend):
+    updated = list(cohorts)
+    if funded_intake > 0:
+        updated.append({
+            "funding_year": year,
+            "scholar_count": funded_intake,
+            "remaining_commitment_years": service_years,
+            "remaining_award_years": award_duration_years,
+        })
+
+    updated = [
+        {
+            **cohort,
+            "remaining_commitment_years": max(
+                service_years - (year - cohort["funding_year"]),
+                0,
+            ),
+            "remaining_award_years": max(
+                award_duration_years - (year - cohort["funding_year"]),
+                0,
+            ),
+        }
+        for cohort in updated
+    ]
+
+    active_count = sum(
+        cohort["scholar_count"]
+        for cohort in updated
+        if cohort["remaining_commitment_years"] > 0
+    )
+    remaining_liability = sum(
+        cohort["scholar_count"] * cohort["remaining_award_years"] * stipend
+        for cohort in updated
+        if cohort["remaining_award_years"] > 0
+    )
+    return updated, active_count, remaining_liability
+
+
+def scholar_intake_policy(p, education_funding, treasury_balance, existing_remaining_liability):
+    """Return (funded intake, status). The policy is a draft and not legal/actuarial advice."""
+    annual_scholar_funding = int(education_funding // p["stipend"])
+    candidate_intake = min(annual_scholar_funding, p["scholar_intake_cap"])
+
+    if candidate_intake == 0:
+        return 0, "intake-deferred"
+
+    award_duration = p["award_duration_years"]
+    if award_duration is None:
+        return 0, "award-duration-unresolved"
+
+    annual_commitment = candidate_intake * p["stipend"]
+    if p["require_full_commitment_reserve"]:
+        full_commitment_reserve = annual_commitment * award_duration
+        required_liquidity = existing_remaining_liability + full_commitment_reserve
+    else:
+        required_reserve_months = p["funding_reserve_months"]
+        full_commitment_reserve = annual_commitment * (required_reserve_months / 12.0)
+        required_liquidity = existing_remaining_liability + full_commitment_reserve
+
+    if treasury_balance >= required_liquidity:
+        return candidate_intake, "funded"
+    return 0, "reserve-short"
+
+
 def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, use_allocated_ops=False):
     claims = claims or {}
     escrows = [0.0] * p["physicians"]
     equities = [0.0] * p["physicians"]
     treasury = 0.0
     rows = []
+    scholar_cohorts = []
 
     for year in range(1, years + 1):
         revenue = p["families"] * p["dues"] * (1 + dues_growth) ** (year - 1) * 12
@@ -119,6 +189,31 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
         remainder = revenue - ops - education - indemnity - excess
         treasury += remainder - gap_paid - uncovered
 
+        scholar_years_funded = int(education // p["stipend"])
+        existing_remaining_liability = sum(
+            cohort["scholar_count"] * cohort["remaining_award_years"] * p["stipend"]
+            for cohort in scholar_cohorts
+        )
+        funded_intake, funding_policy_status = scholar_intake_policy(
+            p,
+            education,
+            treasury,
+            existing_remaining_liability,
+        )
+
+        scholar_cohorts, active_scholar_commitments, remaining_liability = project_scholar_cohorts(
+            scholar_cohorts,
+            year,
+            p["service_years"],
+            p["award_duration_years"],
+            funded_intake,
+            p["stipend"],
+        )
+        annual_commitment_cost = sum(
+            cohort["scholar_count"] * p["stipend"] for cohort in scholar_cohorts
+        )
+        unfunded_commitment_gap = max(annual_commitment_cost - education, 0.0)
+
         rows.append({
             "scenario": name,
             "year": year,
@@ -133,6 +228,14 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
             "treasury_balance": round(treasury),
             "md1_escrow": round(escrows[0]),
             "md1_equity": round(equities[0]),
+            "scholar_years_funded": scholar_years_funded,
+            "funded_scholar_intake": funded_intake,
+            "funding_policy_status": funding_policy_status,
+            "active_scholar_commitments": active_scholar_commitments,
+            "annual_commitment_cost": round(annual_commitment_cost),
+            "five_year_remaining_liability": round(remaining_liability),
+            "unfunded_commitment_gap": round(unfunded_commitment_gap),
+            "annual_education_funding": round(education),
         })
 
     return rows
@@ -165,5 +268,14 @@ def main():
     print(f"Wrote {len(all_rows)} rows to {OUTPUT_PATH}")
 
 
+def policy_self_test():
+    p = load_config()
+    assert scholar_intake_policy(p, 324_000.0, 2_000_000.0, 0.0) == (
+        0,
+        "award-duration-unresolved",
+    )
+
+
 if __name__ == "__main__":
+    policy_self_test()
     main()

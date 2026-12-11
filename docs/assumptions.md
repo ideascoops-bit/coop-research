@@ -19,6 +19,8 @@ validated because it appears in code or a generated CSV.
 | A-012 | Annual Health Corps stipend | $65,000 | per scholar | modeled | education | tax and disbursement structure unresolved |
 | A-013 | Health Corps service commitment | 5 | years | modeled | governance | vesting and clawback counsel review required |
 | A-014 | Bottom-up operating cost | $2,164,522 | year 1 | modeled | operations | assumptions include payroll tax, benefits, facility, EHR, lab, and legal |
+| A-015 | Initial Health Corps intake cap | 4 | scholars/year | assumed/draft | education | $324k annual trust allocation; full five-year reserve not reached in modeled scenarios |
+| A-016 | Full-commitment funding reserve | $1,300,000 | 4 scholars x 5 years x $65k | modeled/draft | education | policy defers intake; it is not a validated funding source |
 
 Any change to this registry requires matching updates to YAML, Python, Elixir,
 prose, and generated CSV or HTML outputs.

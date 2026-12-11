@@ -20,10 +20,14 @@ Membership is divided into three distinct stakeholder classes, each bound by the
 2. **Term Limits & Transparency:** Directors serve staggered two-year terms with a maximum of three consecutive terms. All financial ledgers, indemnity pool balances, and Health Corps disbursements are published quarterly to all Members.
 
 ## Article IV — Patronage Dividends & Surplus Allocation
-1. **Surplus Reinvestment:** Net annual operating surpluses (after funding the Physician Indemnity Accounts, Captive Excess Policy, Equipment Treasury, and Health Corps Education Trust) shall be allocated as **Patronage Dividends** in accordance with cooperative tax rules (e.g., 26 U.S.C. §§ 1381–1388):
-   * **50%** returned or credited to Class A Members (via dues rebates or preventative health credits) proportional to annual dues paid.
-   * **35%** distributed to Class B & C Members proportional to clinical/research service hours and verified community health outcome metrics.
-   * **15%** retained in the Cooperative's unallocated capital reserve.
+1. **Draft Surplus Allocation:** Net annual operating surpluses (after funding the Physician Indemnity Accounts, Captive Excess Policy, Equipment Treasury, and Health Corps Education Trust) are proposed to be allocated in three buckets:
+   * **50%** proposed for Class A dues credits or rebates proportional to patronage.
+   * **35%** proposed for Class B & C distributions. Service hours or outcome metrics do not by themselves establish patronage eligibility.
+   * **15%** proposed for an unallocated capital reserve.
+2. **Tax Qualification:** No distribution is a patronage dividend or deductible
+   under this Article until cooperative-tax counsel confirms the transaction,
+   written notices, per-patron ledger, redemption, cash-payment, and other
+   applicable requirements under 26 U.S.C. §§ 1381–1388.
 
 ## Article V — Misconduct Findings, Expulsion & Restitution
 1. **Due-Process Trigger:** Alleged criminal conduct, intentional fraud, billing/data falsification, or gross willful misconduct is resolved through a hearing before the applicable adjudicator or arbitration panel.

@@ -23,8 +23,10 @@ priority because they affect whether the concept is viable.
       unresolved.)
 - [ ] **F-001:** Ask malpractice/captive specialist to review the proposed risk
       structure; record unresolved assumptions.
-- [ ] **F-002:** Map the patient-provider contract, MSO role, and dues collection
-      flow; compare alternatives in a decision record.
+- [x] **F-002:** Map the patient-provider contract, MSO role, and dues collection
+      flow; compare alternatives in a decision record. (The draft now identifies
+      Option A as patient-to-PLLC fees with a fixed PLLC-to-MSO flat fee; counsel
+      approval remains required.)
 - [ ] **F-002:** Prepare North Carolina health-law questions and obtain counsel
       review of the contract/fee flow.
 - [x] **F-003:** Build bottom-up operating costs and show deficits without
@@ -33,6 +35,23 @@ priority because they affect whether the concept is viable.
 - [x] **F-003:** Reconcile allocations, operating costs, and cash balances to
       revenue in the scenario model. (The budget still does not close; validate
       assumptions and decide how to fund the gap.)
+- [ ] **F-004:** Have cooperative-tax counsel verify patronage eligibility,
+      written notices, cash payments, per-patron allocations, escrow and reserve
+      deductions, and scholar-debt treatment.
+- [x] **F-004:** Add a tax-qualified-review boundary and a draft per-patron
+      ledger; clearly label 50/35/15 allocations as modeled rather than tax
+      conclusions. (Core prose, NC overlay, and simulator labels updated; the
+      ledger is a manually recorded prototype, not calculated patronage.)
+- [ ] **F-004:** Audit `docs/11-hsa-hdhp-coop-framework.md` against current IRS
+      HSA/DPC guidance, including qualifying DPCSA services and fee limits,
+      tax-free reimbursements, and plan-specific deductible credit. Remove
+      unsupported insurer-portal and guaranteed-credit claims. Also reconcile
+      the definitive scholar-forgiveness terms in `legal/04-health-corps-contract.md`
+      and remaining Subchapter T claims in `docs/04-local-ai-sovereignty.md`,
+      `docs/10-culinary-and-artisan-guild-mso.md`, and the embedded simulator
+      export with the counsel-review boundary. (The HSA copy now includes 2026
+      IRS DPCSA guidance and no longer promises deductible credit; source the
+      illustrative price table and obtain tax/plan review before marking done.)
 
 ## Phase 2 — Model and document consistency
 
@@ -45,7 +64,20 @@ priority because they affect whether the concept is viable.
 - [x] Correct the $324k / $65k annual capacity from five to four scholar-years
       in the core documents and simulator copy.
 - [ ] Model how many overlapping five-year commitments the annual funding can
-      sustain and identify the continuing funding source.
+      sustain and identify the continuing funding source. (The V2 CSV adds
+      explicit funding cohorts with remaining commitment years, annual commitment
+      cost, remaining liability, and unfunded gap. Flat-funding scenarios reach
+      20 active commitments and a $976,000 annual gap by year 5, but there is
+      still no funding source or forward-solvency policy. The scenario treats
+      each year's annual scholar-year capacity as new five-year entrants, so it
+      demonstrates the gap rather than a sustainable intake limit. A draft YAML
+      policy now uses `funding_reserve_months`, `require_reserve_for_full_commitment`,
+      separate award and service durations, and existing remaining liability to
+      gate annual intake. Python helper/cohort tests cover reserve branches and
+      cohort expiry. The contract starts service after training and does not yet
+      define award duration. No external funding source or approved sustainable
+      policy has been established;
+      keep open.)
 - [ ] Reconcile year-10 retirement equity to the model output ($398,330 per the
       review) or regenerate the model and correct all dependent figures. (The
       economic-engine prose now matches the review; model consistency remains.)
@@ -53,13 +85,19 @@ priority because they affect whether the concept is viable.
 - [ ] Define one forfeiture procedure requiring a finding after a hearing;
       specify restitution-first handling and apply it consistently in bylaws,
       agreements, papers, YAML, and code. (Language is aligned; implementation
-      still needs to verify the finding and expose any restitution shortfall.)
-- [ ] Correct scholar vesting to 20% of principal per completed service year;
-      align clawback and code behavior.
-- [ ] Audit sector unit economics and label incomplete cases illustrative.
+      requires a caller-supplied `:confirmed` flag and reports restitution
+      shortfalls, but does not verify a hearing record; remaining overlays and
+      broader due-process coverage still need audit.)
+- [x] Correct scholar vesting to 20% of principal per completed service year;
+      align clawback and code behavior. (The engine now uses explicit contract
+      principal when provided, otherwise assumes five annual stipends; actual
+      approved principal and legal forgiveness terms still need validation.)
+- [x] Audit sector unit economics and label incomplete cases illustrative.
+      (Agrarian, Industrial, and Housing overlays and explorer cards are marked
+      illustrative; bottom-up sector budgets remain unresolved.)
 - [x] Remove the unsupported 4.3% to 2.5% student-debt claim pending a verified
       primary source.
-- [ ] Correct the fertility-rate terminology in `docs/08-cooperative-family-infrastructure.md`.
+- [x] Correct the fertility-rate terminology in `docs/08-cooperative-family-infrastructure.md`. (The 2020 U.S. GFR and TFR are separately named and sourced to CDC/NCHS.)
 - [ ] Clarify the difference between malpractice excess coverage and health
       catastrophic coverage wherever “stop-loss” is used.
 
@@ -78,6 +116,20 @@ priority because they affect whether the concept is viable.
       unauthenticated state-changing endpoints, and snapshot exposure.
 - [ ] Add authentication and CSRF protections before describing state-changing
       routes as production-safe.
+      (Browser POSTs now use CSRF protection and a demo-admin session gate;
+      mutation routes require both DEMO_ADMIN_PASSWORD and SECRET_KEY_BASE.
+      User, role, audit, and production identity management remain unresolved.)
+- [x] Add initial security coverage for missing/mismatched session secrets,
+      member-page access, CSRF rejection, and login success/failure. (The current
+      suite mixes direct controller/helper tests with endpoint requests.)
+- [x] Add route-level coverage for a valid-CSRF unauthenticated mutation,
+      login, and logout behavior. (The route-level test now replays the login
+      response cookie on the member request and logout request, then replays
+      logout's cleared-session cookie and confirms member access returns 401.)
+- [x] Verify the login response cookie authorizes the next request and that the
+      logout response cookie no longer authorizes it. (Covered by the security
+      test `login cookie authorizes member pages and logout clears the browser
+      session`.)
 - [ ] Separate implemented capabilities from architecture proposals, including
       encryption, ZK proofs, differential privacy, and mTLS.
 

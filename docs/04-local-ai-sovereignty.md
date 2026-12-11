@@ -4,9 +4,9 @@
 
 The rapid acceleration of artificial intelligence presents a profound structural fork for local communities. Unchecked, centralized AI frameworks concentrate cognitive infrastructure, data ownership, and financial yield into institutional monopolies. This centralizing force drains financial capital and technical talent out of regional municipalities, compounding local brain drain while displacing skilled practitioners across clinical care, agriculture, and precision trades.
 
-To prevent communities from becoming passive data sources for proprietary models, the Open Health Co-op framework establishes High-Tech Localism. Under this paradigm, decentralized AI and machine learning tools operate as community-owned public utilities.
+To prevent communities from becoming passive data sources for proprietary models, the Open Health Co-op framework proposes High-Tech Localism as a draft architecture. Under this paradigm, decentralized AI and machine learning tools may operate as community-owned public utilities.
 
-By executing local-first inference engines directly on distributed Elixir and BEAM infrastructure, the cooperative captures productivity gains internally. Rather than extracting profit for external shareholders, operational efficiency gains automatically flow into Subchapter T patronage rebates, reduced monthly dues, and debt-free talent education trusts.
+By executing local-first inference engines directly on distributed Elixir and BEAM infrastructure, a cooperative might capture productivity gains. The resulting financial routing is a modeled proposal, not evidence that Subchapter T patronage rebates, dues reductions, or education-trust benefits have been established under tax or contract law.
 
 ```elixir
 defmodule Coop.DataSovereignty.NodeConfig do
@@ -149,7 +149,7 @@ $$
 ```elixir
 defmodule Coop.Accounting.PatronageEngine do
   @moduledoc """
-  Calculates dynamic allocation vectors and Subchapter T dividend distributions.
+  Calculates modeled allocation vectors; it does not determine tax-qualified patronage.
   """
 
   @allocation_vector %{
@@ -177,13 +177,15 @@ end
 - **Physician Indemnity Escrow (8%)**: Deposits $54,000 per year into each physician's escrow account. Accounts cap at $250,000; overflow compounds into physician retirement equity.
 - **Captive Excess Umbrella (4%)**: Purchases wholesale catastrophic group excess liability policies covering claims from $250,000 to $2,000,000 or more.
 
-### 5.3 Subchapter T Dividend Surplus Distribution
+### 5.3 Proposed Surplus Allocation (Tax Review Required)
 
-Net operating surpluses generated from AI-driven operational efficiencies are distributed per Subchapter T governance bylaws:
+Net operating surpluses are allocated in this scenario using the proposed
+accounting split below. Eligibility, patronage basis, notice and payment
+requirements, and tax treatment remain subject to cooperative-tax review:
 
-- **50% to Class A Consumer Members**: Distributed as annual dues rebates or preventative care credits, lowering effective member costs.
-- **35% to Class B & C Practitioner/Researcher Members**: Distributed as performance dividends based on clinical service hours and verified outcome metrics.
-- **15% to Cooperative Treasury**: Retained as unallocated reserve capital for regional expansion.
+- **Proposed 50% Class A allocation**: Possible dues rebate or care credit; not an established distribution.
+- **Proposed 35% Class B/C allocation**: Possible allocation by patronage basis; outcome metrics alone do not establish patronage.
+- **Proposed 15% treasury allocation**: Modeled reserve; deductibility is not established.
 
 ## 6. Multidisciplinary Governance & Anti-Oligarchy Safeguards
 

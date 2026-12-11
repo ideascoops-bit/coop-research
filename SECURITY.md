@@ -5,8 +5,11 @@ approved for real patient data, clinical operations, or production use.
 
 ## Known limitations
 
-- State-changing POST routes do not currently have a complete authentication,
-  authorization, and CSRF implementation.
+- State-changing POST routes now require CSRF tokens and a demo-admin session.
+  Production authentication, authorization, role management, and audit logging
+  are not implemented. Mutations are disabled unless both `DEMO_ADMIN_PASSWORD`
+  and a deployment-specific `SECRET_KEY_BASE` are set; the development fallback
+  secret must not be used to enable mutations.
 - Persistence and snapshots are implemented as plaintext JSON/ETS-backed
   research artifacts, not as a production encrypted data store.
 - Encryption, ZK proofs, differential privacy, and mTLS features described in

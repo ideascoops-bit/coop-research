@@ -9,4 +9,4 @@ At **1,000 member families** paying **$225/month** (`$2,700/year` per family = *
 | **Health Corps Education Trust** | 12% | **$324,000** | Covers **four $65k scholar-years annually** across medical, nutrition, and clinical research programs. The number of overlapping five-year commitments and their continuing funding remain to be modeled. |
 | **Physician Indemnity Accounts** | 8% | **$216,000** | `$54,000/yr` deposited into *each* physician’s personal escrow account. Within ~4.6 years, each doctor hits their `$250,000` self-insured cap; thereafter, this 8% flows straight into their retirement equity. |
 | **Captive Excess Umbrella** | 4% | **$108,000** | Buys a wholesale group excess liability policy covering claims between `$250k` and `$2M+` (heavily discounted due to mandatory arbitration + `$250k` individual SIR). |
-| **Total** | **100%** | **$2,700,000** | **Zero insurance middlemen. Zero medical school debt. 100% community owned.** |
+| **Total** | **100%** | **$2,700,000** | **Modeled allocation. Insurance funding, debt forgiveness, and community ownership remain subject to professional and legal review.** |

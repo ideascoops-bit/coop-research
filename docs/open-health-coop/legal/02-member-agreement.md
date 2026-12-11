@@ -1,9 +1,23 @@
 # Consumer Member Agreement & Recourse-Bounded Covenant
 
+**Draft status:** Proposed provider-patient agreement. It has not been approved by
+North Carolina counsel or tested against CPOM, fee-splitting, insurance,
+credentialing, or arbitration requirements.
+
 ## 1. Direct Preventative Care & Wellness Scope
-Member enrolls in the Cooperative's Direct Primary Care (DPC), Clinical Nutrition, and Longitudinal Biomarker Program for a flat monthly fee defined in `../../../../economics/open-health-coop.yaml`.
+Member contracts directly with the treating Practitioner PLLC for Direct Primary
+Care (DPC), clinical nutrition, and longitudinal biomarker services for the
+flat periodic fee stated below and in `../../../../economics/open-health-coop.yaml`.
+The PLLC separately contracts with the Cooperative/MSO for facilities,
+non-clinical staffing, and administrative services.
+* **Fee flow:** Member dues are proposed to be collected by the Practitioner PLLC.
+  The PLLC pays the Cooperative/MSO a fixed, documented flat fee for the MSO
+  services. The structure must be reviewed by North Carolina counsel before use.
 * **Non-Insurance Notice:** This Agreement is a direct retainer for routine primary care, nutritional counseling, and preventative diagnostics. It is **not** a contract of health insurance. For catastrophic hospitalization or specialist surgery, Member is advised to maintain high-deductible catastrophic coverage or participate in the Cooperative's group stop-loss purchasing pool.
-* **Termination at Will:** Either party may terminate this Agreement upon thirty (30) days' written notice, with a pro-rata refund of any unearned monthly fees.
+* **Termination Policy:** The agreement should allow either party to terminate by
+  written notice and specify the notice period and refund treatment. This draft
+  proposes thirty (30) days' notice and a pro-rata refund; those terms are
+  project policy choices, not terms established by N.C. Gen. Stat. § 58-3-8.
 
 ## 2. Independent Practitioner Status & Asset Partitioning
 Member acknowledges and agrees that:

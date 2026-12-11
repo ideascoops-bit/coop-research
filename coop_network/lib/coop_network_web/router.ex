@@ -1,8 +1,28 @@
 defmodule CoopNetworkWeb.Router do
   use Phoenix.Router
 
+  pipeline :browser do
+    plug(:accepts, ["html"])
+    plug(:fetch_session)
+    plug(:protect_from_forgery)
+  end
+
+  pipeline :admin do
+    plug(CoopNetworkWeb.DemoAuth, :require_admin)
+  end
+
   scope "/", CoopNetworkWeb do
+    pipe_through(:browser)
+
     get("/", PageController, :index)
+    get("/login", SessionController, :new)
+    post("/login", SessionController, :create)
+    post("/logout", SessionController, :delete)
+  end
+
+  scope "/", CoopNetworkWeb do
+    pipe_through([:browser, :admin])
+
     get("/members", MemberController, :index)
     get("/members/:id", MemberController, :show)
 

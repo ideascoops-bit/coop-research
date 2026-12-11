@@ -41,7 +41,9 @@ Under actuarial baseline assumptions (claim frequency $p < 0.015$/year), a pract
 
 ## 3. Subchapter T Patronage Dividend Optimization
 
-Net operational surpluses $S_{\text{net}}$ at fiscal year-end are governed by IRS Subchapter T guidelines. The surplus distribution function is defined as:
+The paper models net operational surpluses $S_{\text{net}}$ at fiscal year-end
+using a proposed accounting allocation. Whether any distribution qualifies
+under IRS Subchapter T is unresolved and requires cooperative-tax counsel.
 
 $$S_{\text{net}} = R_{\text{annual}} - \sum (\text{Allowable Operating Expenses})$$
 
@@ -49,7 +51,11 @@ $$\text{Patronage Rebate (Class A Members)} = 0.50 \cdot S_{\text{net}}$$
 $$\text{Performance Dividend (Class B Workers)} = 0.35 \cdot S_{\text{net}}$$
 $$\text{Unallocated Co-op Reserve} = 0.15 \cdot S_{\text{net}}$$
 
-Because patronage rebates (50%) directly reduce member dues in subsequent tax periods and worker dividends (35%) are tax-deductible to the co-op, corporate-level double taxation is eliminated entirely.
+This accounting split is not a tax conclusion. Patronage eligibility, deductibility,
+written notices, per-patron allocation, cash-payment requirements, and the tax
+treatment of any Class B/C distribution or reserve require cooperative-tax
+counsel. The repository's allocation examples must not be described as eliminating
+double taxation until those requirements are verified.
 
 ---
 
@@ -105,7 +111,10 @@ To counteract the staggering cost of professional education (medical, engineerin
 - In exchange, scholars execute a **5-Year Local Service Contract**.
 - For each completed year of local service, 20% of the scholar's educational funding vests directly into **Class B Co-ownership Equity**.
 
-Upon completing 5 years of service, the scholar is 100% debt-free and holds a fully vested co-ownership stake in the local guild enterprise, permanently reversing youth flight.
+If the debt, tax, funding, and service terms are validated and completed, the
+scholar may receive the modeled debt reduction and co-ownership vesting. The
+repo does not establish that loan principal is extinguished, tax-free, or
+legally enforceable until counsel and the final contract are in place.
 
 ## 2. De-Financialization of Housing and Food Commons
 

@@ -195,7 +195,10 @@ NOW, THEREFORE, in consideration of the mutual covenants contained herein, the p
 #### 3. FINANCIAL TERMS & PATRONAGE DIVIDENDS
 3.1 **Bench Fees & Billing**: Producer Member agrees to pay MSO the standard hourly kitchen bench fee and monthly storage dues as established by the Board of Directors.
 3.2 **Platform Sales Remittance**: For sales generated through MSO's catering portal or e-commerce website, MSO shall remit seventy percent (70%) of gross product revenue directly to Producer Member within fourteen (14) days of order fulfillment.
-3.3 **Subchapter T Patronage**: Producer Member shall participate in annual patronage dividend allocations under IRS Subchapter T based upon kitchen hours booked and platform sales volume generated during the fiscal year.
+3.3 **Proposed Patronage Allocation**: Producer Member may participate in a
+draft patronage allocation based on kitchen hours and platform sales. Eligibility,
+cash-payment, written-notice, per-patron-ledger, and deduction requirements
+remain subject to cooperative-tax counsel and the final governing documents.
 
 #### 4. QUALITY CONTROL, SANITATION & EXPULSION
 4.1 **Food Safety Compliance**: Producer Member shall strictly follow all health department guidelines, MSO sanitation checklists, and HACCP monitoring sheets.

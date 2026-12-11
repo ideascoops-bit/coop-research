@@ -3,6 +3,10 @@
 ## 1. Independent Clinical Practice & MSO Services
 Practitioner (operating as a duly licensed Professional LLC) contracts with the Cooperative (acting as Management Services Organization) for turnkey clinic facilities, nursing/care-coordinator support, point-of-care diagnostics, and research infrastructure.
 * **No RVU Quotas:** Practitioner compensation is structured around base panel stewardship and longitudinal patient health outcomes—never fee-for-service procedure volume.
+* **Proposed Fee Flow:** The patient Member contracts and remits the periodic DPC
+  fee to the Practitioner PLLC. The PLLC pays the Cooperative/MSO a fixed,
+  documented flat fee for facilities and non-clinical services. This fee flow
+  is a drafting assumption, not a determination of CPOM or fee-splitting compliance.
 
 ## 2. Individual Physician Indemnity Capital Account (Self-Insured Retention)
 To eliminate commercial malpractice overhead while protecting patients and building practitioner wealth:

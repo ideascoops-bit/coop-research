@@ -84,9 +84,12 @@ defmodule CoopNetworkWeb.MemberController do
   def call(conn, :deactivate), do: deactivate(conn, conn.path_params)
   def call(conn, :reactivate), do: reactivate(conn, conn.path_params)
   def call(conn, :promote), do: promote(conn, conn.path_params)
+  def call(conn, :add_class_b), do: add_class_b(conn, conn.path_params)
   def call(conn, _), do: Plug.Conn.resp(conn, 404, "Not found")
 
   def index(conn, _params) do
+    csrf_token = Plug.CSRFProtection.get_csrf_token()
+
     members =
       :ets.tab2list(:members)
       |> Enum.map(fn {_id, member} -> member end)
@@ -104,7 +107,11 @@ defmodule CoopNetworkWeb.MemberController do
             "<em>none</em>"
           end
 
-        active_badge_class = if member.active?, do: "status-badge status-active", else: "status-badge status-inactive"
+        active_badge_class =
+          if member.active?,
+            do: "status-badge status-active",
+            else: "status-badge status-inactive"
+
         active_text = if member.active?, do: "Active", else: "Inactive"
         action = if member.active?, do: "deactivate", else: "reactivate"
         action_label = if member.active?, do: "Deactivate", else: "Reactivate"
@@ -125,10 +132,12 @@ defmodule CoopNetworkWeb.MemberController do
           <td class="actions">
             <div class="action-group">
               <form method="POST" action="/members/#{member.id}/#{action}">
+                <input type="hidden" name="_csrf_token" value="#{csrf_token}" />
                 <button type="submit" class="#{action_class}">#{action_label}</button>
               </form>
               <div class="action-inline">
                 <form method="POST" action="/members/#{member.id}/promote">
+                  <input type="hidden" name="_csrf_token" value="#{csrf_token}" />
                   <select name="tier">
                     <option value="apprentice">Apprentice</option>
                     <option value="journeyman">Journeyman</option>
@@ -140,6 +149,7 @@ defmodule CoopNetworkWeb.MemberController do
               </div>
               <div class="action-inline">
                 <form method="POST" action="/members/#{member.id}/add_class_b">
+                  <input type="hidden" name="_csrf_token" value="#{csrf_token}" />
                   <input type="number" name="cents" placeholder="cents" min="0" />
                   <button type="submit" class="primary">Add Class B</button>
                 </form>
@@ -189,20 +199,27 @@ defmodule CoopNetworkWeb.MemberController do
     </body>
     </html>
     """
+
     Plug.Conn.resp(conn, 200, html)
   end
 
   def show(conn, params) do
+    csrf_token = Plug.CSRFProtection.get_csrf_token()
     id = params["id"]
+
     case Persistence.load_member(id) do
       {:ok, member} ->
         skills_list =
           for {skill, level} <- member.skills do
             "<li>#{skill}: #{level}</li>"
           end
-        |> Enum.join("\n")
+          |> Enum.join("\n")
 
-        active_badge_class = if member.active?, do: "status-badge status-active", else: "status-badge status-inactive"
+        active_badge_class =
+          if member.active?,
+            do: "status-badge status-active",
+            else: "status-badge status-inactive"
+
         active_text = if member.active?, do: "Active", else: "Inactive"
         action = if member.active?, do: "deactivate", else: "reactivate"
         action_label = if member.active?, do: "Deactivate Member", else: "Reactivate Member"
@@ -243,20 +260,22 @@ defmodule CoopNetworkWeb.MemberController do
                 <tr><th>Active?</th><td><span class="#{active_badge_class}">● #{active_text}</span></td></tr>
                 <tr><th>Skills</th><td>
                   #{if map_size(member.skills) > 0 do
-                       "<ul>#{skills_list}</ul>"
-                     else
-                       "<em>none</em>"
-                     end}
+          "<ul>#{skills_list}</ul>"
+        else
+          "<em>none</em>"
+        end}
                 </td></tr>
               </table>
 
               <h3>Actions</h3>
               <div class="action-group">
                 <form method="POST" action="/members/#{member.id}/#{action}">
+                  <input type="hidden" name="_csrf_token" value="#{csrf_token}" />
                   <button type="submit" class="#{action_class}">#{action_label}</button>
                 </form>
                 <div class="action-inline">
                   <form method="POST" action="/members/#{member.id}/promote">
+                    <input type="hidden" name="_csrf_token" value="#{csrf_token}" />
                     <select name="tier">
                       <option value="apprentice">Apprentice</option>
                       <option value="journeyman">Journeyman</option>
@@ -268,6 +287,7 @@ defmodule CoopNetworkWeb.MemberController do
                 </div>
                 <div class="action-inline">
                   <form method="POST" action="/members/#{member.id}/add_class_b">
+                    <input type="hidden" name="_csrf_token" value="#{csrf_token}" />
                     <input type="number" name="cents" placeholder="cents" min="0" />
                     <button type="submit" class="primary">Add Class B Capital</button>
                   </form>
@@ -280,6 +300,7 @@ defmodule CoopNetworkWeb.MemberController do
         </body>
         </html>
         """
+
         Plug.Conn.resp(conn, 200, html)
 
       {:error, :not_found} ->
@@ -289,11 +310,13 @@ defmodule CoopNetworkWeb.MemberController do
 
   def deactivate(conn, params) do
     id = params["id"]
+
     case Persistence.load_member(id) do
       {:ok, member} ->
         deactivated = Coop.Domain.Member.deactivate(member)
         Persistence.save_member(deactivated)
         Plug.Conn.send_resp(conn, 200, "<script>window.location.href='/members/#{id}';</script>")
+
       {:error, :not_found} ->
         Plug.Conn.resp(conn, 404, "<h1>Member not found</h1><p><a href='/members'>Back</a></p>")
     end
@@ -301,11 +324,13 @@ defmodule CoopNetworkWeb.MemberController do
 
   def reactivate(conn, params) do
     id = params["id"]
+
     case Persistence.load_member(id) do
       {:ok, member} ->
         reactivated = Coop.Domain.Member.reactivate(member)
         Persistence.save_member(reactivated)
         Plug.Conn.send_resp(conn, 200, "<script>window.location.href='/members/#{id}';</script>")
+
       {:error, :not_found} ->
         Plug.Conn.resp(conn, 404, "<h1>Member not found</h1><p><a href='/members'>Back</a></p>")
     end
@@ -313,13 +338,22 @@ defmodule CoopNetworkWeb.MemberController do
 
   def promote(conn, params) do
     id = params["id"]
-    tier = params["tier"] || "apprentice"
+
+    tier =
+      case params["tier"] do
+        "journey" -> :journey
+        "journeyman" -> :journeyman
+        "craftsman" -> :craftsman
+        "master" -> :master
+        _ -> :apprentice
+      end
 
     case Persistence.load_member(id) do
       {:ok, member} ->
         promoted = Coop.Domain.Member.promote(member, tier)
         Persistence.save_member(promoted)
         Plug.Conn.send_resp(conn, 200, "<script>window.location.href='/members/#{id}';</script>")
+
       {:error, :not_found} ->
         Plug.Conn.resp(conn, 404, "<h1>Member not found</h1><p><a href='/members'>Back</a></p>")
     end
@@ -327,15 +361,30 @@ defmodule CoopNetworkWeb.MemberController do
 
   def add_class_b(conn, params) do
     id = params["id"]
-    cents = String.to_integer(params["cents"] || "0")
 
-    case Persistence.load_member(id) do
-      {:ok, member} ->
-        updated = Coop.Domain.Member.add_class_b_capital(member, cents)
-        Persistence.save_member(updated)
-        Plug.Conn.send_resp(conn, 200, "<script>window.location.href='/members/#{id}';</script>")
-      {:error, :not_found} ->
-        Plug.Conn.resp(conn, 404, "<h1>Member not found</h1><p><a href='/members'>Back</a></p>")
+    cents =
+      case Integer.parse(params["cents"] || "") do
+        {value, ""} when value >= 0 -> value
+        _ -> nil
+      end
+
+    if is_nil(cents) do
+      Plug.Conn.resp(conn, 400, "<h1>Invalid capital amount</h1>")
+    else
+      case Persistence.load_member(id) do
+        {:ok, member} ->
+          updated = Coop.Domain.Member.add_class_b_capital(member, cents)
+          Persistence.save_member(updated)
+
+          Plug.Conn.send_resp(
+            conn,
+            200,
+            "<script>window.location.href='/members/#{id}';</script>"
+          )
+
+        {:error, :not_found} ->
+          Plug.Conn.resp(conn, 404, "<h1>Member not found</h1><p><a href='/members'>Back</a></p>")
+      end
     end
   end
 end

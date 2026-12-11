@@ -1,5 +1,9 @@
 # Co-op Health Corps Student Sponsorship & Service Agreement
 
+**Draft status:** Proposed service and repayment terms. Tax treatment,
+enforceability, educational disbursement, and forgiveness treatment require
+cooperative-tax, employment/labor, and education-finance review.
+
 ## 1. Purpose
 To eliminate educational debt barriers and anchor homegrown clinical and research talent within the community, the Cooperative Health Corps Education Trust sponsors local scholars pursuing accredited degrees in:
 * Medicine (`MD` or `DO`)
@@ -13,8 +17,14 @@ The Cooperative Education Trust agrees to disburse up to **`$65,000` per academi
 Upon completion of accredited residency or post-doctoral training, Scholar agrees to practice or conduct research full-time within the Cooperative's service area for a continuous period of **five (5) years**.
 
 ## 4. Debt Forgiveness & Founding Equity Vesting
-* **20% Annual Forgiveness:** At the conclusion of each completed year of full-time Cooperative service, twenty percent (20%) of the total educational principal disbursed under this Agreement is permanently forgiven.
-* **Equity Conversion:** Simultaneously upon each annual forgiveness milestone, an equivalent credit vests in Scholar's **Class B or Class C Cooperative Patronage Equity Account**, granting full co-ownership alongside senior practitioners. Upon completion of Year 5, 100% of the educational obligation is extinguished.
+* **Proposed 20% Annual Forgiveness:** At the conclusion of each completed year
+  of full-time Cooperative service, the Agreement may forgive twenty percent
+  (20%) of approved educational principal, subject to final contract terms and
+  applicable tax and benefit treatment.
+* **Proposed Equity Conversion:** After each validated forgiveness milestone,
+  a proposed credit may vest in the Scholar's Class B or Class C equity account.
+  Completion of five years does not itself establish a tax-free or legally
+  enforceable extinguishment of debt.
 
 ## 5. Early Departure & Revolving Trust Clawback
 Should Scholar decline to join the Cooperative post-training or voluntarily depart prior to completing the five-year service commitment (absent death or permanent disability):

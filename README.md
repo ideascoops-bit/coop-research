@@ -66,7 +66,8 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 9. **`docs/07-academic-research-papers.md`**: Three working papers for academic review.
 10. **`docs/10-culinary-and-artisan-guild-mso.md`**: Draft culinary and artisan guild MSO architecture covering shared kitchen operations, local supply chains, financial flows, and a sample service agreement.
 11. **`docs/11-hsa-hdhp-coop-framework.md`**: Draft framework for pairing HSA-qualified HDHPs with cooperative DPC operations, HSA spending, and insurer superbill submissions; eligibility and deductible treatment require tax and payer validation.
-12. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
+12. **`docs/decisions/0002-subchapter-t-and-patronage.md`**: Draft cooperative-tax accounting decision record for patronage eligibility, per-patron records, notices, and scholar-debt treatment.
+13. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
 
 ## Federation Schemas and Contribution
 

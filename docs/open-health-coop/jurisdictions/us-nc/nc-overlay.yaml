@@ -5,7 +5,7 @@ entity_formation:
   coop_statute: "N.C. Gen. Stat. Chapter 54, Subchapter IV (Cooperative Associations)"
   practitioner_entity: "Professional LLC (PLLC) under N.C.G.S. Chapter 55B"
   licensing_board: "North Carolina Medical Board (NCMB)"
-  tax_classification: "IRS Subchapter T Cooperative (Patronage Dividend Eligible)"
+  tax_classification: "Proposed Subchapter T treatment; patronage eligibility and deductions require cooperative-tax review"
 
 regulatory_safe_harbors:
   dpc_insurance_exemption:
