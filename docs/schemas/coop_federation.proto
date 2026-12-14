@@ -9,7 +9,7 @@ service FederationNodeService {
   // Synchronize local reserve and allocation status with a regional pool.
   rpc SyncReservePool(SyncReserveRequest) returns (SyncReserveResponse);
 
-  // Submit a request for catastrophic reinsurance review.
+  // Draft interface for a proposed catastrophic reinsurance review; no pool is established.
   rpc RequestReinsuranceClaim(ReinsuranceClaimRequest)
       returns (ReinsuranceClaimResponse);
 

@@ -73,7 +73,7 @@ def run_simulation(years=10):
     print(f"  - Equipment & Treasury    ({cfg['treasury_pct']*100:.0f}%): ${annual_treasury:,.2f}")
     print(f"  - Health Corps Trust      ({cfg['health_corps_pct']*100:.0f}%): ${annual_health_corps:,.2f} ({active_scholars} full-time scholars/yr)")
     print(f"  - MD Indemnity Accounts   ({cfg['indemnity_pct']*100:.0f}%): ${annual_indemnity_total:,.2f} (${annual_indemnity_per_md:,.2f}/MD/yr)")
-    print(f"  - Captive Excess Umbrella ({cfg['excess_insurance_pct']*100:.0f}%): ${annual_excess:,.2f}")
+    print(f"  - Proposed malpractice excess-liability allocation ({cfg['excess_insurance_pct']*100:.0f}%): ${annual_excess:,.2f} (no policy established)")
     print("-" * 78)
     print(f"{'Year':<5} | {'MD Indemnity Escrow':<20} | {'MD Post-Cap Wealth':<20} | {'Co-op Treasury':<16} | {'Active Scholars'}")
     print("-" * 78)

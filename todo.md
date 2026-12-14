@@ -18,11 +18,23 @@ priority because they affect whether the concept is viable.
 ## Phase 1 — Launch-critical design
 
 - [ ] **F-001:** Resolve malpractice funding for early years, retention,
-      policy attachment, tail coverage, and uncovered losses. (Elixir now models
-      a claim waterfall and exposes the funding gaps; the design itself remains
-      unresolved.)
+      policy attachment, tail coverage, and uncovered losses. Model checks
+      complete: six-layer claim waterfall implemented (escrow, vested equity,
+      recoverable treasury advance, excess policy, treasury direct, uncovered);
+      negative-treasury handling fixed; unbound 4% excess allocation tracked
+      in excess_reserve (drawdown by treasury-direct claims, capped at cash);
+      cash-conservation identity verified by test for both unbound and
+      bound-policy/tail-funded paths; early-year claims flow through treasury
+      advances then treasury-direct then uncovered (not "fully exposed").
+      Unresolved funding assumptions (require specialist review): $250,000
+      retention, $2,000,000 per-claim limit, $5,000,000 annual aggregate,
+      $108,000/yr excess premium allocation, 150% tail cost factor, and
+      treasury-advance recovery enforceability. No excess policy is bound
+      (excess_policy_bound = false). Specialist review required before close.
 - [ ] **F-001:** Ask malpractice/captive specialist to review the proposed risk
-      structure; record unresolved assumptions.
+      structure; record unresolved assumptions. (Assumptions A-017 through A-022
+      added to the registry; all coverage values labeled as requiring broker,
+      actuarial, or legal review.)
 - [x] **F-002:** Map the patient-provider contract, MSO role, and dues collection
       flow; compare alternatives in a decision record. (The draft now identifies
       Option A as patient-to-PLLC fees with a fixed PLLC-to-MSO flat fee; counsel
@@ -58,7 +70,9 @@ priority because they affect whether the concept is viable.
 - [x] Create `docs/assumptions.md` with value, units, source, confidence, owner,
       and affected model outputs.
 - [x] Make the V2 model read its numeric assumptions from YAML.
-- [ ] Mirror source, confidence, and owner metadata for assumptions in YAML.
+- [x] Mirror source, confidence, and owner metadata for assumptions in YAML.
+      (A-001–A-016 now have explicit metadata; the scholar reserve is labeled
+      illustrative because award duration remains unresolved.)
 - [x] Label the original allocation-only Python script as legacy and preserve
       its historical CSV under an explicit repo-as-written name.
 - [x] Correct the $324k / $65k annual capacity from five to four scholar-years
@@ -98,8 +112,12 @@ priority because they affect whether the concept is viable.
 - [x] Remove the unsupported 4.3% to 2.5% student-debt claim pending a verified
       primary source.
 - [x] Correct the fertility-rate terminology in `docs/08-cooperative-family-infrastructure.md`. (The 2020 U.S. GFR and TFR are separately named and sourced to CDC/NCHS.)
-- [ ] Clarify the difference between malpractice excess coverage and health
-      catastrophic coverage wherever “stop-loss” is used.
+- [x] Clarify the difference between malpractice excess coverage and health
+      catastrophic coverage wherever “stop-loss” is used. Repository review
+      confirms the unit economics, malpractice model, MSA, sovereignty paper,
+      simulator export, and regional-pool references label this as proposed or
+      modeled; they state no policy or purchasing pool is established and
+      distinguish professional-liability coverage from member health coverage.
 
 ## Phase 3 — Implementation and evidence
 

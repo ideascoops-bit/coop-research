@@ -732,7 +732,7 @@
       </div>
 
       <h2 class="section-title" id="h-simulator">10-Year Cooperative Cash Flow, Indemnity Overflow &amp; Scholar Trust Simulator</h2>
-      <p class="prose">Every dollar of gross revenue (<span class="mono">R = N_families &times; D_monthly &times; 12</span>) routes deterministically through the allocation vector (&alpha;): 62% Clinical &amp; Research Operations, 14% Equipment &amp; Treasury Reserve, 12% Health Corps Education Trust, 8% Physician Indemnity Escrow, and 4% Captive Excess Umbrella.</p>
+      <p class="prose">Every dollar of gross revenue (<span class="mono">R = N_families &times; D_monthly &times; 12</span>) routes deterministically through the modeled allocation vector (&alpha;): 62% Clinical &amp; Research Operations, 14% Equipment &amp; Treasury Reserve, 12% Health Corps Education Trust, 8% Physician Indemnity Escrow, and 4% proposed malpractice excess liability (no policy established).</p>
 
       <!-- Headline KPI Strip -->
       <div class="kpi-grid" style="margin-top:var(--space-lg);">
@@ -980,7 +980,7 @@
           <button type="button" class="layer-card" id="layer-btn-2" onclick="selectLayer(2)">
             <div class="dossier-meta">LAYER 2 // REGIONAL FEDERATION</div>
             <div style="font-family:var(--font-headline); font-weight:600; font-size:1.15rem; margin:var(--space-xs) 0;">City-State Tier (10,000&ndash;20,000 Families)</div>
-            <div class="muted">Co-owned MRI/surgical centers, CNC fab labs, cold storage, captive reinsurance pool.</div>
+            <div class="muted">Potential co-owned MRI/surgical centers, CNC fab labs, and cold storage; any captive or reinsurance pool is conceptual and unestablished.</div>
           </button>
           <button type="button" class="layer-card" id="layer-btn-3" onclick="selectLayer(3)">
             <div class="dossier-meta">LAYER 3 // GLOBAL COMMONS</div>
@@ -1455,7 +1455,7 @@
               `Equipment & Treasury (14%)`,
               `Health Corps Trust (12%)`,
               `MD Indemnity Escrow (8%)`,
-              `Captive Excess Umbrella (4%)`
+              `Proposed Malpractice Excess Liability (4%, modeled)`
             ],
             datasets: [{
               data: [
@@ -1647,7 +1647,7 @@
         name: `Healthcare Co-op (DPC & Risk Pool)`,
         badge: `PILLAR 01`,
         revenue: `Modeled family retainer assumption ($225/mo; $2.7M/yr at 1,000 families), not a validated price or member commitment. North Carolina treatment applies only to qualifying agreements; Co-op/MSO contracts and fee collection need counsel review.`,
-        reserves: `Modeled 8% allocation to individual MD indemnity accounts ($54k/MD/yr under current assumptions) and 4% for proposed excess coverage. Account sufficiency, cap overflow, policy terms, and premiums require specialist review.`,
+        reserves: `Modeled 8% allocation to individual MD indemnity accounts ($54k/MD/yr under current assumptions) and illustrative 4% toward possible excess coverage. No policy is bound or purchasing pool established; account sufficiency, cap overflow, availability, terms, and premiums require specialist review.`,
         education: `Modeled 12% allocation ($324k/yr at baseline), equivalent to four $65,000 scholar-years. This does not establish new five-year commitments or future funding capacity.`,
         governance: `Draft 9-seat board concept (4 Class A, 3 Class B, 2 Class C). Independent clinician PLLCs and a non-clinical Co-op MSO are proposed; local CPOM and contracting review remains required.`
       },
@@ -2117,11 +2117,11 @@ Treasury.`
     const CLAIM_SCENARIOS = {
       clean: {
         title: `Tier 1 Satisfaction: Individual Physician Indemnity Escrow`,
-        detail: `Arbitration award of $180,000 is paid directly from the treating MD's Individual Indemnity Capital Account ($250k cap). Co-op clinic assets, equipment, fellow MDs, and Tier 3 excess insurance remain completely untouched.`
+        detail: `Illustrative $180,000 arbitration scenario: the model draws from the treating MD's Individual Indemnity Capital Account ($250k modeled cap). This is not a payment or coverage determination; the account and waterfall are proposed and require legal and actuarial review.`
       },
       excess: {
         title: `Tiers 1 → 2 → 3 Waterfall: Catastrophic Award ($850,000)`,
-        detail: `First $250,000 draws from the MD's Individual Indemnity Account; next tranche redeems the MD's vested Class B patronage equity at book value; remaining balance up to $2,000,000 is covered by the Co-op's wholesale Captive Excess Umbrella.`
+        detail: `Illustrative $850,000 claim scenario: the model applies the proposed waterfall—up to $250,000 from the physician account, then vested equity, then a hypothetical excess-liability layer if a policy is obtained and responds under its terms. No policy is bound, and actual coverage or payment is not established.`
       },
       fraud: {
         title: `Misconduct Finding: enforce_fraud_trigger/3`,
@@ -2181,7 +2181,7 @@ Treasury.`
         failure: `Insular Risk Pools & Single-Clinic Bankruptcy`,
         citation: `Elinor Ostrom (1990) — Governing the Commons`,
         historical: `Standalone local lodges with narrow demographic membership suffered fragile risk pools; a localized epidemic or crop failure could bankrupt the entire society.`,
-        mitigation: `Ostrom nested subsidiarity connects Layer 1 neighborhood guilds (~1,000 families) into Layer 2 regional federations (10k–20k families) sharing captive reinsurance pools and capital infrastructure.`
+        mitigation: `The proposed Ostrom-inspired model links Layer 1 neighborhood guilds (~1,000 families) with potential Layer 2 regional federations (10k–20k families). Any captive or reinsurance pool is conceptual, requires separate legal and actuarial review, and is not established.`
       },
       {
         id: `enterprise-liability`,

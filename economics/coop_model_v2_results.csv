@@ -1,71 +1,91 @@
-scenario,year,revenue,ops_cost,ops_bucket,ops_vs_bucket,remainder_to_treasury,retention_gap_hit_treasury,excess_policy_paid,uncovered_over_limit,treasury_balance,md1_escrow,md1_equity,scholar_years_funded,funded_scholar_intake,funding_policy_status,active_scholar_commitments,annual_commitment_cost,five_year_remaining_liability,unfunded_commitment_gap,annual_education_funding
-Allocation-only scenario (3% dues growth),1,2700000,1674000,1674000,0,378000,0,0,0,378000,54000,0,4,0,award-duration-unresolved,0,0,0,0,324000
-Allocation-only scenario (3% dues growth),2,2781000,1724220,1724220,0,389340,0,0,0,782460,111780,0,5,0,award-duration-unresolved,0,0,0,0,333720
-Allocation-only scenario (3% dues growth),3,2864430,1775947,1775947,0,401020,0,0,0,1214779,173540,0,5,0,award-duration-unresolved,0,0,0,0,343732
-Allocation-only scenario (3% dues growth),4,2950363,1829225,1829225,0,413051,0,0,0,1676421,239489,0,5,0,award-duration-unresolved,0,0,0,0,354044
-Allocation-only scenario (3% dues growth),5,3038874,1884102,1884102,0,425442,0,0,0,2168920,250000,59846,5,0,award-duration-unresolved,0,0,0,0,364665
-Allocation-only scenario (3% dues growth),6,3130040,1940625,1940625,0,438206,0,0,0,2693882,250000,132446,5,0,award-duration-unresolved,0,0,0,0,375605
-Allocation-only scenario (3% dues growth),7,3223941,1998844,1998844,0,451352,0,0,0,3252989,250000,206925,5,0,award-duration-unresolved,0,0,0,0,386873
-Allocation-only scenario (3% dues growth),8,3320659,2058809,2058809,0,464892,0,0,0,3848001,250000,283338,6,0,award-duration-unresolved,0,0,0,0,398479
-Allocation-only scenario (3% dues growth),9,3420279,2120573,2120573,0,478839,0,0,0,4480760,250000,361744,6,0,award-duration-unresolved,0,0,0,0,410434
-Allocation-only scenario (3% dues growth),10,3522888,2184190,2184190,0,493204,0,0,0,5153195,250000,442202,6,0,award-duration-unresolved,0,0,0,0,422747
-"Bottom-up ops, costs +3%, dues +3%, no claims",1,2700000,2164522,1674000,-490522,-112522,0,0,0,-112522,54000,0,4,0,award-duration-unresolved,0,0,0,0,324000
-"Bottom-up ops, costs +3%, dues +3%, no claims",2,2781000,2229458,1724220,-505238,-115898,0,0,0,-228421,111780,0,5,0,award-duration-unresolved,0,0,0,0,333720
-"Bottom-up ops, costs +3%, dues +3%, no claims",3,2864430,2296342,1775947,-520395,-119375,0,0,0,-347796,173540,0,5,0,award-duration-unresolved,0,0,0,0,343732
-"Bottom-up ops, costs +3%, dues +3%, no claims",4,2950363,2365232,1829225,-536007,-122956,0,0,0,-470752,239489,0,5,0,award-duration-unresolved,0,0,0,0,354044
-"Bottom-up ops, costs +3%, dues +3%, no claims",5,3038874,2436189,1884102,-552087,-126645,0,0,0,-597397,250000,59846,5,0,award-duration-unresolved,0,0,0,0,364665
-"Bottom-up ops, costs +3%, dues +3%, no claims",6,3130040,2509275,1940625,-568650,-130444,0,0,0,-727842,250000,132446,5,0,award-duration-unresolved,0,0,0,0,375605
-"Bottom-up ops, costs +3%, dues +3%, no claims",7,3223941,2584553,1998844,-585710,-134358,0,0,0,-862199,250000,206925,5,0,award-duration-unresolved,0,0,0,0,386873
-"Bottom-up ops, costs +3%, dues +3%, no claims",8,3320659,2662090,2058809,-603281,-138388,0,0,0,-1000588,250000,283338,6,0,award-duration-unresolved,0,0,0,0,398479
-"Bottom-up ops, costs +3%, dues +3%, no claims",9,3420279,2741952,2120573,-621379,-142540,0,0,0,-1143128,250000,361744,6,0,award-duration-unresolved,0,0,0,0,410434
-"Bottom-up ops, costs +3%, dues +3%, no claims",10,3522888,2824211,2184190,-640021,-146816,0,0,0,-1289944,250000,442202,6,0,award-duration-unresolved,0,0,0,0,422747
-"Bottom-up ops, costs +5%, dues flat, no claims",1,2700000,2164522,1674000,-490522,-112522,0,0,0,-112522,54000,0,4,0,award-duration-unresolved,0,0,0,0,324000
-"Bottom-up ops, costs +5%, dues flat, no claims",2,2700000,2272749,1674000,-598749,-220749,0,0,0,-333271,110160,0,4,0,award-duration-unresolved,0,0,0,0,324000
-"Bottom-up ops, costs +5%, dues flat, no claims",3,2700000,2386386,1674000,-712386,-334386,0,0,0,-667657,168566,0,4,0,award-duration-unresolved,0,0,0,0,324000
-"Bottom-up ops, costs +5%, dues flat, no claims",4,2700000,2505705,1674000,-831705,-453705,0,0,0,-1121363,229309,0,4,0,award-duration-unresolved,0,0,0,0,324000
-"Bottom-up ops, costs +5%, dues flat, no claims",5,2700000,2630991,1674000,-956991,-578991,0,0,0,-1700353,250000,42481,4,0,award-duration-unresolved,0,0,0,0,324000
-"Bottom-up ops, costs +5%, dues flat, no claims",6,2700000,2762540,1674000,-1088540,-710540,0,0,0,-2410893,250000,106481,4,0,award-duration-unresolved,0,0,0,0,324000
-"Bottom-up ops, costs +5%, dues flat, no claims",7,2700000,2900667,1674000,-1226667,-848667,0,0,0,-3259560,250000,170481,4,0,award-duration-unresolved,0,0,0,0,324000
-"Bottom-up ops, costs +5%, dues flat, no claims",8,2700000,3045701,1674000,-1371701,-993701,0,0,0,-4253261,250000,234481,4,0,award-duration-unresolved,0,0,0,0,324000
-"Bottom-up ops, costs +5%, dues flat, no claims",9,2700000,3197986,1674000,-1523986,-1145986,0,0,0,-5399247,250000,298481,4,0,award-duration-unresolved,0,0,0,0,324000
-"Bottom-up ops, costs +5%, dues flat, no claims",10,2700000,3357885,1674000,-1683885,-1305885,0,0,0,-6705131,250000,362481,4,0,award-duration-unresolved,0,0,0,0,324000
-Bottom-up ops + $150k claim in year 4,1,2700000,2164522,1674000,-490522,-112522,0,0,0,-112522,54000,0,4,0,award-duration-unresolved,0,0,0,0,324000
-Bottom-up ops + $150k claim in year 4,2,2781000,2229458,1724220,-505238,-115898,0,0,0,-228421,111780,0,5,0,award-duration-unresolved,0,0,0,0,333720
-Bottom-up ops + $150k claim in year 4,3,2864430,2296342,1775947,-520395,-119375,0,0,0,-347796,173540,0,5,0,award-duration-unresolved,0,0,0,0,343732
-Bottom-up ops + $150k claim in year 4,4,2950363,2365232,1829225,-536007,-122956,0,0,0,-470752,83489,0,5,0,award-duration-unresolved,0,0,0,0,354044
-Bottom-up ops + $150k claim in year 4,5,3038874,2436189,1884102,-552087,-126645,0,0,0,-597397,147606,0,5,0,award-duration-unresolved,0,0,0,0,364665
-Bottom-up ops + $150k claim in year 4,6,3130040,2509275,1940625,-568650,-130444,0,0,0,-727842,216111,0,5,0,award-duration-unresolved,0,0,0,0,375605
-Bottom-up ops + $150k claim in year 4,7,3223941,2584553,1998844,-585710,-134358,0,0,0,-862199,250000,39234,5,0,award-duration-unresolved,0,0,0,0,386873
-Bottom-up ops + $150k claim in year 4,8,3320659,2662090,2058809,-603281,-138388,0,0,0,-1000588,250000,115647,6,0,award-duration-unresolved,0,0,0,0,398479
-Bottom-up ops + $150k claim in year 4,9,3420279,2741952,2120573,-621379,-142540,0,0,0,-1143128,250000,194053,6,0,award-duration-unresolved,0,0,0,0,410434
-Bottom-up ops + $150k claim in year 4,10,3522888,2824211,2184190,-640021,-146816,0,0,0,-1289944,250000,274510,6,0,award-duration-unresolved,0,0,0,0,422747
-Bottom-up ops + $400k claim in year 2,1,2700000,2164522,1674000,-490522,-112522,0,0,0,-112522,54000,0,4,0,award-duration-unresolved,0,0,0,0,324000
-Bottom-up ops + $400k claim in year 2,2,2781000,2229458,1724220,-505238,-115898,196000,150000,0,-424421,55620,0,5,0,award-duration-unresolved,0,0,0,0,333720
-Bottom-up ops + $400k claim in year 2,3,2864430,2296342,1775947,-520395,-119375,0,0,0,-543796,115133,0,5,0,award-duration-unresolved,0,0,0,0,343732
-Bottom-up ops + $400k claim in year 2,4,2950363,2365232,1829225,-536007,-122956,0,0,0,-666752,178746,0,5,0,award-duration-unresolved,0,0,0,0,354044
-Bottom-up ops + $400k claim in year 2,5,3038874,2436189,1884102,-552087,-126645,0,0,0,-793397,246673,0,5,0,award-duration-unresolved,0,0,0,0,364665
-Bottom-up ops + $400k claim in year 2,6,3130040,2509275,1940625,-568650,-130444,0,0,0,-923842,250000,69141,5,0,award-duration-unresolved,0,0,0,0,375605
-Bottom-up ops + $400k claim in year 2,7,3223941,2584553,1998844,-585710,-134358,0,0,0,-1058199,250000,143620,5,0,award-duration-unresolved,0,0,0,0,386873
-Bottom-up ops + $400k claim in year 2,8,3320659,2662090,2058809,-603281,-138388,0,0,0,-1196588,250000,220033,6,0,award-duration-unresolved,0,0,0,0,398479
-Bottom-up ops + $400k claim in year 2,9,3420279,2741952,2120573,-621379,-142540,0,0,0,-1339128,250000,298439,6,0,award-duration-unresolved,0,0,0,0,410434
-Bottom-up ops + $400k claim in year 2,10,3522888,2824211,2184190,-640021,-146816,0,0,0,-1485944,250000,378896,6,0,award-duration-unresolved,0,0,0,0,422747
-Bottom-up ops + $1.5M claim in year 3,1,2700000,2164522,1674000,-490522,-112522,0,0,0,-112522,54000,0,4,0,award-duration-unresolved,0,0,0,0,324000
-Bottom-up ops + $1.5M claim in year 3,2,2781000,2229458,1724220,-505238,-115898,0,0,0,-228421,111780,0,5,0,award-duration-unresolved,0,0,0,0,333720
-Bottom-up ops + $1.5M claim in year 3,3,2864430,2296342,1775947,-520395,-119375,138220,1250000,0,-486016,57289,0,5,0,award-duration-unresolved,0,0,0,0,343732
-Bottom-up ops + $1.5M claim in year 3,4,2950363,2365232,1829225,-536007,-122956,0,0,0,-608972,118587,0,5,0,award-duration-unresolved,0,0,0,0,354044
-Bottom-up ops + $1.5M claim in year 3,5,3038874,2436189,1884102,-552087,-126645,0,0,0,-735617,184108,0,5,0,award-duration-unresolved,0,0,0,0,364665
-Bottom-up ops + $1.5M claim in year 3,6,3130040,2509275,1940625,-568650,-130444,0,0,0,-866062,250000,4074,5,0,award-duration-unresolved,0,0,0,0,375605
-Bottom-up ops + $1.5M claim in year 3,7,3223941,2584553,1998844,-585710,-134358,0,0,0,-1000419,250000,78552,5,0,award-duration-unresolved,0,0,0,0,386873
-Bottom-up ops + $1.5M claim in year 3,8,3320659,2662090,2058809,-603281,-138388,0,0,0,-1138808,250000,154966,6,0,award-duration-unresolved,0,0,0,0,398479
-Bottom-up ops + $1.5M claim in year 3,9,3420279,2741952,2120573,-621379,-142540,0,0,0,-1281348,250000,233371,6,0,award-duration-unresolved,0,0,0,0,410434
-Bottom-up ops + $1.5M claim in year 3,10,3522888,2824211,2184190,-640021,-146816,0,0,0,-1428164,250000,313829,6,0,award-duration-unresolved,0,0,0,0,422747
-Bottom-up ops + $3M claim in year 6,1,2700000,2164522,1674000,-490522,-112522,0,0,0,-112522,54000,0,4,0,award-duration-unresolved,0,0,0,0,324000
-Bottom-up ops + $3M claim in year 6,2,2781000,2229458,1724220,-505238,-115898,0,0,0,-228421,111780,0,5,0,award-duration-unresolved,0,0,0,0,333720
-Bottom-up ops + $3M claim in year 6,3,2864430,2296342,1775947,-520395,-119375,0,0,0,-347796,173540,0,5,0,award-duration-unresolved,0,0,0,0,343732
-Bottom-up ops + $3M claim in year 6,4,2950363,2365232,1829225,-536007,-122956,0,0,0,-470752,239489,0,5,0,award-duration-unresolved,0,0,0,0,354044
-Bottom-up ops + $3M claim in year 6,5,3038874,2436189,1884102,-552087,-126645,0,0,0,-597397,250000,59846,5,0,award-duration-unresolved,0,0,0,0,364665
-Bottom-up ops + $3M claim in year 6,6,3130040,2509275,1940625,-568650,-130444,0,1750000,1000000,-1727842,62601,59846,5,0,award-duration-unresolved,0,0,0,0,375605
-Bottom-up ops + $3M claim in year 6,7,3223941,2584553,1998844,-585710,-134358,0,0,0,-1862199,129584,59846,5,0,award-duration-unresolved,0,0,0,0,386873
-Bottom-up ops + $3M claim in year 6,8,3320659,2662090,2058809,-603281,-138388,0,0,0,-2000588,201180,59846,6,0,award-duration-unresolved,0,0,0,0,398479
-Bottom-up ops + $3M claim in year 6,9,3420279,2741952,2120573,-621379,-142540,0,0,0,-2143128,250000,87479,6,0,award-duration-unresolved,0,0,0,0,410434
-Bottom-up ops + $3M claim in year 6,10,3522888,2824211,2184190,-640021,-146816,0,0,0,-2289944,250000,167936,6,0,award-duration-unresolved,0,0,0,0,422747
+scenario,year,beginning_treasury,revenue,ops_cost,ops_bucket,ops_vs_bucket,remainder_to_treasury,claim_from_escrow,claim_from_equity,claim_from_treasury_advance,claim_from_excess_policy,claim_from_treasury_direct,claim_uncovered,tail_setaside,advance_repayment,treasury_balance,tail_reserve,excess_reserve,aggregate_excess_used,policy_bound,tail_reserve_funded,total_treasury_advances,md1_escrow,md1_equity,md1_advances,scholar_years_funded,funded_scholar_intake,funding_policy_status,active_scholar_commitments,annual_commitment_cost,five_year_remaining_liability,unfunded_commitment_gap,annual_education_funding
+Allocation-only scenario (3% dues growth),1,0,2700000,1674000,1674000,0,486000,0,0,0,0,0,0,0,0,486000,0,108000,0,False,False,0,54000,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+Allocation-only scenario (3% dues growth),2,486000,2781000,1724220,1724220,0,500580,0,0,0,0,0,0,0,0,1006020,0,219240,0,False,False,0,111780,0,0,5,0,award-duration-unresolved,0,0,0,0,333720
+Allocation-only scenario (3% dues growth),3,1006020,2864430,1775947,1775947,0,515597,0,0,0,0,0,0,0,0,1561858,0,333817,0,False,False,0,173540,0,0,5,0,award-duration-unresolved,0,0,0,0,343732
+Allocation-only scenario (3% dues growth),4,1561858,2950363,1829225,1829225,0,531065,0,0,0,0,0,0,0,0,2155398,0,451832,0,False,False,0,239489,0,0,5,0,award-duration-unresolved,0,0,0,0,354044
+Allocation-only scenario (3% dues growth),5,2155398,3038874,1884102,1884102,0,546997,0,0,0,0,0,0,0,0,2788611,0,573387,0,False,False,0,250000,59846,0,5,0,award-duration-unresolved,0,0,0,0,364665
+Allocation-only scenario (3% dues growth),6,2788611,3130040,1940625,1940625,0,563407,0,0,0,0,0,0,0,0,3463563,0,698588,0,False,False,0,250000,132446,0,5,0,award-duration-unresolved,0,0,0,0,375605
+Allocation-only scenario (3% dues growth),7,3463563,3223941,1998844,1998844,0,580309,0,0,0,0,0,0,0,0,4182415,0,827546,0,False,False,0,250000,206925,0,5,0,award-duration-unresolved,0,0,0,0,386873
+Allocation-only scenario (3% dues growth),8,4182415,3320659,2058809,2058809,0,597719,0,0,0,0,0,0,0,0,4947430,0,960372,0,False,False,0,250000,283338,0,6,0,award-duration-unresolved,0,0,0,0,398479
+Allocation-only scenario (3% dues growth),9,4947430,3420279,2120573,2120573,0,615650,0,0,0,0,0,0,0,0,5760977,0,1097183,0,False,False,0,250000,361744,0,6,0,award-duration-unresolved,0,0,0,0,410434
+Allocation-only scenario (3% dues growth),10,5760977,3522888,2184190,2184190,0,634120,0,0,0,0,0,0,0,0,6625536,0,1238099,0,False,False,0,250000,442202,0,6,0,award-duration-unresolved,0,0,0,0,422747
+"Bottom-up ops, costs +3%, dues +3%, no claims",1,0,2700000,2164522,1674000,-490522,-4522,0,0,0,0,0,0,0,0,-4522,0,0,0,False,False,0,54000,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops, costs +3%, dues +3%, no claims",2,-4522,2781000,2229458,1724220,-505238,-4658,0,0,0,0,0,0,0,0,-9181,0,0,0,False,False,0,111780,0,0,5,0,award-duration-unresolved,0,0,0,0,333720
+"Bottom-up ops, costs +3%, dues +3%, no claims",3,-9181,2864430,2296342,1775947,-520395,-4798,0,0,0,0,0,0,0,0,-13979,0,0,0,False,False,0,173540,0,0,5,0,award-duration-unresolved,0,0,0,0,343732
+"Bottom-up ops, costs +3%, dues +3%, no claims",4,-13979,2950363,2365232,1829225,-536007,-4942,0,0,0,0,0,0,0,0,-18920,0,0,0,False,False,0,239489,0,0,5,0,award-duration-unresolved,0,0,0,0,354044
+"Bottom-up ops, costs +3%, dues +3%, no claims",5,-18920,3038874,2436189,1884102,-552087,-5090,0,0,0,0,0,0,0,0,-24011,0,0,0,False,False,0,250000,59846,0,5,0,award-duration-unresolved,0,0,0,0,364665
+"Bottom-up ops, costs +3%, dues +3%, no claims",6,-24011,3130040,2509275,1940625,-568650,-5243,0,0,0,0,0,0,0,0,-29253,0,0,0,False,False,0,250000,132446,0,5,0,award-duration-unresolved,0,0,0,0,375605
+"Bottom-up ops, costs +3%, dues +3%, no claims",7,-29253,3223941,2584553,1998844,-585710,-5400,0,0,0,0,0,0,0,0,-34653,0,0,0,False,False,0,250000,206925,0,5,0,award-duration-unresolved,0,0,0,0,386873
+"Bottom-up ops, costs +3%, dues +3%, no claims",8,-34653,3320659,2662090,2058809,-603281,-5562,0,0,0,0,0,0,0,0,-40216,0,0,0,False,False,0,250000,283338,0,6,0,award-duration-unresolved,0,0,0,0,398479
+"Bottom-up ops, costs +3%, dues +3%, no claims",9,-40216,3420279,2741952,2120573,-621379,-5729,0,0,0,0,0,0,0,0,-45945,0,0,0,False,False,0,250000,361744,0,6,0,award-duration-unresolved,0,0,0,0,410434
+"Bottom-up ops, costs +3%, dues +3%, no claims",10,-45945,3522888,2824211,2184190,-640021,-5901,0,0,0,0,0,0,0,0,-51845,0,0,0,False,False,0,250000,442202,0,6,0,award-duration-unresolved,0,0,0,0,422747
+"Bottom-up ops, costs +5%, dues flat, no claims",1,0,2700000,2164522,1674000,-490522,-4522,0,0,0,0,0,0,0,0,-4522,0,0,0,False,False,0,54000,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops, costs +5%, dues flat, no claims",2,-4522,2700000,2272749,1674000,-598749,-112749,0,0,0,0,0,0,0,0,-117271,0,0,0,False,False,0,110160,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops, costs +5%, dues flat, no claims",3,-117271,2700000,2386386,1674000,-712386,-226386,0,0,0,0,0,0,0,0,-343657,0,0,0,False,False,0,168566,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops, costs +5%, dues flat, no claims",4,-343657,2700000,2505705,1674000,-831705,-345705,0,0,0,0,0,0,0,0,-689363,0,0,0,False,False,0,229309,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops, costs +5%, dues flat, no claims",5,-689363,2700000,2630991,1674000,-956991,-470991,0,0,0,0,0,0,0,0,-1160353,0,0,0,False,False,0,250000,42481,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops, costs +5%, dues flat, no claims",6,-1160353,2700000,2762540,1674000,-1088540,-602540,0,0,0,0,0,0,0,0,-1762893,0,0,0,False,False,0,250000,106481,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops, costs +5%, dues flat, no claims",7,-1762893,2700000,2900667,1674000,-1226667,-740667,0,0,0,0,0,0,0,0,-2503560,0,0,0,False,False,0,250000,170481,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops, costs +5%, dues flat, no claims",8,-2503560,2700000,3045701,1674000,-1371701,-885701,0,0,0,0,0,0,0,0,-3389261,0,0,0,False,False,0,250000,234481,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops, costs +5%, dues flat, no claims",9,-3389261,2700000,3197986,1674000,-1523986,-1037986,0,0,0,0,0,0,0,0,-4427247,0,0,0,False,False,0,250000,298481,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops, costs +5%, dues flat, no claims",10,-4427247,2700000,3357885,1674000,-1683885,-1197885,0,0,0,0,0,0,0,0,-5625131,0,0,0,False,False,0,250000,362481,0,4,0,award-duration-unresolved,0,0,0,0,324000
+Bottom-up ops + $150k claim in year 4,1,0,2700000,2164522,1674000,-490522,-4522,0,0,0,0,0,0,0,0,-4522,0,0,0,False,False,0,54000,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+Bottom-up ops + $150k claim in year 4,2,-4522,2781000,2229458,1724220,-505238,-4658,0,0,0,0,0,0,0,0,-9181,0,0,0,False,False,0,111780,0,0,5,0,award-duration-unresolved,0,0,0,0,333720
+Bottom-up ops + $150k claim in year 4,3,-9181,2864430,2296342,1775947,-520395,-4798,0,0,0,0,0,0,0,0,-13979,0,0,0,False,False,0,173540,0,0,5,0,award-duration-unresolved,0,0,0,0,343732
+Bottom-up ops + $150k claim in year 4,4,-13979,2950363,2365232,1829225,-536007,-4942,150000,0,0,0,0,0,0,0,-18920,0,0,0,False,False,0,83489,0,0,5,0,award-duration-unresolved,0,0,0,0,354044
+Bottom-up ops + $150k claim in year 4,5,-18920,3038874,2436189,1884102,-552087,-5090,0,0,0,0,0,0,0,0,-24011,0,0,0,False,False,0,147606,0,0,5,0,award-duration-unresolved,0,0,0,0,364665
+Bottom-up ops + $150k claim in year 4,6,-24011,3130040,2509275,1940625,-568650,-5243,0,0,0,0,0,0,0,0,-29253,0,0,0,False,False,0,216111,0,0,5,0,award-duration-unresolved,0,0,0,0,375605
+Bottom-up ops + $150k claim in year 4,7,-29253,3223941,2584553,1998844,-585710,-5400,0,0,0,0,0,0,0,0,-34653,0,0,0,False,False,0,250000,39234,0,5,0,award-duration-unresolved,0,0,0,0,386873
+Bottom-up ops + $150k claim in year 4,8,-34653,3320659,2662090,2058809,-603281,-5562,0,0,0,0,0,0,0,0,-40216,0,0,0,False,False,0,250000,115647,0,6,0,award-duration-unresolved,0,0,0,0,398479
+Bottom-up ops + $150k claim in year 4,9,-40216,3420279,2741952,2120573,-621379,-5729,0,0,0,0,0,0,0,0,-45945,0,0,0,False,False,0,250000,194053,0,6,0,award-duration-unresolved,0,0,0,0,410434
+Bottom-up ops + $150k claim in year 4,10,-45945,3522888,2824211,2184190,-640021,-5901,0,0,0,0,0,0,0,0,-51845,0,0,0,False,False,0,250000,274510,0,6,0,award-duration-unresolved,0,0,0,0,422747
+Bottom-up ops + $400k claim in year 2,1,0,2700000,2164522,1674000,-490522,-4522,0,0,0,0,0,0,0,0,-4522,0,0,0,False,False,0,54000,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+Bottom-up ops + $400k claim in year 2,2,-4522,2781000,2229458,1724220,-505238,-4658,54000,0,0,0,0,346000,0,0,-9181,0,0,0,False,False,0,55620,0,0,5,0,award-duration-unresolved,0,0,0,0,333720
+Bottom-up ops + $400k claim in year 2,3,-9181,2864430,2296342,1775947,-520395,-4798,0,0,0,0,0,0,0,0,-13979,0,0,0,False,False,0,115133,0,0,5,0,award-duration-unresolved,0,0,0,0,343732
+Bottom-up ops + $400k claim in year 2,4,-13979,2950363,2365232,1829225,-536007,-4942,0,0,0,0,0,0,0,0,-18920,0,0,0,False,False,0,178746,0,0,5,0,award-duration-unresolved,0,0,0,0,354044
+Bottom-up ops + $400k claim in year 2,5,-18920,3038874,2436189,1884102,-552087,-5090,0,0,0,0,0,0,0,0,-24011,0,0,0,False,False,0,246673,0,0,5,0,award-duration-unresolved,0,0,0,0,364665
+Bottom-up ops + $400k claim in year 2,6,-24011,3130040,2509275,1940625,-568650,-5243,0,0,0,0,0,0,0,0,-29253,0,0,0,False,False,0,250000,69141,0,5,0,award-duration-unresolved,0,0,0,0,375605
+Bottom-up ops + $400k claim in year 2,7,-29253,3223941,2584553,1998844,-585710,-5400,0,0,0,0,0,0,0,0,-34653,0,0,0,False,False,0,250000,143620,0,5,0,award-duration-unresolved,0,0,0,0,386873
+Bottom-up ops + $400k claim in year 2,8,-34653,3320659,2662090,2058809,-603281,-5562,0,0,0,0,0,0,0,0,-40216,0,0,0,False,False,0,250000,220033,0,6,0,award-duration-unresolved,0,0,0,0,398479
+Bottom-up ops + $400k claim in year 2,9,-40216,3420279,2741952,2120573,-621379,-5729,0,0,0,0,0,0,0,0,-45945,0,0,0,False,False,0,250000,298439,0,6,0,award-duration-unresolved,0,0,0,0,410434
+Bottom-up ops + $400k claim in year 2,10,-45945,3522888,2824211,2184190,-640021,-5901,0,0,0,0,0,0,0,0,-51845,0,0,0,False,False,0,250000,378896,0,6,0,award-duration-unresolved,0,0,0,0,422747
+Bottom-up ops + $1.5M claim in year 3,1,0,2700000,2164522,1674000,-490522,-4522,0,0,0,0,0,0,0,0,-4522,0,0,0,False,False,0,54000,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+Bottom-up ops + $1.5M claim in year 3,2,-4522,2781000,2229458,1724220,-505238,-4658,0,0,0,0,0,0,0,0,-9181,0,0,0,False,False,0,111780,0,0,5,0,award-duration-unresolved,0,0,0,0,333720
+Bottom-up ops + $1.5M claim in year 3,3,-9181,2864430,2296342,1775947,-520395,-4798,111780,0,0,0,0,1388220,0,0,-13979,0,0,0,False,False,0,57289,0,0,5,0,award-duration-unresolved,0,0,0,0,343732
+Bottom-up ops + $1.5M claim in year 3,4,-13979,2950363,2365232,1829225,-536007,-4942,0,0,0,0,0,0,0,0,-18920,0,0,0,False,False,0,118587,0,0,5,0,award-duration-unresolved,0,0,0,0,354044
+Bottom-up ops + $1.5M claim in year 3,5,-18920,3038874,2436189,1884102,-552087,-5090,0,0,0,0,0,0,0,0,-24011,0,0,0,False,False,0,184108,0,0,5,0,award-duration-unresolved,0,0,0,0,364665
+Bottom-up ops + $1.5M claim in year 3,6,-24011,3130040,2509275,1940625,-568650,-5243,0,0,0,0,0,0,0,0,-29253,0,0,0,False,False,0,250000,4074,0,5,0,award-duration-unresolved,0,0,0,0,375605
+Bottom-up ops + $1.5M claim in year 3,7,-29253,3223941,2584553,1998844,-585710,-5400,0,0,0,0,0,0,0,0,-34653,0,0,0,False,False,0,250000,78552,0,5,0,award-duration-unresolved,0,0,0,0,386873
+Bottom-up ops + $1.5M claim in year 3,8,-34653,3320659,2662090,2058809,-603281,-5562,0,0,0,0,0,0,0,0,-40216,0,0,0,False,False,0,250000,154966,0,6,0,award-duration-unresolved,0,0,0,0,398479
+Bottom-up ops + $1.5M claim in year 3,9,-40216,3420279,2741952,2120573,-621379,-5729,0,0,0,0,0,0,0,0,-45945,0,0,0,False,False,0,250000,233371,0,6,0,award-duration-unresolved,0,0,0,0,410434
+Bottom-up ops + $1.5M claim in year 3,10,-45945,3522888,2824211,2184190,-640021,-5901,0,0,0,0,0,0,0,0,-51845,0,0,0,False,False,0,250000,313829,0,6,0,award-duration-unresolved,0,0,0,0,422747
+Bottom-up ops + $3M claim in year 6,1,0,2700000,2164522,1674000,-490522,-4522,0,0,0,0,0,0,0,0,-4522,0,0,0,False,False,0,54000,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+Bottom-up ops + $3M claim in year 6,2,-4522,2781000,2229458,1724220,-505238,-4658,0,0,0,0,0,0,0,0,-9181,0,0,0,False,False,0,111780,0,0,5,0,award-duration-unresolved,0,0,0,0,333720
+Bottom-up ops + $3M claim in year 6,3,-9181,2864430,2296342,1775947,-520395,-4798,0,0,0,0,0,0,0,0,-13979,0,0,0,False,False,0,173540,0,0,5,0,award-duration-unresolved,0,0,0,0,343732
+Bottom-up ops + $3M claim in year 6,4,-13979,2950363,2365232,1829225,-536007,-4942,0,0,0,0,0,0,0,0,-18920,0,0,0,False,False,0,239489,0,0,5,0,award-duration-unresolved,0,0,0,0,354044
+Bottom-up ops + $3M claim in year 6,5,-18920,3038874,2436189,1884102,-552087,-5090,0,0,0,0,0,0,0,0,-24011,0,0,0,False,False,0,250000,59846,0,5,0,award-duration-unresolved,0,0,0,0,364665
+Bottom-up ops + $3M claim in year 6,6,-24011,3130040,2509275,1940625,-568650,-5243,250000,0,0,0,0,2750000,0,0,-29253,0,0,0,False,False,0,62601,59846,0,5,0,award-duration-unresolved,0,0,0,0,375605
+Bottom-up ops + $3M claim in year 6,7,-29253,3223941,2584553,1998844,-585710,-5400,0,0,0,0,0,0,0,0,-34653,0,0,0,False,False,0,129584,59846,0,5,0,award-duration-unresolved,0,0,0,0,386873
+Bottom-up ops + $3M claim in year 6,8,-34653,3320659,2662090,2058809,-603281,-5562,0,0,0,0,0,0,0,0,-40216,0,0,0,False,False,0,201180,59846,0,6,0,award-duration-unresolved,0,0,0,0,398479
+Bottom-up ops + $3M claim in year 6,9,-40216,3420279,2741952,2120573,-621379,-5729,0,0,0,0,0,0,0,0,-45945,0,0,0,False,False,0,250000,87479,0,6,0,award-duration-unresolved,0,0,0,0,410434
+Bottom-up ops + $3M claim in year 6,10,-45945,3522888,2824211,2184190,-640021,-5901,0,0,0,0,0,0,0,0,-51845,0,0,0,False,False,0,250000,167936,0,6,0,award-duration-unresolved,0,0,0,0,422747
+"Bottom-up ops + $250k claim in year 1 (early-year, no escrow)",1,0,2700000,2164522,1674000,-490522,-4522,0,0,0,0,0,250000,0,0,-4522,0,0,0,False,False,0,54000,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+"Bottom-up ops + $250k claim in year 1 (early-year, no escrow)",2,-4522,2781000,2229458,1724220,-505238,-4658,0,0,0,0,0,0,0,0,-9181,0,0,0,False,False,0,111780,0,0,5,0,award-duration-unresolved,0,0,0,0,333720
+"Bottom-up ops + $250k claim in year 1 (early-year, no escrow)",3,-9181,2864430,2296342,1775947,-520395,-4798,0,0,0,0,0,0,0,0,-13979,0,0,0,False,False,0,173540,0,0,5,0,award-duration-unresolved,0,0,0,0,343732
+"Bottom-up ops + $250k claim in year 1 (early-year, no escrow)",4,-13979,2950363,2365232,1829225,-536007,-4942,0,0,0,0,0,0,0,0,-18920,0,0,0,False,False,0,239489,0,0,5,0,award-duration-unresolved,0,0,0,0,354044
+"Bottom-up ops + $250k claim in year 1 (early-year, no escrow)",5,-18920,3038874,2436189,1884102,-552087,-5090,0,0,0,0,0,0,0,0,-24011,0,0,0,False,False,0,250000,59846,0,5,0,award-duration-unresolved,0,0,0,0,364665
+"Bottom-up ops + $250k claim in year 1 (early-year, no escrow)",6,-24011,3130040,2509275,1940625,-568650,-5243,0,0,0,0,0,0,0,0,-29253,0,0,0,False,False,0,250000,132446,0,5,0,award-duration-unresolved,0,0,0,0,375605
+"Bottom-up ops + $250k claim in year 1 (early-year, no escrow)",7,-29253,3223941,2584553,1998844,-585710,-5400,0,0,0,0,0,0,0,0,-34653,0,0,0,False,False,0,250000,206925,0,5,0,award-duration-unresolved,0,0,0,0,386873
+"Bottom-up ops + $250k claim in year 1 (early-year, no escrow)",8,-34653,3320659,2662090,2058809,-603281,-5562,0,0,0,0,0,0,0,0,-40216,0,0,0,False,False,0,250000,283338,0,6,0,award-duration-unresolved,0,0,0,0,398479
+"Bottom-up ops + $250k claim in year 1 (early-year, no escrow)",9,-40216,3420279,2741952,2120573,-621379,-5729,0,0,0,0,0,0,0,0,-45945,0,0,0,False,False,0,250000,361744,0,6,0,award-duration-unresolved,0,0,0,0,410434
+"Bottom-up ops + $250k claim in year 1 (early-year, no escrow)",10,-45945,3522888,2824211,2184190,-640021,-5901,0,0,0,0,0,0,0,0,-51845,0,0,0,False,False,0,250000,442202,0,6,0,award-duration-unresolved,0,0,0,0,422747
+Bottom-up ops + policy bound + tail funded,1,0,2700000,2164522,1674000,-490522,-112522,0,0,0,0,0,0,162000,0,-274522,162000,0,0,True,True,0,54000,0,0,4,0,award-duration-unresolved,0,0,0,0,324000
+Bottom-up ops + policy bound + tail funded,2,-274522,2781000,2229458,1724220,-505238,-115898,0,0,0,0,0,0,166860,0,-557281,328860,0,0,True,True,0,111780,0,0,5,0,award-duration-unresolved,0,0,0,0,333720
+Bottom-up ops + policy bound + tail funded,3,-557281,2864430,2296342,1775947,-520395,-119375,0,0,0,0,0,0,171866,0,-848522,500726,0,0,True,True,0,173540,0,0,5,0,award-duration-unresolved,0,0,0,0,343732
+Bottom-up ops + policy bound + tail funded,4,-848522,2950363,2365232,1829225,-536007,-122956,0,0,0,0,0,0,177022,0,-1148500,677748,0,0,True,True,0,239489,0,0,5,0,award-duration-unresolved,0,0,0,0,354044
+Bottom-up ops + policy bound + tail funded,5,-1148500,3038874,2436189,1884102,-552087,-126645,0,0,0,0,0,0,182332,0,-1457477,860080,0,0,True,True,0,250000,59846,0,5,0,award-duration-unresolved,0,0,0,0,364665
+Bottom-up ops + policy bound + tail funded,6,-1457477,3130040,2509275,1940625,-568650,-130444,0,0,0,0,0,0,187802,0,-1775724,1047882,0,0,True,True,0,250000,132446,0,5,0,award-duration-unresolved,0,0,0,0,375605
+Bottom-up ops + policy bound + tail funded,7,-1775724,3223941,2584553,1998844,-585710,-134358,0,0,0,0,0,0,193436,0,-2103518,1241319,0,0,True,True,0,250000,206925,0,5,0,award-duration-unresolved,0,0,0,0,386873
+Bottom-up ops + policy bound + tail funded,8,-2103518,3320659,2662090,2058809,-603281,-138388,0,0,0,0,0,0,199240,0,-2441146,1440558,0,0,True,True,0,250000,283338,0,6,0,award-duration-unresolved,0,0,0,0,398479
+Bottom-up ops + policy bound + tail funded,9,-2441146,3420279,2741952,2120573,-621379,-142540,0,0,0,0,0,0,205217,0,-2788903,1645775,0,0,True,True,0,250000,361744,0,6,0,award-duration-unresolved,0,0,0,0,410434
+Bottom-up ops + policy bound + tail funded,10,-2788903,3522888,2824211,2184190,-640021,-146816,0,0,0,0,0,0,211373,0,-3147093,1857148,0,0,True,True,0,250000,442202,0,6,0,award-duration-unresolved,0,0,0,0,422747

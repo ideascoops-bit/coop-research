@@ -24,8 +24,8 @@
 | Failure Mode | Historical Mechanism | How `open-health-coop` Mitigates It |
 | :--- | :--- | :--- |
 | **Licensing Cartels & Boycotts** | Medical societies expelled doctors who took salaried lodge contracts (Beito, 2000; Starr, 1982). | Independent **PLLCs** operating under modern **Direct Primary Care (DPC)** safe-harbor statutes. |
-| **Statutory Reserve Barriers (*Mobile Law*)** | 1910s legislation forced small mutual aid lodges to hold massive commercial insurance cash reserves. | Strict separation between routine DPC retainers and third-party catastrophic stop-loss purchasing. |
-| **Insular Exclusion** | Demographic restrictions created fragile risk pools. | Open community rating paired with federated regional risk pooling (`research/civic-scaling-layers.md`). |
+| **Statutory Reserve Barriers (*Mobile Law*)** | 1910s legislation forced small mutual aid lodges to hold massive commercial insurance cash reserves. | The proposal separates routine DPC retainers from modeled professional-liability excess coverage. That coverage is not member health insurance; no policy or pool is established, and applicable insurance requirements need jurisdiction-specific review. |
+| **Insular Exclusion** | Demographic restrictions created fragile risk pools. | Open community rating and federated regional risk financing are proposals only; no pool is established, and feasibility requires legal, insurance, and actuarial review (`research/civic-scaling-layers.md`). |
 | **Governance Oligarchy** | Member meeting fatigue allowed small cliques to capture boards (Michels, 1911). | Staggered multi-stakeholder seats, term limits, and automated patronage accounting. |
 
 * **Additional Citations:**

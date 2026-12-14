@@ -42,14 +42,16 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 | Treasury and capital equipment reserve | 14% |
 | Health and trade education trust | 12% |
 | Self-insured indemnity escrow | 8% |
-| Catastrophic excess insurance | 4% |
+| Proposed malpractice excess liability | 4% |
 | **Total** | **100%** |
 
 - **62% Clinical & Operational Salaries**: Direct floor salaries for practitioners and core staff.
 - **14% Treasury & Capital Equipment Reserve**: Diagnostics, tooling, and liquidity buffers.
 - **12% Health & Trade Education Trust**: Models up to four $65,000 scholar-years annually; the five-year service commitments and their funding need reconciliation.
 - **8% Self-Insured Indemnity Escrow**: Individual risk accounts capped at $250,000; overflow converts directly into personal retirement equity.
-- **4% Catastrophic Excess Insurance**: Wholesale group stop-loss coverage for high-severity events.
+- **4% Proposed Malpractice Excess Liability**: Modeled excess coverage for
+  professional-liability claims; it is not member health insurance or a
+  health-plan stop-loss arrangement. No policy or purchasing pool is established.
 
 ---
 

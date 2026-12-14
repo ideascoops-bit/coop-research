@@ -13,7 +13,7 @@ non-clinical staffing, and administrative services.
 * **Fee flow:** Member dues are proposed to be collected by the Practitioner PLLC.
   The PLLC pays the Cooperative/MSO a fixed, documented flat fee for the MSO
   services. The structure must be reviewed by North Carolina counsel before use.
-* **Non-Insurance Notice:** This Agreement is a direct retainer for routine primary care, nutritional counseling, and preventative diagnostics. It is **not** a contract of health insurance. For catastrophic hospitalization or specialist surgery, Member is advised to maintain high-deductible catastrophic coverage or participate in the Cooperative's group stop-loss purchasing pool.
+* **Non-Insurance Notice:** This Agreement is a proposed direct retainer for routine primary care, nutritional counseling, and preventative diagnostics. It is **not** a contract of health insurance. The modeled malpractice excess-liability layer, if obtained, would address covered professional-liability claims; it would not pay a Member's hospitalization or specialist-care expenses. Members need separate health coverage for those expenses. This draft does not establish a health plan, health stop-loss arrangement, or purchasing pool.
 * **Termination Policy:** The agreement should allow either party to terminate by
   written notice and specify the notice period and refund treatment. This draft
   proposes thirty (30) days' notice and a pro-rata refund; those terms are

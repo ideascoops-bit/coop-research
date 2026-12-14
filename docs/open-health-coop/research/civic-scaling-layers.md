@@ -7,10 +7,10 @@ To preserve high-trust personal relationships while achieving hospital-scale cap
 * **Governance:** Face-to-face community assembly, multi-stakeholder board, direct doctor-patient accountability.
 
 ## Layer 2: Regional Federation ("City-State" Tier, 10–20 Co-ops / 10,000–20,000 Families)
-* **Scope:** Multiple independent local co-ops form a secondary cooperative federation to co-own capital-intensive infrastructure that no single neighborhood clinic can afford:
+* **Proposed scope:** Multiple independent local co-ops could form a secondary cooperative federation to co-own capital-intensive infrastructure that no single neighborhood clinic can afford:
   * Outpatient surgical suites and advanced imaging centers (MRI, CT, DEXA)
   * Compounding pharmacies and centralized reference laboratories
-  * A shared **Captive Reinsurance Pool** for catastrophic hospital claims
+  * A proposed shared risk-financing arrangement; whether a captive or reinsurance pool is lawful, feasible, and adequately funded requires jurisdiction-specific insurance and actuarial review. It is not member health coverage and is not established.
   * Regional clinical trials across tens of thousands of consented members
 
 ## Layer 3: Global Open-Source Commons (GitHub)

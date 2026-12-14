@@ -45,7 +45,10 @@ $$
 
 ## 3. Practitioner Indemnity & Retirement Wealth Conversion
 
-In legacy systems, risk premiums are lost sunk costs. In the co-op model, unspent risk capital converts into practitioner retirement equity.
+This model proposes that unspent physician-indemnity account balances convert
+into practitioner retirement equity after the modeled cap is reached. The
+separate excess-liability allocation is only a scenario assumption: no policy,
+premium, or conversion arrangement is established.
 
 For each practitioner \(k \in \{1,\ldots,M\}\), where \(M=4\):
 
@@ -77,6 +80,28 @@ $$
 $$
 W_k(t)=W_k(t-1)\times(1+r)+\text{overflow}_k(t)
 $$
+
+### Claim Payment Order Within the Retention Layer
+
+When a claim \(C_k(t)\) is asserted against practitioner \(k\) in year \(t\),
+the escrow equation above is the first layer only. The full payment order is:
+
+1. **Escrow** \(E_k(t)\): first-dollar, up to the \(\$250{,}000\) retention.
+2. **Vested equity** \(W_k(t)\): retention shortfall when escrow is insufficient.
+3. **Treasury advance**: recoverable advance for any remaining retention gap;
+   repaid from future indemnity deposits before post-cap overflow.
+4. **Excess policy** (if bound): amounts above the \(\$250{,}000\) retention,
+   up to the \(\$2{,}000{,}000\) per-claim limit and \(\$5{,}000{,}000\)
+   annual aggregate.
+5. **Treasury direct**: unrecoverable hit to surplus for anything still
+   unfunded.
+6. **Uncovered**: any loss remaining after the treasury is exhausted.
+
+No excess policy is bound; when no policy exists, all amounts above the
+retention are either treasury-direct or uncovered. This early-year exposure
+— escrow starts at \(\$0\) and reaches the \(\$250{,}000\) cap only by
+approximately year 5 — is the primary unfunded risk in the model and requires
+broker, actuarial, and legal review.
 
 ### 10-Year Compounding Timeline (Zero Claims Baseline)
 - **Year 1**: Escrow E_k = $54,000.00 | Retirement W_k = $0.00

@@ -33,7 +33,7 @@ paths:
   /v1/federation/claims:
     post:
       operationId: requestReinsuranceClaim
-      summary: Submit a catastrophic reinsurance claim for review
+      summary: Submit a modeled claim to a proposed catastrophic reinsurance pool for review (interface draft; no pool established)
       requestBody:
         required: true
         content:

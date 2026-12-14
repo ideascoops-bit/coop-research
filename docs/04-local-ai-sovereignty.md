@@ -44,7 +44,7 @@ The structural partitioning between local neighborhood clinics, regional capital
 | Architecture Tier | Geographic & Demographic Scope | Node Deployment Model | Primary Operational Responsibilities |
 | :--- | :--- | :--- | :--- |
 | **Layer 1: Neighborhood Co-op** | ~1,000 member families | Primary local BEAM cluster | Direct primary care telemetry, local-first encrypted storage, real-time patient consent management, and low-latency edge AI inference |
-| **Layer 2: Regional Federation** | 10-20 neighborhood co-ops (10,000-20,000 families) | Federated regional node mesh | Co-owned heavy capital assets, shared catastrophic risk pools, high-throughput model training, and regional clinical trial synthesis |
+| **Layer 2: Regional Federation** | 10-20 neighborhood co-ops (10,000-20,000 families) | Proposed federated regional node mesh | Potential co-owned heavy capital assets and regional trial synthesis; any shared risk pool remains conceptual and requires insurance, legal, and actuarial validation |
 | **Layer 3: Global Open Commons** | Worldwide cooperative network | Public version-controlled repositories | Open-source distribution of legal bylaws, BEAM engine code, actuarial models, and validated preventative healthcare schemas |
 
 ### 2.2 BEAM Distributed Concurrency Mechanics
@@ -175,7 +175,7 @@ end
 - **Equipment & Treasury Reserve (14%)**: Funds point-of-care diagnostic equipment, local server node hardware, and liquidity reserves.
 - **Health Corps Education Trust (12%)**: The modeled $324,000 annual allocation covers four $65,000 scholar-years per year. The number of overlapping five-year commitments and their continuing funding remain to be modeled.
 - **Physician Indemnity Escrow (8%)**: Deposits $54,000 per year into each physician's escrow account. Accounts cap at $250,000; overflow compounds into physician retirement equity.
-- **Captive Excess Umbrella (4%)**: Purchases wholesale catastrophic group excess liability policies covering claims from $250,000 to $2,000,000 or more.
+- **Proposed Malpractice Excess Liability (4%)**: An illustrative allocation toward possible professional-liability excess coverage. No policy or purchasing pool is established; coverage, limits, and premiums require broker, actuarial, and legal review.
 
 ### 5.3 Proposed Surplus Allocation (Tax Review Required)
 

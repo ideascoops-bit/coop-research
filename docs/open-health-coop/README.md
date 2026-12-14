@@ -19,7 +19,7 @@ Modern healthcare is strained by three misaligned incentives:
 `open-health-coop` replaces top-down insurance and corporate hospital ownership with a **Multi-Stakeholder Cooperative** uniting **Patients**, **Practitioners (MDs, DOs, RDNs)**, and **Clinical Researchers**:
 
 - **Entity Partitioning & Recourse Ring-Fencing (`legal/`):** Physicians operate as independent Professional LLCs (PLLCs) bound to a Management Services Organization (MSO) cooperative. Patients retain malpractice recourse against individual physician indemnity accounts and vested shares, while co-op clinics, equipment, and pooled funds remain legally insulated. A misconduct finding after a hearing can lead to expulsion; victim restitution comes first, and only residual balances may go to the Cooperative.
-- **Self-Insured Indemnity + Binding Arbitration (`economics/`):** Replaces commercial malpractice carriers with individual Physician Capital Accounts (which convert to physician retirement wealth if unused) paired with a wholesale group excess layer and standalone binding medical-legal arbitration.
+- **Proposed Indemnity Model (`economics/`):** Models individual Physician Capital Accounts and a possible excess-liability layer. No excess policy or captive pool is established, and arbitration and account treatment require specialist review.
 - **The Co-op Health Corps (`legal/04-health-corps-contract.md`):** A dedicated percentage of member dues proposes to fund scholarships and a 5-year post-training service commitment. Cohort funding, debt forgiveness, tax treatment, and enforceability remain to be validated.
 - **Proactive Health & Open Research (`operations/`):** Integrates primary care physicians, clinical nutritionists, and outcomes researchers under one roof to reverse chronic disease and publish open-source preventative protocols.
 - **Interdisciplinary Grounding (`research/`):** Connects the model to Elinor Ostrom's commons governance, medieval civic medicine, 19th-century mutual aid lodges, and federated regional scaling.
@@ -34,7 +34,7 @@ open-health-coop/
 │   ├── 03-practitioner-pllc-msa.md    # Independent PLLC agreement, indemnity accounts, criminal forfeiture
 │   └── 04-health-corps-contract.md    # Student tuition sponsorship, service commitment, clawback terms
 ├── economics/
-│   ├── malpractice-risk-pool.md       # Mechanics of Physician Capital Accounts + Captive Excess Layer
+│   ├── malpractice-risk-pool.md       # Modeled physician capital accounts + proposed excess-liability layer
 │   └── unit-economics-1000-families.md# Cash flow breakdown at 1,000-family scale
 ├── operations/
 │   ├── clinical-research-workflow.md  # Daily care loop integrating MDs, Nutritionists, and Researchers

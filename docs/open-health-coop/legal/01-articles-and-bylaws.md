@@ -20,7 +20,7 @@ Membership is divided into three distinct stakeholder classes, each bound by the
 2. **Term Limits & Transparency:** Directors serve staggered two-year terms with a maximum of three consecutive terms. All financial ledgers, indemnity pool balances, and Health Corps disbursements are published quarterly to all Members.
 
 ## Article IV — Patronage Dividends & Surplus Allocation
-1. **Draft Surplus Allocation:** Net annual operating surpluses (after funding the Physician Indemnity Accounts, Captive Excess Policy, Equipment Treasury, and Health Corps Education Trust) are proposed to be allocated in three buckets:
+1. **Draft Surplus Allocation:** Net annual operating surpluses (after the modeled allocations to Physician Indemnity Accounts, possible excess-liability coverage if obtained, Equipment Treasury, and Health Corps Education Trust) are proposed to be allocated in three buckets:
    * **50%** proposed for Class A dues credits or rebates proportional to patronage.
    * **35%** proposed for Class B & C distributions. Service hours or outcome metrics do not by themselves establish patronage eligibility.
    * **15%** proposed for an unallocated capital reserve.

@@ -1,5 +1,26 @@
 #!/usr/bin/env python3
-"""YAML-driven bottom-up 10-year model for the Open Health Co-op."""
+"""YAML-driven bottom-up 10-year model for the Open Health Co-op.
+
+Models the malpractice ring-fence as a layered claim waterfall:
+
+  Tier 1 — Physician Indemnity Capital Account (escrow): first-dollar payment
+           up to the per-claim retention ($250,000 modeled).
+  Tier 2 — Practitioner vested Cooperative equity: pays the retention
+           shortfall when escrow is insufficient (early years).
+  Tier 3 — Treasury advance: pays any remaining retention gap; advances are
+           tracked per physician and recovered from future indemnity deposits
+           before post-cap overflow to retirement equity.
+  Tier 4 — Proposed excess-liability policy: pays amounts above the retention
+           up to the per-claim limit ($2,000,000 modeled) and annual aggregate
+           ($5,000,000 modeled). Only pays when a policy is bound
+           (``excess_policy_bound`` is false by default — no policy exists).
+  Tier 5 — Treasury direct (unrecoverable): pays any loss not covered by the
+           layers above; a direct hit to surplus and a solvency risk.
+  Tier 6 — True uncovered: any loss still unpaid after treasury is exhausted.
+
+All coverage values are modeled assumptions. No excess policy is bound and no
+purchasing pool is established. Carrier, actuarial, and legal review required.
+"""
 
 import csv
 import os
@@ -54,6 +75,11 @@ def load_config():
         "escrow_cap": malpractice["individual_capital_account_cap_usd"],
         "retention": malpractice["claim_retention_usd"],
         "policy_limit": malpractice["group_excess_coverage_per_claim_usd"],
+        "aggregate_limit": malpractice["aggregate_excess_limit_usd"],
+        "policy_bound": malpractice["excess_policy_bound"],
+        "tail_pct": malpractice["tail_coverage_pct_of_annual_premium"],
+        "tail_reserve_funded": malpractice["tail_reserve_funded"],
+        "advance_recovery": malpractice["treasury_advance_recovery"],
         "stipend": data["health_corps_sponsorship"]["max_annual_tuition_and_stipend_usd"],
         "service_years": data["health_corps_sponsorship"]["service_commitment_years"],
         "award_duration_years": data["health_corps_sponsorship"].get("award_duration_years"),
@@ -140,15 +166,137 @@ def scholar_intake_policy(p, education_funding, treasury_balance, existing_remai
     return 0, "reserve-short"
 
 
+def claim_waterfall(claim_amount, escrow, equity, treasury, advances,
+                    retention, policy_limit, aggregate_limit, aggregate_used,
+                    policy_bound):
+    """Process a single claim through the malpractice funding layers.
+
+    Layer order:
+      1. Escrow (Tier 1 — first-dollar, up to retention)
+      2. Physician equity (Tier 2 — retention shortfall)
+      3. Treasury advance (recoverable — remaining retention gap)
+      4. Excess policy (above retention, up to per-claim limit and aggregate)
+      5. Treasury direct (unrecoverable — anything still unfunded)
+      6. Uncovered (unpaid after treasury is exhausted)
+
+    Returns a tuple of (result_dict, new_escrow, new_equity, new_treasury,
+    new_advances, new_aggregate_used).
+    """
+    result = {
+        "from_escrow": 0.0,
+        "from_equity": 0.0,
+        "from_treasury_advance": 0.0,
+        "from_excess_policy": 0.0,
+        "from_treasury_direct": 0.0,
+        "uncovered": 0.0,
+    }
+
+    remaining = claim_amount
+
+    # --- Tier 1: escrow, first-dollar toward the retention ----------------
+    retention_due = min(remaining, retention)
+    pay = min(escrow, retention_due)
+    escrow -= pay
+    retention_due -= pay
+    remaining -= pay
+    result["from_escrow"] = pay
+
+    # --- Tier 2: physician vested equity (retention shortfall) -----------
+    pay = min(equity, retention_due)
+    equity -= pay
+    retention_due -= pay
+    remaining -= pay
+    result["from_equity"] = pay
+
+    # --- Tier 3: treasury advance (recoverable retention gap) -----------
+    # A negative treasury cannot fund anything; clamp to zero so we never
+    # create a negative advance or pay out of a deficit.
+    treasury_available = max(treasury, 0.0)
+    pay = min(treasury_available, retention_due)
+    treasury -= pay
+    advances += pay
+    retention_due -= pay
+    remaining -= pay
+    result["from_treasury_advance"] = pay
+
+    # --- Tier 4: excess policy (above retention) -------------------------
+    # The excess policy attaches above the full retention amount regardless
+    # of how the retention was funded. Only pays when a policy is bound.
+    excess_due = max(claim_amount - retention, 0.0)
+    if policy_bound and excess_due > 0:
+        per_claim_capacity = max(policy_limit - retention, 0.0)
+        remaining_aggregate = max(aggregate_limit - aggregate_used, 0.0)
+        available = min(per_claim_capacity, remaining_aggregate)
+        pay = min(excess_due, available)
+        aggregate_used += pay
+        excess_due -= pay
+        result["from_excess_policy"] = pay
+
+    # --- Tier 5 & 6: unfunded retention + unfunded excess ---------------
+    unfunded = retention_due + excess_due
+    # Treasury takes a direct, unrecoverable hit for what remains, but a
+    # negative treasury cannot pay anything.
+    treasury_available = max(treasury, 0.0)
+    pay = min(treasury_available, unfunded)
+    treasury -= pay
+    unfunded -= pay
+    result["from_treasury_direct"] = pay
+    # Anything left is a true uncovered loss
+    result["uncovered"] = unfunded
+
+    return result, escrow, equity, treasury, advances, aggregate_used
+
+
+def tail_reserve_cost(annual_excess_allocation, tail_pct, funded):
+    """Return the tail-reserve set-aside for a claims-made excess policy.
+
+    Tail coverage is typically 100-200% of one year's premium. The
+    ``annual_excess_allocation`` is a modeled allocation, not a quoted
+    premium, so the resulting tail figure is illustrative only. When no
+    policy is bound, the reserve is not funded and the tail exposure is
+    an unfunded gap.
+    """
+    if not funded:
+        return 0.0, 0.0
+    cost = annual_excess_allocation * (tail_pct / 100.0)
+    return cost, cost
+
+
+def recover_advances(advances, indemnity_per_md, treasury, advance_recovery):
+    """Repay treasury advances from this year's indemnity deposit before
+    any post-cap overflow to retirement equity.
+
+    Returns (repayment, remaining_indemnity_for_escrow, new_treasury).
+    """
+    if not advance_recovery:
+        return 0.0, indemnity_per_md, treasury
+    repayment = min(advances, indemnity_per_md)
+    advances -= repayment
+    indemnity_per_md -= repayment
+    treasury += repayment
+    return repayment, indemnity_per_md, treasury
+
+
 def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, use_allocated_ops=False):
     claims = claims or {}
     escrows = [0.0] * p["physicians"]
     equities = [0.0] * p["physicians"]
+    advances = [0.0] * p["physicians"]  # recoverable treasury advances per MD
     treasury = 0.0
+    tail_reserve = 0.0
+    excess_reserve = 0.0  # designated reserve: 4% allocation when no policy bound
+    aggregate_used = 0.0
     rows = []
     scholar_cohorts = []
 
     for year in range(1, years + 1):
+        # Capture the beginning balance before any year flows; this is the
+        # anchor for the cash-flow identity.
+        beginning_treasury = treasury
+
+        # Apply reserve yield to the beginning balance.
+        treasury = beginning_treasury * (1 + p["yield"]) if beginning_treasury > 0 else beginning_treasury
+
         revenue = p["families"] * p["dues"] * (1 + dues_growth) ** (year - 1) * 12
         ops = (
             revenue * p["ops_pct"]
@@ -156,38 +304,89 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
             else ops_cost_year1(p) * (1 + cost_inflation) ** (year - 1)
         )
         education = revenue * p["edu_pct"]
-        indemnity = revenue * p["indemnity_pct"]
-        excess = revenue * p["excess_pct"]
+        indemnity_total = revenue * p["indemnity_pct"]
+        indemnity_per_md = indemnity_total / p["physicians"]
+        excess_allocation = revenue * p["excess_pct"]
 
-        treasury = treasury * (1 + p["yield"]) if treasury > 0 else treasury
-        gap_paid = 0.0
-        excess_paid = 0.0
-        uncovered = 0.0
+        # When no excess policy is bound, the 4% allocation stays with the
+        # co-op and accumulates in a designated excess reserve (earmarked for
+        # future coverage or claims, but still treasury cash). When a policy
+        # is bound, the allocation is paid as premium and leaves the co-op.
+        excess_premium_paid = excess_allocation if p["policy_bound"] else 0.0
+        if not p["policy_bound"]:
+            excess_reserve += excess_allocation
+
+        # Tail reserve set-aside (only when policy is bound and reserve funded).
+        # This is an annual contribution toward a claims-made tail target, not a
+        # one-time payment; the target amount depends on the actual policy terms
+        # and physician departure pattern, which require broker review. The
+        # contribution grows with revenue each year.
+        tail_cost, _ = tail_reserve_cost(
+            excess_allocation, p["tail_pct"], p["tail_reserve_funded"]
+        )
+        tail_setaside = tail_cost if (p["policy_bound"] and p["tail_reserve_funded"]) else 0.0
+        tail_reserve += tail_setaside
+        treasury -= tail_setaside
+
+        claim_detail = {
+            "from_escrow": 0.0,
+            "from_equity": 0.0,
+            "from_treasury_advance": 0.0,
+            "from_excess_policy": 0.0,
+            "from_treasury_direct": 0.0,
+            "uncovered": 0.0,
+        }
 
         for physician in range(p["physicians"]):
             claim = claims.get((year, physician), 0.0)
             if claim:
-                from_escrow = min(escrows[physician], claim)
-                escrows[physician] -= from_escrow
-                remaining = claim - from_escrow
+                result, escrows[physician], equities[physician], treasury, advances[physician], aggregate_used = (
+                    claim_waterfall(
+                        claim,
+                        escrows[physician],
+                        equities[physician],
+                        treasury,
+                        advances[physician],
+                        p["retention"],
+                        p["policy_limit"],
+                        p["aggregate_limit"],
+                        aggregate_used,
+                        p["policy_bound"],
+                    )
+                )
+                for key in claim_detail:
+                    claim_detail[key] += result[key]
 
-                retention_after_escrow = max(min(claim, p["retention"]) - from_escrow, 0.0)
-                from_equity = min(equities[physician], retention_after_escrow)
-                equities[physician] -= from_equity
+        total_advance_repayment = 0.0
+        # Repay recoverable treasury advances from this year's indemnity
+        # deposit before any post-cap overflow to equity.
+        for physician in range(p["physicians"]):
+            repayment, indemnity_per_md_after, treasury = recover_advances(
+                advances[physician], indemnity_per_md, treasury, p["advance_recovery"]
+            )
+            advances[physician] -= repayment
+            total_advance_repayment += repayment
+            # indemnity_per_md_after is what remains for escrow deposit
 
-                gap_paid += retention_after_escrow - from_equity
-                above_retention = max(claim - p["retention"], 0.0)
-                policy_remaining = max(p["policy_limit"] - p["retention"], 0.0)
-                excess_paid += min(above_retention, policy_remaining)
-                uncovered += max(above_retention - policy_remaining, 0.0)
-
-            escrows[physician] = escrows[physician] * (1 + p["yield"]) + indemnity / p["physicians"]
+            # Deposit remaining indemnity into escrow
+            escrows[physician] = escrows[physician] * (1 + p["yield"]) + indemnity_per_md_after
             if escrows[physician] > p["escrow_cap"]:
-                equities[physician] += escrows[physician] - p["escrow_cap"]
+                overflow = escrows[physician] - p["escrow_cap"]
+                equities[physician] += overflow
                 escrows[physician] = p["escrow_cap"]
 
-        remainder = revenue - ops - education - indemnity - excess
-        treasury += remainder - gap_paid - uncovered
+        # claim_waterfall already reduced treasury for from_treasury_advance
+        # and from_treasury_direct; uncovered is not paid from treasury. The
+        # only remaining cash flow is the operating remainder.
+        remainder = revenue - ops - education - indemnity_total - excess_premium_paid
+        treasury += remainder
+
+        # Earmarked excess cash is consumed when treasury pays claims directly.
+        # Reduce the reserve by unrecoverable treasury-direct payments, then cap
+        # the reserve at the cash actually available (never above treasury).
+        excess_reserve -= claim_detail["from_treasury_direct"]
+        excess_reserve = max(excess_reserve, 0.0)
+        excess_reserve = min(excess_reserve, max(treasury, 0.0))
 
         scholar_years_funded = int(education // p["stipend"])
         existing_remaining_liability = sum(
@@ -217,17 +416,30 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
         rows.append({
             "scenario": name,
             "year": year,
+            "beginning_treasury": round(beginning_treasury),
             "revenue": round(revenue),
             "ops_cost": round(ops),
             "ops_bucket": round(revenue * p["ops_pct"]),
             "ops_vs_bucket": round(revenue * p["ops_pct"] - ops),
             "remainder_to_treasury": round(remainder),
-            "retention_gap_hit_treasury": round(gap_paid),
-            "excess_policy_paid": round(excess_paid),
-            "uncovered_over_limit": round(uncovered),
+            "claim_from_escrow": round(claim_detail["from_escrow"]),
+            "claim_from_equity": round(claim_detail["from_equity"]),
+            "claim_from_treasury_advance": round(claim_detail["from_treasury_advance"]),
+            "claim_from_excess_policy": round(claim_detail["from_excess_policy"]),
+            "claim_from_treasury_direct": round(claim_detail["from_treasury_direct"]),
+            "claim_uncovered": round(claim_detail["uncovered"]),
+            "tail_setaside": round(tail_setaside),
+            "advance_repayment": round(total_advance_repayment),
             "treasury_balance": round(treasury),
+            "tail_reserve": round(tail_reserve),
+            "excess_reserve": round(excess_reserve),
+            "aggregate_excess_used": round(aggregate_used),
+            "policy_bound": p["policy_bound"],
+            "tail_reserve_funded": p["tail_reserve_funded"],
+            "total_treasury_advances": round(sum(advances)),
             "md1_escrow": round(escrows[0]),
             "md1_equity": round(equities[0]),
+            "md1_advances": round(advances[0]),
             "scholar_years_funded": scholar_years_funded,
             "funded_scholar_intake": funded_intake,
             "funding_policy_status": funding_policy_status,
@@ -243,22 +455,28 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
 
 def main():
     p = load_config()
+    # Bound-policy + tail-funded variant to exercise the premium-paid and
+    # tail-set-aside code paths. A shallow copy is fine: the config is flat.
+    p_bound = dict(p)
+    p_bound["policy_bound"] = True
+    p_bound["tail_reserve_funded"] = True
+
     scenarios = [
-        ("Allocation-only scenario (3% dues growth)", p["cost_inflation"], p["dues_growth"], {}),
-        ("Bottom-up ops, costs +3%, dues +3%, no claims", p["cost_inflation"], p["dues_growth"], {}),
-        ("Bottom-up ops, costs +5%, dues flat, no claims", 0.05, 0.0, {}),
-        ("Bottom-up ops + $150k claim in year 4", p["cost_inflation"], p["dues_growth"], {(4, 0): 150_000}),
-        ("Bottom-up ops + $400k claim in year 2", p["cost_inflation"], p["dues_growth"], {(2, 0): 400_000}),
-        ("Bottom-up ops + $1.5M claim in year 3", p["cost_inflation"], p["dues_growth"], {(3, 0): 1_500_000}),
-        ("Bottom-up ops + $3M claim in year 6", p["cost_inflation"], p["dues_growth"], {(6, 0): 3_000_000}),
+        ("Allocation-only scenario (3% dues growth)", p, p["cost_inflation"], p["dues_growth"], {}),
+        ("Bottom-up ops, costs +3%, dues +3%, no claims", p, p["cost_inflation"], p["dues_growth"], {}),
+        ("Bottom-up ops, costs +5%, dues flat, no claims", p, 0.05, 0.0, {}),
+        ("Bottom-up ops + $150k claim in year 4", p, p["cost_inflation"], p["dues_growth"], {(4, 0): 150_000}),
+        ("Bottom-up ops + $400k claim in year 2", p, p["cost_inflation"], p["dues_growth"], {(2, 0): 400_000}),
+        ("Bottom-up ops + $1.5M claim in year 3", p, p["cost_inflation"], p["dues_growth"], {(3, 0): 1_500_000}),
+        ("Bottom-up ops + $3M claim in year 6", p, p["cost_inflation"], p["dues_growth"], {(6, 0): 3_000_000}),
+        ("Bottom-up ops + $250k claim in year 1 (early-year, no escrow)", p, p["cost_inflation"], p["dues_growth"], {(1, 0): 250_000}),
+        ("Bottom-up ops + policy bound + tail funded", p_bound, p["cost_inflation"], p["dues_growth"], {}),
     ]
 
     all_rows = []
-    for name, cost_inflation, dues_growth, claims in scenarios:
-        if name == "Allocation-only scenario (3% dues growth)":
-            all_rows.extend(run_scenario(name, p, cost_inflation, dues_growth, claims, use_allocated_ops=True))
-        else:
-            all_rows.extend(run_scenario(name, p, cost_inflation, dues_growth, claims))
+    for name, p_cfg, cost_inflation, dues_growth, claims in scenarios:
+        use_allocated_ops = name == "Allocation-only scenario (3% dues growth)"
+        all_rows.extend(run_scenario(name, p_cfg, cost_inflation, dues_growth, claims, use_allocated_ops=use_allocated_ops))
 
     with open(OUTPUT_PATH, "w", newline="", encoding="utf-8") as output:
         writer = csv.DictWriter(output, fieldnames=list(all_rows[0]))

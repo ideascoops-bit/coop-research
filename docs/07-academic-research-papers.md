@@ -25,7 +25,7 @@ Where:
 - $\alpha_2$: Equipment Depreciation & Infrastructure Reserve ($0.14 \le \alpha_2 \le 0.30$)
 - $\alpha_3$: Education & Talent Trust ($0.08 \le \alpha_3 \le 0.12$)
 - $\alpha_4$: Self-Insured Risk & Indemnity Escrow ($0.08 \le \alpha_4 \le 0.12$)
-- $\alpha_5$: Layer 2 Catastrophic Reinsurance Umbrella ($0.04 \le \alpha_5 \le 0.06$)
+- $\alpha_5$: Proposed Layer 2 catastrophic reinsurance allocation assumption ($0.04 \le \alpha_5 \le 0.06$); no pool, policy, or premium is established.
 
 ## 2. Risk Escrow Cap and Wealth Overflow Mechanics
 

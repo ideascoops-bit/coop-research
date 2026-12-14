@@ -19,8 +19,14 @@ validated because it appears in code or a generated CSV.
 | A-012 | Annual Health Corps stipend | $65,000 | per scholar | modeled | education | tax and disbursement structure unresolved |
 | A-013 | Health Corps service commitment | 5 | years | modeled | governance | vesting and clawback counsel review required |
 | A-014 | Bottom-up operating cost | $2,164,522 | year 1 | modeled | operations | assumptions include payroll tax, benefits, facility, EHR, lab, and legal |
-| A-015 | Initial Health Corps intake cap | 4 | scholars/year | assumed/draft | education | $324k annual trust allocation; full five-year reserve not reached in modeled scenarios |
-| A-016 | Full-commitment funding reserve | $1,300,000 | 4 scholars x 5 years x $65k | modeled/draft | education | policy defers intake; it is not a validated funding source |
+| A-015 | Initial Health Corps intake cap | 4 | scholars/year | assumed/draft | education | $324k annual trust allocation; intake remains deferred while award duration is unresolved |
+| A-016 | Illustrative full-commitment reserve benchmark | $1,300,000 | 4 scholars x 5 assumed years x $65k | modeled/draft | education | illustrative arithmetic only; award duration is unresolved, so this is not a validated scholarship liability or funding source |
+| A-017 | Per-claim retention | $250,000 | USD per claim | assumed | risk | not validated against insurance market or state law; broker, actuarial, legal review required |
+| A-018 | Excess per-claim limit | $2,000,000 | USD per claim | assumed | risk | confirm total limit and attachment point with carrier; broker, actuarial review required |
+| A-019 | Annual aggregate excess limit | $5,000,000 | USD per policy year | assumed | risk | requires actuarial validation; actuarial review required |
+| A-020 | Excess policy bound | false | boolean | established | risk | no policy is bound; excess-layer losses are uncovered unless a policy is obtained; broker, legal review required |
+| A-021 | Tail coverage cost | 150% | of modeled excess allocation (illustrative; not a quoted premium) | assumed | risk | requires broker quote; broker review required |
+| A-022 | Treasury advance recovery | true | boolean | modeled | risk | treasury advances for retention gaps repaid from future indemnity deposits before post-cap overflow; legal review required |
 
 Any change to this registry requires matching updates to YAML, Python, Elixir,
 prose, and generated CSV or HTML outputs.
