@@ -37,3 +37,9 @@ actuarial, insurance, or financial advice.
 modeled six-layer claim waterfall, assumptions A-017–A-022, scenario results and
 uncovered exposures, and consolidated questions for broker, actuary, and counsel.
 F-001 (todo.md) remains open pending those external reviews.
+
+**Patient-provider contract brief:** `docs/patient-provider-contract-counsel-brief.md`
+summarizes the proposed Option A contracting structure (patient-to-PLLC fees,
+PLLC-to-MSO flat fee), drafting assumptions, CPOM/fee-splitting/DPC conflicts,
+and consolidated questions for North Carolina health-law counsel. F-002
+(todo.md) remains open pending counsel review of the contract and fee flow.
