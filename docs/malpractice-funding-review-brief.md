@@ -207,7 +207,33 @@ after the claim is $60,777.)
 
 ---
 
-## 8. Review Tracking
+## 8. Sources and Checks Performed
+
+### Sources reviewed
+- `economics/open-health-coop-v2.py` — model implementation (claim_waterfall, run_scenario)
+- `economics/open-health-coop.yaml` — configuration (malpractice_ring_fence section, assumption_metadata A-017–A-022)
+- `docs/open-health-coop/malpractice-risk-pool.md` — full funding design
+- `docs/assumptions.md` — assumptions registry A-017 through A-022
+- `economics/coop_model_v2_results.csv` — generated scenario output
+
+### Checks performed
+- All 24 tests in `economics/test_open-health-coop-v2.py` pass, including:
+  - ClaimWaterfallTest: escrow-first payment, equity shortfall coverage, negative-treasury cannot fund advances, per-claim limit capping, aggregate exhaustion
+  - BoundPolicyScenarioTest: premium paid when policy bound, aggregate exhaustion, per-claim limit capping
+  - ExcessReserveDrawdownTest: reserve drawn down by treasury-direct claims, monotonic accumulation without claims
+  - CashConservationTest: independently verified `remainder = revenue − ops − education − indemnity − premium` and `ending = yielded − tail − advance − direct + repayment + remainder` for every scenario/year row
+- `git diff --check` is clean
+- CSV regenerated from the model; scenario figures in Section 4 match model output
+
+### What was NOT done (to be completed by external reviewers)
+- No carrier quote obtained; the $108,000/yr allocation is modeled, not a premium
+- No actuarial validation of retention, per-claim limit, or aggregate
+- No legal opinion on treasury advance recovery enforceability or captive/retention group licensing
+- No contact with any broker, actuary, or counsel has been made
+
+---
+
+## 9. Review Tracking
 
 F-001 checklist item (todo.md): **Open** — pending broker, actuarial, and legal
 review of assumptions A-017–A-022. The model is implemented and tested; external
