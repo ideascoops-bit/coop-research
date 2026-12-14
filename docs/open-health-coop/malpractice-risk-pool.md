@@ -6,7 +6,7 @@ In traditional fee-for-service healthcare:
 * Commercial insurers spend massive sums fighting claims in multi-year jury litigation, leaving injured patients waiting years while lawyers take 30–40% of recoveries.
 * Clinics face existential enterprise liability if a single physician makes an error.
 
-## Proposed Three-Tier Risk-Funding Model
+## Proposed Six-Tier Claim Waterfall
 
 This is a conceptual model, not an operating insurance or captive program.
 No excess policy is bound and no purchasing pool is established. The allocations,

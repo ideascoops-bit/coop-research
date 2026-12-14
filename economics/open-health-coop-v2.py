@@ -421,6 +421,8 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
             "ops_cost": round(ops),
             "ops_bucket": round(revenue * p["ops_pct"]),
             "ops_vs_bucket": round(revenue * p["ops_pct"] - ops),
+            "use_allocated_ops": use_allocated_ops,
+            "cost_inflation": cost_inflation,
             "remainder_to_treasury": round(remainder),
             "claim_from_escrow": round(claim_detail["from_escrow"]),
             "claim_from_equity": round(claim_detail["from_equity"]),
@@ -471,6 +473,8 @@ def main():
         ("Bottom-up ops + $3M claim in year 6", p, p["cost_inflation"], p["dues_growth"], {(6, 0): 3_000_000}),
         ("Bottom-up ops + $250k claim in year 1 (early-year, no escrow)", p, p["cost_inflation"], p["dues_growth"], {(1, 0): 250_000}),
         ("Bottom-up ops + policy bound + tail funded", p_bound, p["cost_inflation"], p["dues_growth"], {}),
+        ("Bottom-up ops + policy bound + tail funded + aggregate exhaustion", p_bound, p["cost_inflation"], p["dues_growth"], {(2, 0): 2_000_000, (3, 1): 2_000_000, (4, 2): 2_000_000}),
+        ("Bottom-up ops + policy bound + tail funded + per-claim limit", p_bound, p["cost_inflation"], p["dues_growth"], {(5, 0): 5_000_000}),
     ]
 
     all_rows = []

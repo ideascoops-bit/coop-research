@@ -18,19 +18,23 @@ priority because they affect whether the concept is viable.
 ## Phase 1 — Launch-critical design
 
 - [ ] **F-001:** Resolve malpractice funding for early years, retention,
-      policy attachment, tail coverage, and uncovered losses. Model checks
-      complete: six-layer claim waterfall implemented (escrow, vested equity,
-      recoverable treasury advance, excess policy, treasury direct, uncovered);
-      negative-treasury handling fixed; unbound 4% excess allocation tracked
-      in excess_reserve (drawdown by treasury-direct claims, capped at cash);
-      cash-conservation identity verified by test for both unbound and
-      bound-policy/tail-funded paths; early-year claims flow through treasury
-      advances then treasury-direct then uncovered (not "fully exposed").
-      Unresolved funding assumptions (require specialist review): $250,000
-      retention, $2,000,000 per-claim limit, $5,000,000 annual aggregate,
-      $108,000/yr excess premium allocation, 150% tail cost factor, and
-      treasury-advance recovery enforceability. No excess policy is bound
-      (excess_policy_bound = false). Specialist review required before close.
+      policy attachment, tail coverage, and uncovered losses.
+      Completed model work: six-layer claim waterfall implemented and
+      tested (escrow, vested equity, recoverable treasury advance, excess
+      policy, treasury direct, uncovered); negative-treasury handling fixed;
+      unbound 4% excess allocation tracked in excess_reserve (drawdown by
+      treasury-direct claims, capped at cash); cash-conservation identity
+      independently verified by test for all scenarios including bound-policy
+      and tail-funded paths; aggregate-limit exhaustion and per-claim-limit
+      capping verified with scenario tests.
+      Outstanding external reviews (F-001 remains open pending these):
+      - Broker review: $108,000/yr excess premium allocation, 150% tail cost
+        factor, claims-made vs occurrence tail terms
+      - Actuarial review: $250,000 retention, $2,000,000 per-claim limit,
+        $5,000,000 annual aggregate, aggregate exhaustion behavior
+      - Legal review: treasury-advance recovery enforceability, Subchapter T
+        treatment, misconduct hearing/restitution ordering
+      No excess policy is bound (excess_policy_bound = false).
 - [ ] **F-001:** Ask malpractice/captive specialist to review the proposed risk
       structure; record unresolved assumptions. (Assumptions A-017 through A-022
       added to the registry; all coverage values labeled as requiring broker,

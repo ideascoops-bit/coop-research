@@ -14,6 +14,8 @@ project_scholar_cohorts = module.project_scholar_cohorts
 claim_waterfall = module.claim_waterfall
 recover_advances = module.recover_advances
 tail_reserve_cost = module.tail_reserve_cost
+ops_cost_year1 = module.ops_cost_year1
+run_scenario = module.run_scenario
 
 
 class ScholarIntakePolicyTest(unittest.TestCase):
@@ -401,7 +403,11 @@ class ClaimWaterfallTest(unittest.TestCase):
 
 class CashConservationTest(unittest.TestCase):
     """Cash conservation: beginning balance + inflows - outflows = ending
-    balance, verified for every scenario/year row in the generated CSV."""
+    balance, verified for every scenario/year row in the generated CSV.
+
+    All inputs (ops cost, indemnity, premium, tail set-aside) are recomputed
+    independently from the config and row data, never taken from the CSV.
+    """
 
     def test_cash_conservation_all_scenarios(self):
         import csv
@@ -431,17 +437,34 @@ class CashConservationTest(unittest.TestCase):
                 year = int(row["year"])
                 beginning_treasury = float(row["beginning_treasury"])
                 revenue = float(row["revenue"])
-                ops_cost = float(row["ops_cost"])
+                use_allocated_ops = row["use_allocated_ops"] == "True"
+                cost_inflation = float(row["cost_inflation"])
                 education = float(row["annual_education_funding"])
                 policy_bound = row["policy_bound"] == "True"
                 tail_funded = row["tail_reserve_funded"] == "True"
+
+                # Independently recompute ops cost:
+                if use_allocated_ops:
+                    expected_ops = revenue * p["ops_pct"]
+                else:
+                    expected_ops = ops_cost_year1(p) * (1 + cost_inflation) ** (year - 1)
+                ops_cost = float(row["ops_cost"])
+                self.assertAlmostEqual(
+                    ops_cost, expected_ops, delta=5,
+                    msg=f"{scenario_name} year {year}: ops_cost {ops_cost} "
+                        f"!= expected {expected_ops:.2f}",
+                )
+
+                # Independently recompute indemnity and premium.
                 indemnity = revenue * p["indemnity_pct"]
-                # The premium is paid only when a policy is bound.
                 excess_premium_paid = revenue * p["excess_pct"] if policy_bound else 0.0
+
+                # Independently recompute tail set-aside.
+                expected_tail = 0.0
+                if policy_bound and tail_funded:
+                    expected_tail = revenue * p["excess_pct"] * (p["tail_pct"] / 100.0)
                 tail_setaside = float(row["tail_setaside"])
-                treasury_advance = float(row["claim_from_treasury_advance"])
-                treasury_direct = float(row["claim_from_treasury_direct"])
-                advance_repayment = float(row["advance_repayment"])
+
                 remainder = float(row["remainder_to_treasury"])
                 ending_treasury = float(row["treasury_balance"])
 
@@ -454,6 +477,13 @@ class CashConservationTest(unittest.TestCase):
                     remainder, expected_remainder, delta=5,
                     msg=f"{scenario_name} year {year}: remainder {remainder} "
                         f"!= expected {expected_remainder:.2f}",
+                )
+
+                # Tail set-aside identity when policy is bound and funded.
+                self.assertAlmostEqual(
+                    tail_setaside, expected_tail, delta=5,
+                    msg=f"{scenario_name} year {year}: tail_setaside "
+                        f"{tail_setaside} != expected {expected_tail:.2f}",
                 )
 
                 # Beginning balance must match prior year's ending balance
@@ -470,6 +500,10 @@ class CashConservationTest(unittest.TestCase):
                     if beginning_treasury > 0
                     else beginning_treasury
                 )
+
+                treasury_advance = float(row["claim_from_treasury_advance"])
+                treasury_direct = float(row["claim_from_treasury_direct"])
+                advance_repayment = float(row["advance_repayment"])
 
                 # Cash-flow identity:
                 # ending = yielded - tail - advance - direct + repayment + remainder
@@ -488,16 +522,6 @@ class CashConservationTest(unittest.TestCase):
                     msg=f"{scenario_name} year {year}: ending treasury "
                         f"{ending_treasury} != expected {expected_ending:.2f}",
                 )
-
-                # When a policy is bound and tail is funded, tail_setaside must
-                # equal 150% of the annual excess allocation.
-                if policy_bound and tail_funded:
-                    expected_tail = revenue * p["excess_pct"] * (p["tail_pct"] / 100.0)
-                    self.assertAlmostEqual(
-                        tail_setaside, expected_tail, delta=5,
-                        msg=f"{scenario_name} year {year}: tail_setaside "
-                            f"{tail_setaside} != expected {expected_tail:.2f}",
-                    )
 
                 # No component may be negative where it shouldn't be.
                 escrow = float(row["md1_escrow"])
@@ -522,6 +546,263 @@ class CashConservationTest(unittest.TestCase):
                 )
 
                 prev_ending = ending_treasury
+
+
+class BoundPolicyScenarioTest(unittest.TestCase):
+    """Scenario-level tests for the bound-excess-policy and funded-tail-reserve
+    code paths. These exercise premium payments, aggregate-limit exhaustion,
+    per-claim limit capping, and tail-reserve accumulation.
+
+    All coverage values are modeled assumptions. No excess policy is bound in
+    reality; these tests verify the accounting behavior only.
+    """
+
+    RETENTION = 250_000
+    POLICY_LIMIT = 2_000_000
+    AGGREGATE_LIMIT = 5_000_000
+    EXCESS_PCT = 0.04
+    TAIL_PCT = 150
+
+    def setUp(self):
+        self.p = load_config()
+        self.p["policy_bound"] = True
+        self.p["tail_reserve_funded"] = True
+        self.p["award_duration_years"] = 5
+
+    def test_premium_paid_when_policy_bound(self):
+        """When a policy is bound, the 4% excess allocation is paid as
+        premium and leaves the co-op (excess_reserve stays at zero)."""
+        import csv
+        from pathlib import Path
+
+        csv_path = Path(__file__).with_name("coop_model_v2_results.csv")
+        if not csv_path.exists():
+            self.skipTest("coop_model_v2_results.csv not generated")
+
+        with open(csv_path, newline="", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            rows = [r for r in reader if r["scenario"] == "Bottom-up ops + policy bound + tail funded"]
+
+        self.assertGreater(len(rows), 0, "No bound-policy scenario rows found")
+
+        for row in rows:
+            year = int(row["year"])
+            revenue = float(row["revenue"])
+            # Premium = 4% of revenue, paid every year the policy is bound.
+            expected_premium = revenue * self.EXCESS_PCT
+            self.assertAlmostEqual(
+                float(row["remainder_to_treasury"]),
+                revenue - float(row["ops_cost"]) - float(row["annual_education_funding"])
+                - revenue * self.p["indemnity_pct"] - expected_premium,
+                delta=5,
+                msg=f"year {year}: remainder does not reflect premium payment",
+            )
+            # No excess reserve accumulates when premium is paid (no claims).
+            self.assertEqual(
+                float(row["excess_reserve"]), 0.0,
+                msg=f"year {year}: excess_reserve should be 0 when premium paid",
+            )
+            # Tail set-aside = 150% of annual excess allocation.
+            expected_tail = revenue * self.EXCESS_PCT * (self.TAIL_PCT / 100.0)
+            self.assertAlmostEqual(
+                float(row["tail_setaside"]), expected_tail, delta=5,
+                msg=f"year {year}: tail_setaside {row['tail_setaside']} != {expected_tail:.2f}",
+            )
+            # Tail reserve accumulates year over year.
+            if year > 1:
+                prev_row = rows[year - 2]  # rows are sorted by year
+                expected_cum_tail = float(prev_row["tail_reserve"]) + expected_tail
+                self.assertAlmostEqual(
+                    float(row["tail_reserve"]), expected_cum_tail, delta=5,
+                    msg=f"year {year}: tail_reserve {row['tail_reserve']} != {expected_cum_tail:.2f}",
+                )
+
+    def test_aggregate_exhaustion(self):
+        """Three $2M claims exhaust the $5M aggregate (3 x $1.75M = $5.25M > $5M)."""
+        import csv
+        from pathlib import Path
+
+        csv_path = Path(__file__).with_name("coop_model_v2_results.csv")
+        if not csv_path.exists():
+            self.skipTest("coop_model_v2_results.csv not generated")
+
+        with open(csv_path, newline="", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            rows = [r for r in reader if r["scenario"]
+                    == "Bottom-up ops + policy bound + tail funded + aggregate exhaustion"]
+
+        self.assertGreater(len(rows), 0, "No aggregate-exhaustion scenario rows found")
+
+        # Years 2, 3, 4 each have a $2M claim; excess due per claim = $1.75M.
+        # Aggregate caps at $5M: years 2-3 pay $1.75M each ($3.5M), year 4
+        # pays only $1.5M (remaining aggregate), year 5+ pays $0.
+        expected_excess_by_year = {
+            2: 1_750_000,
+            3: 1_750_000,
+            4: 1_500_000,  # aggregate exhausted: $5M - $3.5M = $1.5M remaining
+        }
+
+        for row in rows:
+            year = int(row["year"])
+            if year in expected_excess_by_year:
+                self.assertAlmostEqual(
+                    float(row["claim_from_excess_policy"]),
+                    expected_excess_by_year[year], delta=5,
+                    msg=f"year {year}: excess policy payment "
+                        f"{row['claim_from_excess_policy']} != {expected_excess_by_year[year]}",
+                )
+            elif year >= 5:
+                self.assertEqual(
+                    float(row["claim_from_excess_policy"]), 0.0,
+                    msg=f"year {year}: excess policy should pay $0 after aggregate exhausted",
+                )
+
+        # Aggregate used should reach exactly $5M by year 4 and stay there.
+        row_year4 = rows[3]  # year 4 (0-indexed = 3)
+        self.assertAlmostEqual(
+            float(row_year4["aggregate_excess_used"]), 5_000_000, delta=5,
+            msg=f"aggregate exhausted: {row_year4['aggregate_excess_used']} != 5,000,000",
+        )
+
+    def test_per_claim_limit_capping(self):
+        """A $5M claim: excess pays only up to per-claim limit ($1.75M above
+        retention), rest is uncovered."""
+        import csv
+        from pathlib import Path
+
+        csv_path = Path(__file__).with_name("coop_model_v2_results.csv")
+        if not csv_path.exists():
+            self.skipTest("coop_model_v2_results.csv not generated")
+
+        with open(csv_path, newline="", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            rows = [r for r in reader if r["scenario"]
+                    == "Bottom-up ops + policy bound + tail funded + per-claim limit"]
+
+        self.assertGreater(len(rows), 0, "No per-claim-limit scenario rows found")
+
+        # Year 5 has the $5M claim.
+        row_year5 = rows[4]  # year 5 (0-indexed = 4)
+        self.assertEqual(int(row_year5["year"]), 5)
+
+        # Excess due = $5M - $250k retention = $4.75M, but per-claim cap
+        # is $2M - $250k = $1.75M.
+        self.assertAlmostEqual(
+            float(row_year5["claim_from_excess_policy"]),
+            1_750_000, delta=5,
+            msg=f"per-claim cap: excess paid {row_year5['claim_from_excess_policy']} != 1,750,000",
+        )
+        # Remaining $3M ($4.75M - $1.75M) goes to treasury direct / uncovered.
+        self.assertGreater(
+            float(row_year5["claim_uncovered"]), 0,
+            msg="per-claim limit: some amount should be uncovered",
+        )
+
+
+class ExcessReserveDrawdownTest(unittest.TestCase):
+    """Regression tests for excess_reserve drawdown after treasury-direct
+    claim payments. The model accumulates the 4% excess allocation in
+    excess_reserve when no policy is bound, then draws it down by
+    unrecoverable treasury-direct claim payments, capping at available cash."""
+
+    def test_excess_reserve_drawdown_after_treasury_direct_claim(self):
+        """excess_reserve accumulates when no policy is bound, then is drawn
+        down by treasury-direct claim payments."""
+        p = load_config()
+        p["policy_bound"] = False
+
+        # Allocation-only ops keeps treasury positive; add a large claim
+        # in year 5 that exceeds escrow + equity, triggering treasury-direct.
+        rows = run_scenario(
+            "test excess reserve drawdown",
+            p,
+            p["cost_inflation"],
+            p["dues_growth"],
+            {(5, 0): 500_000},
+            years=5,
+            use_allocated_ops=True,
+        )
+
+        self.assertEqual(len(rows), 5)
+
+        # Year 4 (before the claim): excess_reserve should have accumulated
+        # 4 years of 4% allocation with no drawdowns (no claims yet).
+        row4 = rows[3]
+        self.assertEqual(int(row4["year"]), 4)
+        self.assertGreater(float(row4["excess_reserve"]), 0)
+
+        # Year 5 (with the claim): excess_reserve accumulates a 5th year of
+        # allocation, then is drawn down by treasury-direct.
+        row5 = rows[4]
+        self.assertEqual(int(row5["year"]), 5)
+
+        # The claim is $500k. Escrow starts year 5 at ~$239k (4 years of
+        # deposits + yield, below cap). Equity starts at ~$59k. So escrow +
+        # equity covers most of the $250k retention, leaving a small treasury
+        # advance. Above retention ($250k excess), no policy is bound so
+        # treasury-direct pays the rest.
+        self.assertGreater(float(row5["claim_from_treasury_direct"]), 0,
+                           msg="year 5 claim should produce treasury-direct payment")
+
+        # Exact expected-balance assertion:
+        #   year5_reserve = max(0, min(
+        #       year4_reserve + year5_excess_allocation - claim_from_treasury_direct,
+        #       max(year5_treasury_balance, 0)
+        #   ))
+        year5_excess_allocation = (
+            p["families"] * p["dues"] * (1 + p["dues_growth"]) ** 4 * 12 * p["excess_pct"]
+        )
+        expected = max(
+            0.0,
+            min(
+                float(row4["excess_reserve"])
+                + year5_excess_allocation
+                - float(row5["claim_from_treasury_direct"]),
+                max(float(row5["treasury_balance"]), 0.0),
+            ),
+        )
+        self.assertAlmostEqual(
+            float(row5["excess_reserve"]), expected, delta=5,
+            msg=f"year 5: excess_reserve {row5['excess_reserve']} != expected {expected:.2f}",
+        )
+
+        # excess_reserve must never exceed available cash.
+        self.assertLessEqual(
+            float(row5["excess_reserve"]), max(float(row5["treasury_balance"]), 0.0) + 1e-6,
+            msg="excess_reserve cannot exceed available treasury cash",
+        )
+
+    def test_excess_reserve_no_drawdown_without_claims(self):
+        """excess_reserve accumulates monotonically when no claims trigger
+        treasury-direct drawdown. The 4% allocation grows with dues growth."""
+        p = load_config()
+        p["policy_bound"] = False
+
+        rows = run_scenario(
+            "test excess reserve no claims",
+            p,
+            p["cost_inflation"],
+            p["dues_growth"],
+            {},
+            years=5,
+            use_allocated_ops=True,
+        )
+
+        self.assertEqual(len(rows), 5)
+
+        prev_reserve = 0.0
+        for row in rows:
+            year = int(row["year"])
+            reserve = float(row["excess_reserve"])
+            # Each year adds 4% of revenue, which grows with dues growth.
+            revenue = p["families"] * p["dues"] * (1 + p["dues_growth"]) ** (year - 1) * 12
+            expected_increment = revenue * p["excess_pct"]
+            self.assertAlmostEqual(
+                reserve, prev_reserve + expected_increment, delta=5,
+                msg=f"year {year}: excess_reserve {reserve} should accumulate "
+                    f"by {expected_increment:.2f} with no claims",
+            )
+            prev_reserve = reserve
 
 
 if __name__ == "__main__":
