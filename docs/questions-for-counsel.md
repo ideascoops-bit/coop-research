@@ -32,3 +32,8 @@ actuarial, insurance, or financial advice.
 4. Which claims are covered above retention, and what is the total policy limit,
    exclusion, and defense-cost treatment?
 5. Is the 4% allocation sufficient, and what are the commercial premium alternatives?
+
+**Review brief:** `docs/malpractice-funding-review-brief.md` summarizes the
+modeled six-layer claim waterfall, assumptions A-017–A-022, scenario results and
+uncovered exposures, and consolidated questions for broker, actuary, and counsel.
+F-001 (todo.md) remains open pending those external reviews.
