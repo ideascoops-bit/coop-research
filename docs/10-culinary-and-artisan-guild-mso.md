@@ -159,9 +159,11 @@ $$\vec{\alpha} = \begin{bmatrix} \alpha_{\text{producer}} \\ \alpha_{\text{ops}}
 * **$\alpha_{\text{reserve}} = 5\%$ (Capital Replacement Reserve)**: Dedicated fund for repairing or replacing commercial kitchen machinery and expanding equipment capacity.
 * **$\alpha_{\text{patronage}} = 10\%$ (Potential Patronage Allocation)**: A planning allocation for potential patronage distributions, subject to available net earnings, patronage records, governing documents, and tax review.
 
+**Source: 26 U.S.C. §§ 1381–1388 (Subchapter T); IRS Instructions for Form 1120-C. Review date: 2026-12-10. Not tax advice — patronage eligibility, written notices, cash-payment, per-patron-ledger, and deduction requirements require cooperative-tax counsel.**
+
 ### Patronage Dividend Distribution Formula
 
-At fiscal year-end, net surpluses in the patronage reserve are distributed to members according to their total patronage activity (a combination of kitchen hours booked $H_i$ and platform sales generated $S_i$):
+At fiscal year-end, net surpluses in the patronage reserve are proposed to be distributed to members according to their total patronage activity (a combination of kitchen hours booked $H_i$ and platform sales generated $S_i$):
 
 $$D_i = D_{\text{total}} \times \left( w_1 \frac{H_i}{\sum H} + w_2 \frac{S_i}{\sum S} \right)$$
 

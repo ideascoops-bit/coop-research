@@ -7,6 +7,15 @@
 
 This draft explores a possible pairing of a qualifying HDHP with a community-owned Direct Primary Care cooperative and Management Services Organization (MSO). It does not establish that a specific plan is catastrophic-only coverage or that co-op services lower costs.
 
+**Sources reviewed (current as of review date below):**
+- IRS Notice 2026-5, "Expanded Availability of Health Savings Accounts under the One, Big, Beautiful Bill Act (OBBBA)" (https://www.irs.gov/pub/irs-drop/n-26-05.pdf) — DPCSA rules under IRC § 223(c)(1)(E), monthly fee limits ($150 individual / $300 multi-individual), HSA reimbursement of DPCSA fees under § 223(d)(2)(C)(v)
+- IRS Rev. Proc. 2025-19, 2025-18 IRB 1430 — 2026 HSA contribution limits ($4,400 self-only / $8,750 family), HDHP minimum deductible ($1,700 self-only / $3,400 family), maximum out-of-pocket ($8,500 self-only / $17,000 family)
+- IRS Rev. Proc. 2026-24 — 2027 HSA contribution limits ($4,500 self-only / $9,000 family), HDHP minimum deductible ($1,750 self-only / $3,500 family), maximum out-of-pocket ($8,700 self-only / $17,400 family), DPCSA monthly fee limit ($150 individual / $300 multi-individual, unchanged from 2026)
+- IRC § 223 (Health Savings Accounts)
+- IRC § 213(d) (medical care definition)
+
+**Review date: 2026-12-10. This draft is not tax advice; HSA/DPCSA eligibility, qualified medical expense treatment, and deductible credit require confirmation by a qualified tax professional and the member's HSA trustee/plan.**
+
 ---
 
 ## 1. The Strategic Realignment: Turning HDHP Precarity into Family Capital
@@ -33,15 +42,30 @@ Under Internal Revenue Code § 223, eligible individuals enrolled in a qualifyin
 
 * **Pre-Tax Contributions**: Eligible HSA contributions generally receive the
   federal tax treatment described by IRC § 223, subject to eligibility limits,
-  employer rules, and state tax treatment.
+  employer rules, and state tax treatment. For calendar year 2026, the annual
+  contribution limit is $4,400 (self-only) or $8,750 (family); for calendar
+  year 2027, the limits are $4,500 (self-only) or $9,000 (family), per IRS
+  Rev. Proc. 2026-24. HDHP minimum deductibles for 2027 are $1,750
+  (self-only) / $3,500 (family); maximum out-of-pocket limits are $8,700
+  (self-only) / $17,400 (family).
 * **Growth**: HSA investment earnings and gains may receive tax treatment
   different from the HSA's cash balance; consult current IRS guidance.
 * **Withdrawals**: Withdrawals for qualified medical expenses may be tax-free,
   subject to current eligibility rules. DPC and DPCSA fee treatment must be
-  verified rather than assumed for every retainer.
+  verified rather than assumed for every retainer. Under § 223(d)(2)(C)(v) as
+  amended by OBBBA § 71308, DPCSA fees are treated as amounts paid for
+  qualified medical expenses that may be reimbursed by an HSA, but there is no
+  monthly dollar limit for reimbursement purposes (unlike the $150/$300 limit
+  for HSA eligibility).
 
 HSA balances generally remain in the account from year to year. Account fees,
 investment choices, eligibility, and distribution rules still apply.
+
+Sources: IRC § 223; IRS Rev. Proc. 2025-19; IRS Rev. Proc. 2026-24; IRS Notice
+2026-5.
+
+**Tax source review date: 2026-12-10 (2026 figures) and 2027 figures from
+IRS Rev. Proc. 2026-24. Not tax advice.**
 
 ---
 
@@ -130,20 +154,44 @@ The following is a scenario illustration, not a demonstrated financial outcome.
 To execute this model safely, the cooperative architecture must adhere strictly to federal tax law, state Direct Primary Care safe harbors, and Corporate Practice of Medicine (CPOM) regulations.
 
 ### IRS Code § 223 & DPC Compatibility
-For tax years beginning in 2026, IRS guidance allows certain DPC service
-arrangements without disqualifying HSA contribution eligibility, subject to
-service-definition and monthly fee limits (currently $150 per individual, or
-$300 for an arrangement covering more than one individual). Exceeding the limit
-may still allow HSA reimbursement of the fee while disqualifying HSA
-contributions during enrollment. These rules do not make every co-op retainer
-qualifying: the arrangement must meet the applicable primary-care definition,
-and the services and fees must be reviewed. See [IRS Notice 2026-5](https://www.irs.gov/pub/irs-drop/n-26-05.pdf)
-and the [IRS summary of 2026 HSA changes](https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-new-tax-benefits-for-health-savings-account-participants-under-the-one-big-beautiful-bill).
+For tax years beginning in 2026, IRS guidance allows certain direct primary care
+service arrangements (DPCSAs) without disqualifying HSA contribution eligibility,
+subject to service-definition and monthly fee limits (currently $150 per
+individual, or $300 for an arrangement covering more than one individual). These
+limits are adjusted annually for inflation for months beginning after December 31, 2026. For calendar year 2027, the monthly fee limits remain $150 per individual or $300 for an arrangement covering more than one individual (per IRS Rev. Proc. 2026-24).
+
+A DPCSA, for HSA purposes, is an arrangement under which an individual is
+provided medical care (as defined in IRC § 213(d)) consisting **solely** of
+primary care services provided by primary care practitioners (as defined in
+§ 1833(x)(2)(A) of the Social Security Act, determined without regard to clause
+(ii) thereof), if the **sole compensation** for such care is a fixed periodic
+fee. Primary care services do **not** include: (1) procedures that require the
+use of general anesthesia, (2) prescription drugs other than vaccines, or (3)
+laboratory services not typically administered in an ambulatory primary care
+setting.
+
+For HSA **eligibility** (whether the DPCSA disqualifies the individual from
+contributing): aggregate monthly fees exceeding $150/$300 disqualify the
+individual from HSA contributions while enrolled.
+
+For HSA **reimbursement** (whether the fee can be paid from HSA funds): there
+is **no monthly dollar limit** under § 223(d)(2)(C)(v); fees exceeding the
+eligibility limit may still be reimbursed tax-free from an HSA as qualified
+medical expenses, but the individual remains ineligible to make new HSA
+contributions while enrolled.
+
+DPCSA fees do **not** count toward the HDHP annual deductible or out-of-pocket
+maximum (IRS Notice 2026-5, Q-16).
+
+Sources: IRS Notice 2026-5; IRS Rev. Proc. 2025-19; IRC § 223(c)(1)(E),
+§ 223(d)(2)(C)(v).
 
 * **DPCSA Review**: Confirm that covered services, practitioners, periodic fee,
   and aggregate monthly fees satisfy the applicable DPCSA definition and limits.
 * **Separate Transactions**: Non-preventive procedures or specialized DME may
   require separate transactions and plan/IRS verification before HSA use.
+
+**Tax source review date: 2026-12-10. Not tax advice.**
 
 ### Corporate Practice of Medicine (CPOM) Legal Partitioning
 Where state law prohibits non-physician-owned corporations from practicing medicine, the cooperative operates as a non-clinical **Management Services Organization (MSO)**:

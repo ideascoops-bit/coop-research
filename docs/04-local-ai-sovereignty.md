@@ -187,6 +187,8 @@ requirements, and tax treatment remain subject to cooperative-tax review:
 - **Proposed 35% Class B/C allocation**: Possible allocation by patronage basis; outcome metrics alone do not establish patronage.
 - **Proposed 15% treasury allocation**: Modeled reserve; deductibility is not established.
 
+**Source: 26 U.S.C. §§ 1381–1388 (Subchapter T); IRS Instructions for Form 1120-C. Review date: 2026-12-10. Not tax advice — patronage eligibility, written notices, cash-payment, per-patron-ledger, and deduction requirements require cooperative-tax counsel.**
+
 ## 6. Multidisciplinary Governance & Anti-Oligarchy Safeguards
 
 To prevent technological or governance capture, the cooperative enforces a balanced, multi-stakeholder governance structure across three distinct membership classes.

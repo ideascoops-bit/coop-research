@@ -4,6 +4,25 @@
 enforceability, educational disbursement, and forgiveness treatment require
 cooperative-tax, employment/labor, and education-finance review.
 
+**Sources reviewed (current as of review date below):**
+- IRC § 223(d)(2)(C) (HSA reimbursement of qualified medical expenses) — not
+  directly applicable to scholarship forgiveness but relevant to health-related
+  educational funding
+- IRC § 117(a) (qualified scholarships exclusion) — scholarly forgiveness may
+  have tax implications requiring review. Section 117(d) addresses qualified
+  tuition reductions, not scholarships.
+- IRC § 139 (qualified disaster relief payments) — potential relevance to
+  emergency educational assistance
+- 26 U.S.C. § 162 (trade or business expenses) — employer educational
+  assistance program considerations under § 127
+- 26 U.S.C. § 127 (employer educational assistance) — up to $5,250/year
+  exclusion for employer-provided educational assistance (subject to annual
+  adjustment and plan requirements)
+
+**Review date: 2026-12-10. This draft is not tax, legal, or education-finance
+advice. Forgiveness terms, clawback, promissory note terms, and tax treatment
+require confirmation by qualified counsel.**
+
 ## 1. Purpose
 To eliminate educational debt barriers and anchor homegrown clinical and research talent within the community, the Cooperative Health Corps Education Trust sponsors local scholars pursuing accredited degrees in:
 * Medicine (`MD` or `DO`)

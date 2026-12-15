@@ -70,9 +70,13 @@ priority because they affect whether the concept is viable.
       the definitive scholar-forgiveness terms in `legal/04-health-corps-contract.md`
       and remaining Subchapter T claims in `docs/04-local-ai-sovereignty.md`,
       `docs/10-culinary-and-artisan-guild-mso.md`, and the embedded simulator
-      export with the counsel-review boundary. (The HSA copy now includes 2026
-      IRS DPCSA guidance and no longer promises deductible credit; source the
-      illustrative price table and obtain tax/plan review before marking done.)
+      export with the counsel-review boundary. (IRS Notice 2026-5 and Rev. Proc.
+      2025-19 sources added to HSA doc; DPCSA fee limits ($150 individual /
+      $300 multi-individual), HSA reimbursement under § 223(d)(2)(C)(v), and
+      plan-specific deductible treatment documented; unsupported insurer-portal
+      and guaranteed-credit claims already removed. Scholar-forgiveness and
+      Subchapter T sections labeled as proposed with source citations and
+      review dates. Tax/plan counsel review still required before marking done.)
 
 ## Phase 2 — Model and document consistency
 
