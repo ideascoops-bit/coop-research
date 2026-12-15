@@ -86,6 +86,7 @@ def load_config():
         "scholar_intake_cap": data["health_corps_sponsorship"]["funded_intake_policy"]["annual_scholar_intake_cap"],
         "require_full_commitment_reserve": data["health_corps_sponsorship"]["funded_intake_policy"]["require_reserve_for_full_commitment"],
         "funding_reserve_months": data["health_corps_sponsorship"]["funded_intake_policy"]["funding_reserve_months"],
+        "additional_funding_usd": data.get("additional_funding", {}).get("annual_usd", 0),
     }
 
 
@@ -307,6 +308,7 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
         indemnity_total = revenue * p["indemnity_pct"]
         indemnity_per_md = indemnity_total / p["physicians"]
         excess_allocation = revenue * p["excess_pct"]
+        additional_funding = p.get("additional_funding_usd", 0)
 
         # When no excess policy is bound, the 4% allocation stays with the
         # co-op and accumulates in a designated excess reserve (earmarked for
@@ -378,7 +380,7 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
         # claim_waterfall already reduced treasury for from_treasury_advance
         # and from_treasury_direct; uncovered is not paid from treasury. The
         # only remaining cash flow is the operating remainder.
-        remainder = revenue - ops - education - indemnity_total - excess_premium_paid
+        remainder = revenue - ops - education - indemnity_total - excess_premium_paid + additional_funding
         treasury += remainder
 
         # Earmarked excess cash is consumed when treasury pays claims directly.
@@ -423,6 +425,8 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
             "ops_vs_bucket": round(revenue * p["ops_pct"] - ops),
             "use_allocated_ops": use_allocated_ops,
             "cost_inflation": cost_inflation,
+            "salaries_usd": round(p["salaries"]),
+            "additional_funding_usd": round(additional_funding),
             "remainder_to_treasury": round(remainder),
             "claim_from_escrow": round(claim_detail["from_escrow"]),
             "claim_from_equity": round(claim_detail["from_equity"]),
@@ -463,9 +467,27 @@ def main():
     p_bound["policy_bound"] = True
     p_bound["tail_reserve_funded"] = True
 
+    # Scenario variants for operations-deficit analysis. Each is a shallow
+    # copy of the base config with one parameter changed. None represents a
+    # selected or funded approach; all are illustrative for review.
+    p_dues_275 = dict(p)
+    p_dues_275["dues"] = 275
+
+    p_dues_250 = dict(p)
+    p_dues_250["dues"] = 250
+
+    p_three_physicians = dict(p)
+    p_three_physicians["physicians"] = 3
+    p_three_physicians["salaries"] = (
+        3 * 260_000 + 2 * 95_000 + 1 * 110_000 + 3 * 75_000
+    )
+
+    p_funding_150k = dict(p)
+    p_funding_150k["additional_funding_usd"] = 150_000
+
     scenarios = [
         ("Allocation-only scenario (3% dues growth)", p, p["cost_inflation"], p["dues_growth"], {}),
-        ("Bottom-up ops, costs +3%, dues +3%, no claims", p, p["cost_inflation"], p["dues_growth"], {}),
+        ("Bottom-up ops, costs +3%, dues +3%, no claims (baseline)", p, p["cost_inflation"], p["dues_growth"], {}),
         ("Bottom-up ops, costs +5%, dues flat, no claims", p, 0.05, 0.0, {}),
         ("Bottom-up ops + $150k claim in year 4", p, p["cost_inflation"], p["dues_growth"], {(4, 0): 150_000}),
         ("Bottom-up ops + $400k claim in year 2", p, p["cost_inflation"], p["dues_growth"], {(2, 0): 400_000}),
@@ -475,6 +497,11 @@ def main():
         ("Bottom-up ops + policy bound + tail funded", p_bound, p["cost_inflation"], p["dues_growth"], {}),
         ("Bottom-up ops + policy bound + tail funded + aggregate exhaustion", p_bound, p["cost_inflation"], p["dues_growth"], {(2, 0): 2_000_000, (3, 1): 2_000_000, (4, 2): 2_000_000}),
         ("Bottom-up ops + policy bound + tail funded + per-claim limit", p_bound, p["cost_inflation"], p["dues_growth"], {(5, 0): 5_000_000}),
+        # Operations-deficit response scenarios (illustrative, not selected):
+        ("Bottom-up ops, $275/month dues, costs +3%, dues +3%", p_dues_275, p["cost_inflation"], p["dues_growth"], {}),
+        ("Bottom-up ops, $250/month dues, costs +3%, dues +3%", p_dues_250, p["cost_inflation"], p["dues_growth"], {}),
+        ("Bottom-up ops, 3 physicians, costs +3%, dues +3%", p_three_physicians, p["cost_inflation"], p["dues_growth"], {}),
+        ("Bottom-up ops, $150k/yr additional funding, costs +3%, dues +3%", p_funding_150k, p["cost_inflation"], p["dues_growth"], {}),
     ]
 
     all_rows = []

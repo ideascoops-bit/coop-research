@@ -447,7 +447,20 @@ class CashConservationTest(unittest.TestCase):
                 if use_allocated_ops:
                     expected_ops = revenue * p["ops_pct"]
                 else:
-                    expected_ops = ops_cost_year1(p) * (1 + cost_inflation) ** (year - 1)
+                    # Use salaries_usd from the CSV row so scenario-specific
+                    # staffing (e.g., 3 physicians) is reflected independently
+                    # of the base config loaded by load_config().
+                    salaries_usd = float(row["salaries_usd"])
+                    expected_ops_year1 = (
+                        salaries_usd
+                        + salaries_usd * p["payroll_tax"]
+                        + salaries_usd * p["benefits"]
+                        + p["facility"]
+                        + p["ehr"]
+                        + p["supplies_lab"]
+                        + p["legal_audit"]
+                    )
+                    expected_ops = expected_ops_year1 * (1 + cost_inflation) ** (year - 1)
                 ops_cost = float(row["ops_cost"])
                 self.assertAlmostEqual(
                     ops_cost, expected_ops, delta=5,
@@ -469,9 +482,11 @@ class CashConservationTest(unittest.TestCase):
                 ending_treasury = float(row["treasury_balance"])
 
                 # Remainder identity: remainder = revenue - ops - education
-                #   - indemnity - excess_premium_paid
+                #   - indemnity - excess_premium_paid + additional_funding
+                additional_funding_usd = float(row["additional_funding_usd"])
                 expected_remainder = (
                     revenue - ops_cost - education - indemnity - excess_premium_paid
+                    + additional_funding_usd
                 )
                 self.assertAlmostEqual(
                     remainder, expected_remainder, delta=5,

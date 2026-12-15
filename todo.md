@@ -49,8 +49,13 @@ priority because they affect whether the concept is viable.
       clamping or labeling them as surplus. (V2 shows a modeled $490,522
       year-one shortfall against the 62% operations allocation.)
 - [x] **F-003:** Reconcile allocations, operating costs, and cash balances to
-      revenue in the scenario model. (The budget still does not close; validate
-      assumptions and decide how to fund the gap.)
+      revenue in the scenario model. (Budget reconciled in V2 CSV; illustrative
+      response scenarios in docs/operations-deficit-scenarios.md — none
+      selected.)
+- [ ] **F-003:** Validate operating-cost assumptions and decide how to fund the
+      $490,522 year-one gap. (Dues increase, staffing reduction, and
+      additional-funding scenarios modeled; funding decision open for
+      operations, finance, and membership review.)
 - [ ] **F-004:** Have cooperative-tax counsel verify patronage eligibility,
       written notices, cash payments, per-patron allocations, escrow and reserve
       deductions, and scholar-debt treatment.
