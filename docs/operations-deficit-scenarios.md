@@ -149,7 +149,55 @@ changes this.
 
 ---
 
-## 5. Assumptions and Limitations
+## 5. Cost Assumption Benchmark Review
+
+Each line item in the year-one bottom-up operating budget was compared against
+credible, current public sources. No model values were changed as a result of
+this review; the comparison is for validation only.
+
+| Line item | Model value | External benchmark | Source | Confidence | Comparability limits |
+|---|---|---|---|---|---|
+| Physician compensation | $260,000/MD | MGMA 2025 median primary care: $329,543 (no direct link available — mark for follow-up); AMGA 2025 median primary care: $329,780 (https://amga.org/about-amga/newsroom/press-releases/2025/june/new-amga-survey-notes-significant-gains-in-physician-compensation); family medicine median ~$244,000 (no direct link available — mark for follow-up) | MGMA 2026 Provider Compensation & Productivity Data Report; AMGA 2025 Survey | Low | MGMA/AMGA medians span all primary care specialties and practice types; model value is ~21% below MGMA/AMGA primary care medians but ~6.6% ABOVE family medicine median ($244,000) |
+| Nutritionist compensation | $95,000/nutritionist | BLS OEWS May 2025 median dietitians/nutritionists: $76,400; ambulatory healthcare services: $78,230 (https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm) | BLS OEWS, May 2025 | Medium | BLS combines dietitians and nutritionists; clinical nutritionist role in a DPC setting may command a premium over the blended median |
+| Researcher compensation | $110,000/researcher | BLS OEWS May 2025 median social science research assistants: $61,990 (https://data.bls.gov/oesprofile/?areas=INDUSTRY%2CSTATE%2CMSA&major_group=190000&measure=01&occupation=194061&year=2025) | BLS OEWS, May 2025 | Low | BLS figure is for research assistants, not clinical outcomes researchers; model role is senior and requires separate benchmark |
+| RN/care coordinator compensation | $75,000/nurse | BLS OEWS May 2025 median RN: $97,550; ambulatory healthcare services: $91,230 (https://www.bls.gov/ooh/healthcare/registered-nurses.htm; https://data.bls.gov/oesprofile/?areas=INDUSTRY%2CSTATE%2CMSA&major_group=290000&measure=13&occupation=291141&year=2025) | BLS OEWS, May 2025 | Low | Model value ~23% below BLS RN median; likely understated for RN roles |
+| Employer payroll tax rate | 7.65% nominal | Employer FICA: 6.2% Social Security + 1.45% Medicare | IRS Publication 15 (https://www.irs.gov/publications/p15); SSA wage base (https://www.ssa.gov/oact/COLA/cbb.html) | assumed | Model year 2025. Social Security applies only up to 2025 wage base of $176,100; Medicare applies to all wages. For a $260,000 physician salary, effective rate is ~5.65% ($10,918.20 SS + $3,770.00 Medicare = $14,688.20), not 7.65%. Flat 7.65% overstates payroll tax by ~$5,201.80 per physician per year |
+| Benefits rate | 12% of wages | BLS Employer Costs for Employee Compensation (ECEC) reports benefits as ~25-40% of TOTAL compensation (https://www.bls.gov/ecec/), which includes legally required benefits (FICA, workers' comp, unemployment) that the model counts separately in payroll tax | BLS ECEC; Justworks, Valor Payroll | Low | Model's 12% is of wages only; BLS figure is of total compensation and includes legally required benefits counted separately in the model. Different denominators — not directly comparable without reconciliation |
+| Facility & admin cost | $109,000/yr | CBRE 2026 medical office asking rent: $25.40/SF nationally; 2,000 SF clinic ≈ $50,800/yr rent before CAM, utilities, insurance (no direct link available — mark for follow-up) | CBRE via KeyBank/Lorel Road, 2026 | Low | Model combines facility + admin; rent-only benchmark excludes CAM, utilities, janitorial, insurance |
+| EHR cost | $48,000/yr | EHR subscription $100-600/provider/month; 4 providers ≈ $4,800-28,800/yr (https://emrfinder.com/blog/emr-software-prices-in-2025/; https://riveraxe.com/ehr-software-cost-for-small-healthcare/; https://www.hipaajournal.com/how-much-does-emr-small-practice-cost/) | EMRFinder, RiverAxe, HIPAA Journal, EMR Guides, 2025-2026 | Medium | Model value plausible but excludes per-admin-user fees, implementation, training, data migration |
+| Supplies & lab cost | $90,000/yr | MGMA: clinical supplies $3-8/patient visit; XS Supply 2026 primary care: $6,625/month ($79,500/yr) (no direct link available — mark for follow-up) | Numetix/MGMA benchmarks; XS Supply clinic study, 2026 | Low | Model value plausible but requires patient-visit volume validation |
+| Legal & audit cost | $45,000/yr | Healthcare attorney $375-450/hour; CPA $500-3,000/yr tax return; HIPAA compliance audit $5,000-25,000 (no direct link available — mark for follow-up) | Colorado healthcare attorney survey (2025); ComplyAssistant HIPAA cost guide (2025); DPC Startup Kit | Low | Model value may be low for cooperative governance complexity; excludes HIPAA audit remediation |
+
+### Assumptions needing revision or more data
+
+**High priority (confidence: low):**
+- **A-026 RN/care coordinator compensation ($75,000):** Below BLS RN median ($97,550) by ~23%. Requires benchmark for care coordinator role in DPC/ambulatory setting.
+- **A-025 Researcher compensation ($110,000):** ~78% above BLS social science research assistant median ($61,990). Clinical outcomes researcher is a senior role; requires separate benchmark.
+- **A-028 Benefits rate (12%):** Below BLS ECEC range (25-40% of TOTAL compensation). BLS includes legally required benefits that the model counts separately in payroll tax; model's 12% is of wages only. Different denominators — not directly comparable without reconciliation. Requires benefits benchmark.
+- **A-023 Physician compensation ($260,000):** Below MGMA/AMGA primary care medians (~$329,500) by ~21%. ~6.6% ABOVE family medicine median (~$244,000). Requires staffing benchmark for DPC-specific physician compensation.
+
+**Medium priority (confidence: medium):**
+- **A-029 Facility & admin cost ($109,000):** Rent-only benchmark for 2,000 SF clinic is ~$50,800/yr; model combines facility + admin. Requires local market quote for CAM, utilities, janitorial, insurance, and admin overhead.
+
+**Low priority (confidence: high or medium):**
+- **A-027 Payroll tax rate (7.65%):** Model year 2025. Nominal rate but Social Security applies only up to 2025 wage base of $176,100; Medicare applies to all wages. For a $260,000 physician salary, effective rate is ~5.65%, not 7.65%. Source lacks direct citation — mark for follow-up. Excludes FUTA, SUTA, workers' comp.
+- **A-024 Nutritionist compensation ($95,000):** ~24% above BLS median but plausible for clinical nutritionist role.
+- **A-030 EHR cost ($48,000):** Plausible for 4 providers but requires vendor quote including admin-user fees.
+
+**Additional items flagged for follow-up (no direct source citation available):**
+- **A-031 Supplies & lab cost ($90,000):** Source lacks direct citation — mark for follow-up. Requires patient-visit volume validation against MGMA $3-8/patient visit benchmark.
+- **A-032 Legal & audit cost ($45,000):** Source lacks direct citation — mark for follow-up. May be low for cooperative governance complexity; requires CPA/attorney quote.
+
+### What this review does not establish
+
+* No model value has been changed as a result of this benchmark review.
+* All benchmark figures are national medians and may not reflect local (North Carolina) market conditions.
+* Benefits data excludes health insurance, retirement match, and PTO value, which would push the effective rate above 12%.
+* No funding scenario is selected or recommended.
+
+---
+
+## 6. Assumptions and Limitations
 
 - All scenarios use bottom-up ops cost (not the 62% allocation bucket) for
   year-1 cost, with 3% annual cost inflation thereafter.
@@ -167,7 +215,7 @@ changes this.
 
 ---
 
-## 6. What This Doc Does Not Establish
+## 7. What This Doc Does Not Establish
 
 * No scenario is selected, recommended, or funded.
 * No dues change, staffing change, or funding source has been approved.
@@ -178,7 +226,7 @@ changes this.
 
 ---
 
-## 7. Review Tracking
+## 8. Review Tracking
 
 F-003 checklist items (todo.md): **Open** — "validate assumptions and decide
 how to fund the gap." This doc presents illustrative scenarios only; no

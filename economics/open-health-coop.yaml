@@ -3,6 +3,7 @@ coop_identity:
   name: "Community Health Cooperative"
   jurisdiction: "US-NC"
   entity_type: "Multi-Stakeholder Cooperative + MSO"
+model_year: 2025
 
 membership_economics:
   target_member_families: 1000
@@ -159,3 +160,53 @@ assumption_metadata:
     confidence: modeled
     owner: risk
     review_required: "legal"
+  A-023:
+    source: "MGMA 2025 median primary care: $329,543; AMGA 2025 median primary care: $329,780; family medicine median ~$244,000. Model value below MGMA/AMGA primary care medians (~21% below); ~6.6% ABOVE family medicine median ($244,000). Requires staffing benchmark"
+    confidence: assumed
+    owner: operations
+    review_required: "operations"
+  A-024:
+    source: "BLS OEWS May 2025 median dietitians/nutritionists: $76,400; ambulatory healthcare services: $78,230. Model value ~24% above BLS median; plausible for clinical nutritionist role but requires benchmark"
+    confidence: assumed
+    owner: operations
+    review_required: "operations"
+  A-025:
+    source: "BLS OEWS May 2025 median social science research assistants: $61,990. Model value ~78% above research assistant median; clinical outcomes researcher is a senior role requiring separate benchmark"
+    confidence: assumed
+    owner: operations
+    review_required: "operations"
+  A-026:
+    source: "BLS OEWS May 2025 median RN: $97,550; ambulatory healthcare services: $91,230. Model value ~23% below BLS RN median; likely understated for RN roles"
+    confidence: assumed
+    owner: operations
+    review_required: "operations"
+  A-027:
+    source: "Nominal employer FICA: 6.2% Social Security + 1.45% Medicare. Social Security applies only up to 2025 wage base of $176,100; Medicare applies to all wages. For a $260,000 physician salary, effective rate is ~5.65%, not 7.65%. Requires wage-base-adjusted calculation"
+    confidence: assumed
+    owner: operations
+    review_required: "operations"
+  A-028:
+    source: "BLS Employer Costs for Employee Compensation (ECEC) reports benefits as ~25-40% of TOTAL compensation, which includes legally required benefits counted separately in payroll tax. Model's 12% is of wages only. Different denominators — not directly comparable without reconciliation"
+    confidence: assumed
+    owner: operations
+    review_required: "operations"
+  A-029:
+    source: "CBRE 2026 medical office asking rent: $25.40/SF nationally; 2,000 SF clinic ≈ $50,800/yr rent before CAM, utilities, insurance. Model value may be low for facility + admin combined; requires local market quote"
+    confidence: assumed
+    owner: operations
+    review_required: "operations"
+  A-030:
+    source: "EHR subscription $100-600/provider/month; 4 providers + staff ≈ $4,800-28,800/yr before admin users. Model value plausible but requires vendor quote"
+    confidence: assumed
+    owner: operations
+    review_required: "operations"
+  A-031:
+    source: "MGMA: clinical supplies $3-8/patient visit; XS Supply 2026: primary care $6,625/month ($79,500/yr). Model value plausible but requires volume-based validation"
+    confidence: assumed
+    owner: operations
+    review_required: "operations"
+  A-032:
+    source: "Healthcare attorney $375-450/hour; CPA $500-3,000/yr tax return; HIPAA audit $5,000-25,000. Model value plausible but may be low for cooperative governance complexity"
+    confidence: assumed
+    owner: operations
+    review_required: "operations"
