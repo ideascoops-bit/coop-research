@@ -107,9 +107,38 @@ broker, actuarial, and legal review.
 - **Year 1**: Escrow E_k = $54,000.00 | Retirement W_k = $0.00
 - **Year 3**: Escrow E_k = $168,566.40 | Retirement W_k = $0.00
 - **Year 5**: Escrow E_k = $250,000.00 (Cap Reached) | Retirement W_k = $42,481.42
-- **Year 10**: Escrow E_k = $250,000.00 | **Retirement W_k = $398,330.00** (reported by the current engine/CSV; model consistency still needs validation)
+- **Year 10**: Escrow E_k = $250,000.00 | **Retirement W_k = $398,329.78** (doc formula: constant $54,000/year deposit, equity compounded at 4%) | **Python V2 output: $442,201.82** (3% dues growth on indemnity, equity NOT compounded) | **Elixir engine default: $398,329.78** (fixed $225/month dues, equity compounded at 4%) | **Elixir engine with hypothetical growing dues: $486,170.69** (3% dues growth on indemnity, equity compounded at 4%)
 
----
+**Reconciliation note:** Three implementations produce different year-10 retirement equity figures depending on two independent modeling choices:
+
+| Implementation | Indemnity Deposit Growth | Equity Compounding | Year-10 Equity |
+|---|---|---|---|
+| Doc formula (`01-economic-engine.md`) | Constant $54,000/year | Yes (4%) | $398,329.78 |
+| Elixir engine default (fixed $225/mo dues) | Constant $54,000/year | Yes (4%) | $398,329.78 |
+| Python V2 model (`open-health-coop-v2.py`) | 3% dues growth | No | $442,201.82 |
+| Elixir engine with hypothetical growing dues | 3% dues growth | Yes (4%) | $486,170.69 |
+
+**Two sources of difference:**
+
+1. **Indemnity deposit growth**: The doc timeline and Elixir default assume a constant $54,000/year indemnity deposit per physician (no dues growth). The Python V2 model applies 3% annual dues growth, raising deposits from $54,000 (year 1) to $70,458 (year 10). Under dues growth with equity compounding (Elixir hypothetical), this adds $87,840.91 over the doc formula; under dues growth without equity compounding (Python V2), the net effect is +$43,872.04 after accounting for the equity-compounding difference.
+
+2. **Equity compounding**: The doc formula and Elixir engine compound retirement equity at 4% per year (`W_k(t) = W_k(t-1) × (1+r) + overflow_k(t)`). The Python V2 model does not compound equity (`equities[physician] += overflow`). Under dues growth, removing equity compounding decreases year-10 equity by $43,968.87 (Python V2 vs Elixir with growing dues).
+
+**Net effect comparison:**
+
+| Comparison | Difference | Explanation |
+|---|---|---|
+| Python V2 vs Doc | +$43,872.04 | Dues growth (+$87,840.91) outweighs loss from no equity compounding (-$43,968.87) |
+| Elixir growing dues vs Doc | +$87,840.91 | Both dues growth and equity compounding increase equity |
+| Elixir growing dues vs Python V2 | +$43,968.87 | Equity compounding increases equity under dues growth |
+
+**Sources and checks performed:**
+- `economics/open-health-coop-v2.py`: escrow compounds at yield + adds indemnity; equity adds overflow without compounding; CSV output column `md1_equity` = 442,202 at year 10
+- `coop_network/lib/coop/economic_engine.ex`: `monthly_dues: 225.0` default (no automatic dues growth); escrow compounds at yield + adds allocation; equity compounds at yield + adds overflow
+- `docs/01-economic-engine.md`: doc formula E_k(t) = E_k(t-1)×(1+r)+I_k-claims and W_k(t) = W_k(t-1)×(1+r)+overflow
+- Verified by manual recalculation: doc formula with constant $54K/year and equity compounding produces $398,329.78; Elixir default with fixed $225/month dues and equity compounding produces $398,329.78
+
+**F-003 status: OPEN** — Discrepancy documented; methodology decision pending. Reconciliation requires choosing whether (a) all implementations should match the doc/Elixir-default formula (constant deposits + compound equity → $398,329.78), (b) all should match the Python V2 model (dues growth + no equity compounding → $442,201.82), (c) all should match Elixir with growing dues (dues growth + equity compounding → $486,170.69), or (d) a fourth agreed methodology should be adopted across all three implementations.
 
 ## 4. Subchapter T Patronage Dividend Formula
 

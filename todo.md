@@ -106,8 +106,17 @@ priority because they affect whether the concept is viable.
       policy has been established;
       keep open.)
 - [ ] Reconcile year-10 retirement equity to the model output ($398,330 per the
-      review) or regenerate the model and correct all dependent figures. (The
-      economic-engine prose now matches the review; model consistency remains.)
+      review) or regenerate the model and correct all dependent figures. (DISCREPANCY
+      DOCUMENTED: methodology decision pending. Doc formula = constant $54K/year deposit
+      + equity compounded at 4% → $398,329.78. Elixir engine default (fixed $225/mo
+      dues) = same → $398,329.78. Python V2 model = 3% dues growth on indemnity +
+      equity NOT compounded → $442,201.82. Elixir engine with hypothetical growing dues
+      = 3% dues growth + equity compounded → $486,170.69. Two independent modeling
+      differences cause the gap: (1) dues growth on indemnity deposits (doc/Elixir
+      default use constant $54K; Python V2 uses 3% dues growth); (2) equity compounding
+      (doc + Elixir compound equity at 4%; Python V2 does not). Decision needed: align
+      all three implementations to one methodology. See docs/01-economic-engine.md
+      timeline table and reconciliation note.)
 - [x] Choose one supermajority rule and reconcile governance documents.
 - [ ] Define one forfeiture procedure requiring a finding after a hearing;
       specify restitution-first handling and apply it consistently in bylaws,
