@@ -426,6 +426,8 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
             "use_allocated_ops": use_allocated_ops,
             "cost_inflation": cost_inflation,
             "salaries_usd": round(p["salaries"]),
+            "payroll_tax_rate": p["payroll_tax"],
+            "benefits_rate": p["benefits"],
             "additional_funding_usd": round(additional_funding),
             "remainder_to_treasury": round(remainder),
             "claim_from_escrow": round(claim_detail["from_escrow"]),
@@ -503,6 +505,32 @@ def main():
         ("Bottom-up ops, 3 physicians, costs +3%, dues +3%", p_three_physicians, p["cost_inflation"], p["dues_growth"], {}),
         ("Bottom-up ops, $150k/yr additional funding, costs +3%, dues +3%", p_funding_150k, p["cost_inflation"], p["dues_growth"], {}),
     ]
+
+    # Sensitivity scenarios for operating-cost assumptions (illustrative, not selected).
+    # Each varies one assumption from the baseline; baseline values in `p` are unchanged.
+    p_phys_low = dict(p)
+    p_phys_low["salaries"] = 4 * 244_000 + 2 * 95_000 + 1 * 110_000 + 3 * 75_000
+    p_phys_high = dict(p)
+    p_phys_high["salaries"] = 4 * 330_000 + 2 * 95_000 + 1 * 110_000 + 3 * 75_000
+    p_rn_high = dict(p)
+    p_rn_high["salaries"] = 4 * 260_000 + 2 * 95_000 + 1 * 110_000 + 3 * 97_550
+    p_benefits_med = dict(p)
+    p_benefits_med["benefits"] = 0.25
+    p_benefits_high = dict(p)
+    p_benefits_high["benefits"] = 0.40
+    p_payroll_high = dict(p)
+    p_payroll_high["payroll_tax"] = 0.0965  # FICA 7.65% + FUTA 0.6% + SUTA ~1.4%
+
+    scenarios += [
+        ("Sensitivity: Physician comp low $244K/MD (family medicine median)", p_phys_low, p["cost_inflation"], p["dues_growth"], {}),
+        ("Sensitivity: Physician comp high $330K/MD (MGMA median primary care)", p_phys_high, p["cost_inflation"], p["dues_growth"], {}),
+        ("Sensitivity: RN comp high $97,550/RN (BLS median RN)", p_rn_high, p["cost_inflation"], p["dues_growth"], {}),
+        ("Sensitivity: Benefits rate medium 25% of wages (illustrative stress case)", p_benefits_med, p["cost_inflation"], p["dues_growth"], {}),
+        ("Sensitivity: Benefits rate high 40% of wages (illustrative stress case)", p_benefits_high, p["cost_inflation"], p["dues_growth"], {}),
+        ("Sensitivity: Payroll tax 9.65% of wages (assumed flat stress rate)", p_payroll_high, p["cost_inflation"], p["dues_growth"], {}),
+    ]
+
+    all_rows = []
 
     all_rows = []
     for name, p_cfg, cost_inflation, dues_growth, claims in scenarios:

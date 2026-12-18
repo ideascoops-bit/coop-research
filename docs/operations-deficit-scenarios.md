@@ -197,7 +197,41 @@ this review; the comparison is for validation only.
 
 ---
 
-## 6. Assumptions and Limitations
+## 6. Sensitivity Analysis: Operating-Cost Assumptions
+
+The table below shows sensitivity scenarios for four assumption categories with the widest uncertainty ranges. Each scenario varies one assumption from the baseline while holding all others constant. Baseline model values are **unchanged**; sensitivity values are illustrative only and require field validation before reliance.
+
+**Baseline (for reference):** Year-1 ops gap = -$490,522; Year-10 treasury balance = -$51,845.
+
+| Scenario | Year-1 Ops Gap | Year-10 Treasury Balance | Primary Driver | Source / Confidence |
+|---|---|---|---|---|
+| Baseline: Physician $260K/MD | -$490,522 | -$51,845 | — | Modeled |
+| Physician comp low: $244K/MD (family medicine median) | -$413,946 | $982,290 | -$16K/MD | MGMA/AMGA; PSD (family medicine) |
+| Physician comp high: $330K/MD (MGMA primary care median) | -$825,542 | -$3,892,474 | +$70K/MD | MGMA 2026 Provider Comp Report |
+| RN comp high: $97,550/RN (BLS median RN) | -$571,466 | -$979,769 | +$22,550/RN × 3 | BLS OEWS May 2025 |
+| Benefits rate medium: 25% of wages | -$693,972 | -$2,384,172 | +13 pts of wages | Illustrative stress case |
+| Benefits rate high: 40% of wages | -$928,722 | -$5,075,317 | +28 pts of wages | Illustrative stress case |
+| Payroll tax 9.65% of wages (flat stress case) | -$521,822 | -$410,665 | +~2 pts of wages | Assumed flat rate; actual payroll taxes vary with wage base and state SUTA |
+
+**Key observations:**
+
+* **Physician compensation is the most sensitive driver.** Moving from $260K to $330K/MD (+$280K total) deepens the year-1 gap by $335K and swings year-10 treasury from -$52K to -$3.9M.
+* **Benefits rate has the largest absolute impact.** Moving from 12% to 40% of wages adds $282K to year-1 costs and swings year-10 treasury from -$52K to -$5.1M. These are illustrative stress cases: BLS reports benefits as a share of *total compensation* (including legally required items counted separately in payroll tax), while the model's rate is applied to *wages only*. The two bases are not directly comparable without reconciliation.
+* **RN compensation** has a smaller absolute impact because there are only 3 RNs, but moving to BLS median still deepens the year-1 gap by $81K.
+* **Payroll tax** (9.65% as an assumed stress rate) adds ~$31K/year relative to the baseline 7.65% FICA rate. This rate is illustrative only: it applies a flat 9.65% to all wages, whereas actual FICA Social Security (6.2%) applies only up to the 2025 wage base of $176,100 per employee, Medicare applies to all wages at 1.45%, and state unemployment (SUTA) rates vary by state. Actual payroll tax calculations would compute FICA, FUTA, and SUTA separately per employee.
+
+**Weak or missing data:**
+
+* Physician compensation: MGMA/AMGA medians span all primary care specialties; DPC-specific compensation may differ. Family medicine median ($244K) is the closest specialty match but still requires DPC-specific validation.
+* RN compensation: BLS median ($97,550) is for all RNs, not specifically care coordinators in DPC settings. Actual DPC care coordinator pay may be lower.
+* Benefits rate: BLS ECEC reports benefits as a share of *total compensation* (which includes legally required benefits counted separately in the model's payroll tax line). The model applies 12% of *wages only*. These are different bases and cannot be compared directly without reconciling benefit structure details. The 25% and 40% sensitivity cases are illustrative stress values, not BLS-derived bounds.
+* Payroll tax: The 7.65% FICA rate is statutory, but the effective rate for a $260K physician is ~5.65% due to the Social Security wage base cap. A 9.65% rate is used as an illustrative stress case only — actual payroll taxes vary with employee wage bases and state SUTA rates.
+
+**All sensitivity cases are illustrative.** No scenario is selected, recommended, or funded.
+
+---
+
+## 7. Assumptions and Limitations
 
 - All scenarios use bottom-up ops cost (not the 62% allocation bucket) for
   year-1 cost, with 3% annual cost inflation thereafter.
@@ -215,7 +249,7 @@ this review; the comparison is for validation only.
 
 ---
 
-## 7. What This Doc Does Not Establish
+## 8. What This Doc Does Not Establish
 
 * No scenario is selected, recommended, or funded.
 * No dues change, staffing change, or funding source has been approved.
@@ -226,7 +260,7 @@ this review; the comparison is for validation only.
 
 ---
 
-## 8. Review Tracking
+## 9. Review Tracking
 
 F-003 checklist items (todo.md): **Open** — "validate assumptions and decide
 how to fund the gap." This doc presents illustrative scenarios only; no

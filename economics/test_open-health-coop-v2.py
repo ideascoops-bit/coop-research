@@ -447,14 +447,17 @@ class CashConservationTest(unittest.TestCase):
                 if use_allocated_ops:
                     expected_ops = revenue * p["ops_pct"]
                 else:
-                    # Use salaries_usd from the CSV row so scenario-specific
-                    # staffing (e.g., 3 physicians) is reflected independently
-                    # of the base config loaded by load_config().
+                    # Use salaries_usd, payroll_tax_rate, benefits_rate from the CSV row
+                    # so scenario-specific values (e.g., sensitivity scenarios)
+                    # are reflected independently of the base config loaded by
+                    # load_config().
                     salaries_usd = float(row["salaries_usd"])
+                    payroll_tax_rate = float(row["payroll_tax_rate"])
+                    benefits_rate = float(row["benefits_rate"])
                     expected_ops_year1 = (
                         salaries_usd
-                        + salaries_usd * p["payroll_tax"]
-                        + salaries_usd * p["benefits"]
+                        + salaries_usd * payroll_tax_rate
+                        + salaries_usd * benefits_rate
                         + p["facility"]
                         + p["ehr"]
                         + p["supplies_lab"]
