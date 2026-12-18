@@ -303,12 +303,9 @@ defmodule Coop.EconomicEngine do
           residual_to_treasury = available_amount - restitution_paid
           updated_treasury = state.treasury_balance + residual_to_treasury
 
-          updated_physicians =
-            Map.put(state.physicians, physician_id, %PhysicianAccount{id: physician_id})
-
           %{
             state
-            | physicians: updated_physicians,
+            | physicians: Map.put(state.physicians, physician_id, %PhysicianAccount{id: physician_id}),
               treasury_balance: updated_treasury,
               cumulative_restitution_paid: state.cumulative_restitution_paid + restitution_paid,
               cumulative_restitution_shortfall:

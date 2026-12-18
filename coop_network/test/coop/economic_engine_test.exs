@@ -53,9 +53,10 @@ defmodule Coop.EconomicEngineTest do
 
     result = EconomicEngine.enforce_fraud_trigger(state, 1, 40_000.0, :confirmed)
 
-    assert result.treasury_balance == 110_000.0
+    # Restitution paid first; residual account balance goes to treasury
     assert result.physicians[1].escrow_balance == 0.0
     assert result.physicians[1].retirement_equity == 0.0
+    assert result.treasury_balance == 110_000.0
     assert result.cumulative_restitution_paid == 40_000.0
     assert result.cumulative_restitution_shortfall == 0.0
   end
@@ -81,6 +82,9 @@ defmodule Coop.EconomicEngineTest do
 
     assert result.cumulative_restitution_paid == 150_000.0
     assert result.cumulative_restitution_shortfall == 50_000.0
+    # Both escrow and equity fully depleted
+    assert result.physicians[1].escrow_balance == 0.0
+    assert result.physicians[1].retirement_equity == 0.0
   end
 
   test "pays a claim from escrow, retention gap, excess coverage, and uncovered loss" do
