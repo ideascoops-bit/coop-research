@@ -89,7 +89,12 @@ or should each document maintain its own trigger conditions?
 
 - **No document-level changes** may be made until governance and counsel review.
 - **No code changes** may be made to the Elixir engine or simulator until governance and counsel decide.
-- **No emulator or simulator changes** may be made until governance and counsel decide.
+# Decisions Required
+
+### 4.1 Residual Balance Disposition
+**Decision:** After paying restitution from escrow and equity, should the remaining balance:
+- **(a)** Transfer to the Cooperative Treasury (current Elixir engine and simulator behavior), or
+- **(b)** Remain with the physician (alternative design consistent with permissive “may be retained” language in bylaws)
 - F-005 remains **open** until these decisions are made.
 
 ---
