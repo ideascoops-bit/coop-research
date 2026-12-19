@@ -47,7 +47,17 @@ adoption.
 | YAML Config (`malpractice_ring_fence.misconduct_trigger`) | N/A (config field) | Yes ("Written adjudicator or arbitration-panel finding after a hearing") | N/A |
 | Elixir Engine (`enforce_fraud_trigger`) | Function call with `finding_status = :confirmed` | Yes (`:confirmed` flag required) | Caller-supplied; not verified by engine |
 
-**Inconsistency:** The Legal Architecture document's introductory text references "felony conviction" but its operative language requires only a "hearing" and "written finding." No other document requires a criminal conviction—all require a hearing and written finding only.
+**Trigger Differences:** The trigger conditions differ across documents:
+
+- **Bylaws (Art. V):** Criminal conduct, intentional fraud, billing/data falsification, gross willful malice
+- **Member Agreement (§3):** Claims arising from clinical diagnosis/treatment/advice
+- **PLLC-MSA (§3):** Criminal act, intentional sexual/physical misconduct, fraud, gross willful malice
+- **Legal Architecture (§4):** Criminal act, fraud, bylaw breach
+- **AI Sovereignty (§6.2):** Intentional data falsification, gross malice
+- **Academic Papers (§3):** Not explicitly specified (implied hearing)
+- **Malpractice Risk Pool:** Felony, intentional fraud, gross malice
+
+The trigger scope varies across documents, and no single definition of "misconduct" applies across all documents.
 
 ---
 
@@ -142,7 +152,7 @@ Both escrow and equity are always zeroed out after the claim is processed, regar
 | # | Issue | Documents Involved | Recommended Resolution |
 |---|---|---|---|
 | 1 | Elixir engine zeroes both escrow and equity accounts after claim payment; transfers residual to treasury | `economic_engine.ex` vs. `legal/01-articles-and-bylaws.md` | Governance decision: decide whether residual balance should transfer to treasury (current implementation) or remain with physician |
-| 2 | Legal Architecture mentions "felony conviction" but then requires only "hearing" | `02-legal-architecture.md` internal inconsistency | Clarify: hearing + written finding, not conviction |
+| 2 | Trigger scope varies across documents: Legal Architecture covers criminal act/fraud/bylaw breach; Malpractice Risk Pool covers felony/intentional fraud/gross malice | `02-legal-architecture.md` vs `docs/open-health-coop/malpractice-risk-pool.md` | Document trigger scope consistently; align definition after review |
 | 3 | Different terminology across documents ("restitution-first", "restitution-first distribution", "restitution paid first") | All documents | Standardize on "restitution-first" |
 | 4 | No document specifies state-specific SUTA/payroll tax interaction with malpractice retentions | `economics/open-health-coop.yaml` vs. `assumptions.md` | Document as assumption requiring specialist review |
 

@@ -118,12 +118,12 @@ priority because they affect whether the concept is viable.
       all three implementations to one methodology. See docs/01-economic-engine.md
       timeline table and reconciliation note.)
 - [x] Choose one supermajority rule and reconcile governance documents.
-- [ ] Define one forfeiture procedure requiring a finding after a hearing;
+- [ ] **F-005:** Define one forfeiture procedure requiring a finding after a hearing;
       specify restitution-first handling and apply it consistently in bylaws,
-      agreements, papers, YAML, and code. (Language is aligned; implementation
-      requires a caller-supplied `:confirmed` flag and reports restitution
-      shortfalls, but does not verify a hearing record; remaining overlays and
-      broader due-process coverage still need audit.)
+      agreements, papers, YAML, and code. (Trigger scope varies across documents;
+      see the forfeiture audit. The code requires a caller-supplied `:confirmed`
+      flag but does not verify a hearing record. Further due-process review remains
+      open.)
 - [x] Correct scholar vesting to 20% of principal per completed service year;
       align clawback and code behavior. (The engine now uses explicit contract
       principal when provided, otherwise assumes five annual stipends; actual
