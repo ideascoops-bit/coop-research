@@ -83,23 +83,38 @@ balances after restitution is paid — this is a governance decision that requir
 **Decision:** Should a single definition of "misconduct" be established across all documents,
 or should each document maintain its own trigger conditions?
 
+### 4.3 Hearing and Written-Finding Safeguards
+**Decision:** Should every forfeiture or restitution action require:
+- **(a)** A hearing before an adjudicator or arbitration panel before any escrow or equity is debited?
+- **(b)** A written finding of misconduct before any residual balance is transferred to the Cooperative Treasury?
+
+**4.3.1 Separate review item — Excess liability layer (not an F-005 matter)**
+
+Whether an excess-liability policy pays any amount above the retention, and whether a hearing is required before such payment, is governed by the policy coverage terms and requires broker/carrier review. Whether an internal malpractice hearing affects excess-liability coverage is **not** an F-005 forfeiture decision — this question belongs with the broker/carrier specialist, not with F-005 forfeiture governance.
+
+### 4.4 Documents and Code to Update After Approval
+
+Once governance and counsel make decisions on Sections 4.1–4.3, the following files and code need updating:
+
+| File/Location | Current State | Change Required After Approval |
+|---|---|---|
+| `docs/open-health-coop/legal/01-articles-and-bylaws.md` (Art. V) | "Only the amount remaining after restitution may be retained..." | Update if residual-balance disposition changes |
+| `docs/open-health-coop/legal/02-member-agreement.md` (§3) | Not specified beyond restitution-first distribution | May need hearing/safeguards language |
+| `docs/open-health-coop/legal/03-practitioner-pllc-msa.md` (§3) | "Only the remainder may be retained by the Cooperative." | May need alignment |
+| `docs/02-legal-architecture.md` (§4) | "Only amounts remaining after restitution may be retained..." | May need alignment |
+| `docs/04-local-ai-sovereignty.md` (§6.2) | "Only residual account balances may be retained by the treasury." | May need alignment |
+| `docs/07-academic-research-papers.md` (§3) | "Only balances remaining after restitution may be retained..." | May need alignment |
+| `docs/open-health-coop/malpractice-risk-pool.md` | "Only the remainder may be retained by the Cooperative." | May need alignment |
+| `economics/open-health-coop.yaml` (`malpractice_ring_fence.misconduct_trigger`) | "restitution first, then remaining balance may go to treasury" | May need alignment |
+| `coop_network/lib/coop/economic_engine.ex` (`enforce_fraud_trigger/4`) | Zeroes both escrow and equity; transfers residual balance to treasury | Code change required if residual disposition changes |
+| `coop_network/priv/static/co-op-explorer.html` | Transfers residual account balance to treasury after paying restitution; zeroes both accounts | Code change required if residual disposition changes |
+
 ---
 
 ## 5. Constraints
 
 - **No document-level changes** may be made until governance and counsel review.
 - **No code changes** may be made to the Elixir engine or simulator until governance and counsel decide.
-# Decisions Required
-
-### 4.1 Residual Balance Disposition
-**Decision:** After paying restitution from escrow and equity, should the remaining balance:
-- **(a)** Transfer to the Cooperative Treasury (current Elixir engine and simulator behavior), or
-- **(b)** Remain with the physician (alternative design consistent with permissive “may be retained” language in bylaws)
-- F-005 remains **open** until these decisions are made.
-
----
-
-## 6. Review Tracking
 
 **F-005 checklist item (todo.md): OPEN** — "Define one forfeiture procedure requiring a
 finding after a hearing; specify restitution-first handling and apply it consistently in
