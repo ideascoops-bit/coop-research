@@ -92,7 +92,16 @@ or should each document maintain its own trigger conditions?
 
 Whether an excess-liability policy pays any amount above the retention, and whether a hearing is required before such payment, is governed by the policy coverage terms and requires broker/carrier review. Whether an internal malpractice hearing affects excess-liability coverage is **not** an F-005 forfeiture decision — this question belongs with the broker/carrier specialist, not with F-005 forfeiture governance.
 
-### 4.4 Documents and Code to Update After Approval
+### 4.4 Decision Record Table
+
+| Decision Item | Current State | Decision | Rationale | Approver | Date |
+|---|---|---|---|---|---|
+| Residual Balance Disposition | Elixir engine and simulator transfer residual balance to treasury; bylaws use permissive "may" language | | | | |
+| Trigger Conditions | Varies across documents; no single definition of "malpractice misconduct" applies | | | | |
+| Hearing Before Forfeiture/Restitution | Elixir engine requires a caller-supplied `:confirmed` flag before debiting escrow/equity, but does not verify that a hearing actually occurred | | | | |
+| Written Finding Before Residual Transfer | Elixir engine transfers residual balance to treasury without requiring a written finding of misconduct | | | | |
+
+### 4.5 Documents and Code to Update After Approval
 
 Once governance and counsel make decisions on Sections 4.1–4.3, the following files and code need updating:
 
