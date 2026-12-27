@@ -103,7 +103,9 @@ def load(units_path=UNITS, evidence_path=EVIDENCE):
 def table():
     units, state, _ = load()
     lines = ["| Unit | Question | Skill that helps | Decides | State |", "|---|---|---|---|---|"]
-    lines += [f"| `{i}` | {u['question']} | {u['skill']} | {u['decides']} | {state[i]} |" for i, u in units.items()]
+    link = "https://github.com/ideascoops-bit/coop-research/issues/{}"
+    names = {i: f"[{i}]({link.format(u['issue'])})" if u.get("issue") else f"`{i}`" for i, u in units.items()}
+    lines += [f"| {names[i]} | {u['question']} | {u['skill']} | {u['decides']} | {state[i]} |" for i, u in units.items()]
     return "\n".join(lines) + "\n"
 
 

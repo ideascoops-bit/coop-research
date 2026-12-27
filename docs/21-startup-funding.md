@@ -49,6 +49,18 @@ The [draft pitch](12-coop-accelerator-pitch-thesis.md) follows these terms.
   covers New England and New York, not North Carolina.
 - **Research funders.** The open evidence work suits universities and foundations.
 
+## Pay for the upkeep, not just the launch
+
+[Precious Plastic](https://youtu.be/6_gevWXgASo?t=1130) gave its workshop plans away and
+inspired a worldwide community. The organisation says it never found a way to pay for that work
+in ten years, and nearly closed more than once. It now asks supporters for a small monthly
+payment. This project has the same weakness today. Before growing, it needs:
+
+- A named person or group responsible for keeping each blueprint current
+- A yearly upkeep budget, published
+- Income that does not depend on one funder: small memberships, co-op contributions or
+  paid help with setup
+
 ## What to ask for first
 
 | Stage | Amount | Buys | Proof before moving on |

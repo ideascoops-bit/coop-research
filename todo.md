@@ -13,7 +13,7 @@ priority because they affect whether the concept is viable.
 - [x] Add source-quality metadata consistently to bibliography entries and
       remove the repository self-citation. (All 23 citation-index entries now
       have a quality label; the labels themselves may still need source review.)
-- [ ] Add issue links to the findings tracker when corresponding issues exist.
+- [x] Add issue links to the findings tracker when corresponding issues exist.
 
 ## Phase 1 — Launch-critical design
 
@@ -104,8 +104,8 @@ priority because they affect whether the concept is viable.
       and remove its duplicate (F-014).
 - [ ] Interview five co-ops and count reachable customers before any pitch (C-55).
 - [x] Write a welcoming front door for new contributors. (`WHY.md`, README opening.)
-- [ ] Add the videos from `video-inspiration.md` to `WHY.md`, each with the claim it
-      leads to, using the steps in `docs/22-open-verification.md`. (The file was empty on 2026-12-26.)
+- [x] Add the videos to `WHY.md`, each with the claim it leads to. (C-59 to C-61.)
+- [ ] Add the founder's own story, and a personal line for each video, to `WHY.md`.
 - [ ] Have counsel review the draft clauses in `docs/18-protective-charter.md`, then
       merge the approved ones into the bylaws.
 - [ ] Decide the federation's aid rules: limit, conditions and minimum network size.
@@ -127,6 +127,10 @@ priority because they affect whether the concept is viable.
 - [x] Build a website with an interactive model. (`site/`, checked by `verify.py`.)
 - [ ] Turn on GitHub Pages, then link the site from the README and the repository page.
 - [ ] Check the project's video and audio against `docs/26-media-checklist.md`.
+- [x] Post the open questions as public issues. (#1 to #12.)
+- [ ] Build one complete **starter kit** (plans, budget, legal forms, training, checklist) for
+      a single blueprint, before widening the library.
+- [ ] Decide who maintains the blueprints and how that is paid for (document 21).
 - [ ] Upload them to YouTube, then link them from `WHY.md` and the website.
 - [ ] After the upload, remove the large media files from the main download, keeping
       copies on a GitHub release page.

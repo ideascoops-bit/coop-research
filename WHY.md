@@ -67,12 +67,24 @@ will check your work, just as you can check theirs.
 
 ## Voices that inspired us
 
-Talks and films that made us want to start. They are here to move you. The last column shows
-what we are doing to find out whether each idea holds up.
+Films that made us want to start. They are here to move you. The last column shows how we
+are finding out whether each idea holds up.
 
-| Watch | Why it moved us | The idea we are testing |
+| Watch | What it shows | The idea we are testing |
 |---|---|---|
-| *First videos coming soon* | | |
+| [We found a new way to recycle](https://youtu.be/6_gevWXgASo) (Precious Plastic, 21 min) | A recycling workshop that began in a garage. The makers gave away every drawing, floor plan and lesson, and people opened their own around the world. [Start at 11:50](https://youtu.be/6_gevWXgASo?t=710) | Can free starter kits help small workshops spread **and last**? |
+| [Inside Thailand's 100% Self Sufficient Farms](https://youtu.be/cPl9qEf0Pc8) (Andrew Millison, 20 min) | Families and schools turning worn-out land into ponds, rice, fruit and forest on a few acres. [Start at 10:40](https://youtu.be/cPl9qEf0Pc8?t=640) | Can a few well-planned acres feed a family and cut its debts? |
+| [The Shipping Container Factory that Makes Houses](https://youtu.be/pofsHXUo2DQ) (S3, 14 min) | A small factory that ships in containers and makes house parts that beginners can assemble. [Start at 3:41](https://youtu.be/pofsHXUo2DQ?t=221) | Can local factories build homes for less, and could a community own one? |
+
+**What they share:** nobody waited for one giant project. Each made something small that
+could be copied. That is what we want our blueprints to be.
+
+**What they also teach:** Precious Plastic says that in ten years it never found a way to pay
+for its free work, and came close to closing more than once. Giving plans away is
+not enough. Someone has to be paid to look after them.
+
+These films were made by the projects or by people who admire them. Cuby is a private
+company, not a co-op, and none of the three is connected with us.
 
 Know one that belongs here? Open an issue with the link and one sentence on why it stayed
 with you.

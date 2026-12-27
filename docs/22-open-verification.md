@@ -48,23 +48,27 @@ From [`work-units.yaml`](work-units.yaml), with the most important first:
 <!-- units:start -->
 | Unit | Question | Skill that helps | Decides | State |
 |---|---|---|---|---|
-| `W-01` | What share of sales do small manufacturing or service firms pay out as owner profit? | Accounting | `worker_margin` | open |
-| `W-02` | How many dollars of own capital does a worker-owned firm hold per $1 of yearly sales? | Accounting or co-op finance | `worker_equity` | open |
-| `W-03` | How much higher (or lower, if negative) are a worker co-op's costs than a similar firm's, as a share of sales? | Economics | `worker_penalty` | open |
-| `W-04` | Would typical households invest about $200 a year in local co-op shares? | Survey research | C-09 | open |
-| `W-05` | How far above market rent would a newly bought cost-rent building start? (0.10 = 10%) | Property finance | `housing_premium` | open |
-| `W-06` | What share of its loan book does an established co-op loan fund lose each year? | Community lending | Fund loss rate | open |
-| `W-07` | Can a single North Carolina housing or worker co-op raise money from residents under G.S. 78A-17.1, which appears closed to investment funds? | Securities law | Fund launch | open |
-| `W-08` | Can members of a North Carolina co-op be stopped from repealing an asset lock? | Co-op law | Charter clause 1 | open |
-| `W-09` | Does loi 47-1775 art. 19 nonies bar a SCIC from paying ristournes? | French co-op law | C-21 | open |
-| `W-10` | May a SCIC reimburse members' medical surcharges without insurer authorisation? | French insurance law | C-27 | open |
-| `W-11` | What share of Italian worker buyouts under the Marcora law survived five years? | Economic history | Document 19, gap 2 | open |
-| `W-12` | Is income inequality lower in regions with many co-ops, after allowing for other causes? | Economics | C-43 | open |
+| [W-01](https://github.com/ideascoops-bit/coop-research/issues/1) | What share of sales do small manufacturing or service firms pay out as owner profit? | Accounting | `worker_margin` | open |
+| [W-02](https://github.com/ideascoops-bit/coop-research/issues/2) | How many dollars of own capital does a worker-owned firm hold per $1 of yearly sales? | Accounting or co-op finance | `worker_equity` | open |
+| [W-03](https://github.com/ideascoops-bit/coop-research/issues/3) | How much higher (or lower, if negative) are a worker co-op's costs than a similar firm's, as a share of sales? | Economics | `worker_penalty` | open |
+| [W-04](https://github.com/ideascoops-bit/coop-research/issues/4) | Would typical households invest about $200 a year in local co-op shares? | Survey research | C-09 | open |
+| [W-05](https://github.com/ideascoops-bit/coop-research/issues/5) | How far above market rent would a newly bought cost-rent building start? (0.10 = 10%) | Property finance | `housing_premium` | open |
+| [W-06](https://github.com/ideascoops-bit/coop-research/issues/6) | What share of its loan book does an established co-op loan fund lose each year? | Community lending | Fund loss rate | open |
+| [W-07](https://github.com/ideascoops-bit/coop-research/issues/7) | Can a single North Carolina housing or worker co-op raise money from residents under G.S. 78A-17.1, which appears closed to investment funds? | Securities law | Fund launch | open |
+| [W-08](https://github.com/ideascoops-bit/coop-research/issues/8) | Can members of a North Carolina co-op be stopped from repealing an asset lock? | Co-op law | Charter clause 1 | open |
+| [W-09](https://github.com/ideascoops-bit/coop-research/issues/9) | Does loi 47-1775 art. 19 nonies bar a SCIC from paying ristournes? | French co-op law | C-21 | open |
+| [W-10](https://github.com/ideascoops-bit/coop-research/issues/10) | May a SCIC reimburse members' medical surcharges without insurer authorisation? | French insurance law | C-27 | open |
+| [W-11](https://github.com/ideascoops-bit/coop-research/issues/11) | What share of Italian worker buyouts under the Marcora law survived five years? | Economic history | Document 19, gap 2 | open |
+| [W-12](https://github.com/ideascoops-bit/coop-research/issues/12) | Is income inequality lower in regions with many co-ops, after allowing for other causes? | Economics | C-43 | open |
+| `W-13` | What share of Precious Plastic workspaces were still running three years after opening? | Community workshops | C-59 | open |
+| `W-14` | Do small farms using Khok Nong Na earn more, or owe less, than similar farms nearby? | Farm economics | C-60 | open |
+| `W-15` | What does a finished Cuby home cost per square foot in the US, from a source other than the company? | Construction costs | C-61 | open |
 <!-- units:end -->
 
 ## Take part
 
-1. Pick a unit and open a "Claim a work unit" issue.
+1. Pick a unit and comment on its issue. If it has no link yet, open a "Claim a work unit"
+   issue.
 2. Research it, with AI if you like.
 3. Add one file under [`evidence/`](../evidence/README.md).
 4. Run `python3 verify.py` and open a pull request.

@@ -91,6 +91,13 @@ claims:
      claim: "Physician posts, not money, limit how many scholars a health co-op can take"}
   - {id: C-58, verdict: untested, where: [docs/26-media-checklist.md],
      claim: "The project video's figure of 0.86% and its slide 'Why Cash Transfers Fail' are supported by evidence"}
+  # --- ideas from videos (WHY.md) ---
+  - {id: C-59, verdict: untested, where: [WHY.md],
+     claim: "Free, complete starter kits let small workshops spread and last"}
+  - {id: C-60, verdict: untested, where: [WHY.md],
+     claim: "A few acres designed as a whole can feed a family and cut its debts"}
+  - {id: C-61, verdict: untested, where: [WHY.md],
+     claim: "Small local factories let less experienced crews build homes for less"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (search summary)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
