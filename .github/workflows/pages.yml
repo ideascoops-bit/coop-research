@@ -12,6 +12,8 @@ concurrency:
   group: pages
 jobs:
   deploy:
+    # Skipped until the repository owner turns on GitHub Pages.
+    if: github.event.repository.has_pages
     runs-on: ubuntu-latest
     environment:
       name: github-pages
