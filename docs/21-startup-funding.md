@@ -37,10 +37,7 @@ public". Today the project has a prototype and no customers, so a pilot comes fi
 4. **Price protection.** Fees are published, and co-op customers have a voice in changes.
 5. **A path to ownership.** Co-ops can buy the company, or a stake, at an agreed formula.
 
-[Document 12](12-coop-accelerator-pitch-thesis.md) breaks the first rule. It promises
-investors "zero churn" and an "unbreakable incentive" to stay. A careful investor will
-question that, and members should reject it. Its $180,000 yearly fee also takes 6.7% of a
-health co-op's dues when that co-op has no surplus. Rewrite it before any pitch (F-014).
+The [draft pitch](12-coop-accelerator-pitch-thesis.md) follows these terms.
 
 ## Other sources to approach
 

@@ -27,14 +27,14 @@ claims:
   - {id: C-09, verdict: untested, where: [README.md],
      claim: "Enough people would join, invest in and competently run co-ops at the modelled scale"}
   # --- the health node -----------------------------------------------------------
-  - {id: C-10, verdict: contradicted, check: node_has_no_surplus, where: [README.md, docs/12-coop-accelerator-pitch-thesis.md],
+  - {id: C-10, verdict: contradicted, check: node_has_no_surplus, where: [README.md],
      claim: "At $225 a month the health node generates a surplus to distribute 50/35/15"}
   - {id: C-11, verdict: contradicted, check: vector_needs_higher_dues, where: [README.md, docs/01-economic-engine.md],
      claim: "The 62/14/12/8/4 split is affordable at $225 a month"}
   - {id: C-12, verdict: contradicted, check: escrow_unfunded_early, where: [docs/open-health-coop/malpractice-risk-pool.md],
      claim: "Physician escrow covers the $250,000 retention during the first four years"}
-  - {id: C-13, verdict: contradicted, check: saas_fee_not_in_budget, where: [docs/12-coop-accelerator-pitch-thesis.md],
-     claim: "A chapter comfortably affords the $180,000 a year software fee (the budget holds $48,000, and the node has no surplus)"}
+  - {id: C-13, verdict: conditional, check: tools_fee_is_small, where: [docs/12-coop-accelerator-pitch-thesis.md],
+     claim: "The proposed $6,000 software fee is under 1% of a health co-op's dues (replaces the earlier $180,000 fee)"}
   # --- the French documents --------------------------------------------------------
   - {id: C-20, verdict: contradicted, check: scic_reserve_conflict,
      where: [docs/13-eu-fr-expat-health-coop-model.md, docs/15-scic-regional-economic-impact.md],
@@ -81,6 +81,10 @@ claims:
      claim: "North Carolina law allows the member fund as drafted"}
   - {id: C-53, verdict: untested, where: [docs/21-startup-funding.md],
      claim: "Y Combinator or a similar accelerator would back a company built around co-ops"}
+  - {id: C-54, verdict: conditional, check: tools_company_breaks_even_under_100, where: [docs/12-coop-accelerator-pitch-thesis.md],
+     claim: "The tools company breaks even with fewer than 100 paying co-ops"}
+  - {id: C-55, verdict: untested, where: [docs/12-coop-accelerator-pitch-thesis.md],
+     claim: "Enough co-ops would pay for these tools"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (search summary)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

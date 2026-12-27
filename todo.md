@@ -99,8 +99,11 @@ priority because they affect whether the concept is viable.
 - [x] Set up SETI-style open verification: work units, evidence format and checker.
       (`docs/22-open-verification.md`, `docs/work-units.yaml`, `tools/evidence.py`.)
 - [ ] Recruit the first two independent contributors for W-01.
-- [ ] Rewrite document 12 to match the mission terms in `docs/21-startup-funding.md`
-      before approaching any accelerator (F-014).
+- [x] Rewrite document 12 to match the mission terms in `docs/21-startup-funding.md`
+      and remove its duplicate (F-014).
+- [ ] Interview five co-ops and count reachable customers before any pitch (C-55).
+- [ ] Turn the links in `video-inspiration.md` into claims, using the steps in
+      `docs/22-open-verification.md`. (The file was empty on 2026-12-26.)
 - [ ] Have counsel review the draft clauses in `docs/18-protective-charter.md`, then
       merge the approved ones into the bylaws.
 - [ ] Decide the federation's aid rules: limit, conditions and minimum network size.
@@ -114,7 +117,7 @@ priority because they affect whether the concept is viable.
       specialist fees.
 - [ ] **F-013:** Reset the aggregate insurance limit each policy year, then update
       the tests, CSV and malpractice brief before specialist review.
-- [ ] **F-014:** Reconcile document 12 with the budget and member control, and delete
+- [x] **F-014:** Reconcile document 12 with the budget and member control, and delete
       its duplicate in `docs/schemas/`.
 
 ## Phase 2 — Model and document consistency
@@ -190,9 +193,8 @@ priority because they affect whether the concept is viable.
       conservation; cover cap-pending-claims behavior. (Claims, deficit, and
       restitution examples are present; clawback, conservation, and pending
       claim coverage remain.)
-- [ ] Add CI for Elixir checks, model generation, and documented-number drift.
-      (`.github/workflows/verify.yml` added 2026-12-26; confirm its first run on
-      GitHub passes before closing.)
+- [x] Add CI for Elixir checks, model generation, and documented-number drift.
+      (`.github/workflows/verify.yml`; first run on GitHub passed 2026-12-26.)
 - [x] Add `SECURITY.md` describing non-production status, patient-data limits,
       unauthenticated state-changing endpoints, and snapshot exposure.
 - [ ] Add authentication and CSRF protections before describing state-changing

@@ -76,6 +76,20 @@ From [`work-units.yaml`](work-units.yaml), with the most important first:
 > does not cover. If you are not sure a source exists, say so. Then give the strongest
 > argument that the answer is the opposite.
 
+## Using videos, podcasts and books
+
+These are good sources of **ideas**, and weak evidence. A popular talk can be moving and
+wrong. For each one:
+
+1. Save the link, title, speaker and the minute that matters.
+2. Write the one claim that made it inspiring, as a sentence that could be false.
+3. Match it to a blueprint, or note that none fits. A gap may mean a new blueprint.
+4. Find the study, law or accounts behind the claim.
+5. Add the claim to [`claims.yaml`](claims.yaml) as `untested`. Create a work unit if
+   the answer would change a decision.
+
+Quote briefly and link to the original. Do not copy whole transcripts into this repository.
+
 ## After a unit is settled
 
 A maintainer updates the matching input in

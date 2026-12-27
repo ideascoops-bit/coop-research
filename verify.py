@@ -25,12 +25,14 @@ sys.path.insert(0, str(ROOT / "tools"))
 import model as m  # noqa: E402
 import network as net  # noqa: E402
 import fund  # noqa: E402
+import tools_company  # noqa: E402
 import evidence  # noqa: E402
 
 TRAJECTORIES = ROOT / "economics" / "regional" / "trajectories.csv"
 MODEL_DOC = ROOT / "docs" / "16-mathematical-model.md"
 CLAIMS = ROOT / "docs" / "claims.yaml"
 LIBRARY_DOC = ROOT / "docs" / "17-blueprint-library.md"
+PITCH_DOC = ROOT / "docs" / "12-coop-accelerator-pitch-thesis.md"
 FUND_DOC = ROOT / "docs" / "20-member-investment-fund.md"
 UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
 BLUEPRINTS = ROOT / "docs" / "blueprints.yaml"
@@ -139,7 +141,8 @@ def claim_checks(data):
         "scic_reserve_conflict": lambda: 0.15 < 0.15 + 0.85 * 0.50 and abs(0.15 + 0.85 * 0.50 - 0.575) < 1e-12,
         "french_stipend_multiple": lambda: 65_000 / (1_200 * 12) > 4,
         "french_ops_remainder": lambda: 0.62 * dues - french_staff * 1.42 < 0.62 * dues * 0.20,
-        "saas_fee_not_in_budget": lambda: 180_000 > 48_000 and 180_000 / 2_700_000 > 0.06,
+        "tools_fee_is_small": lambda: data["tools_company"]["fee"] < 0.01 * 2_700_000,
+        "tools_company_breaks_even_under_100": lambda: 0 < tools_company.break_even(data["tools_company"]) < 100,
         "swiss_gap_conversion": lambda: abs(1 - 1 / 1.165 - 0.142) < 0.001 and abs(1 - 1 / 1.26 - 0.206) < 0.001,
         "links_alone_weaken": lambda: linked["linked", 16] > linked["alone", 16],
         "shared_fund_needs_scale": lambda: linked["fund", 16] < linked["alone", 16] and linked["fund", 4] > linked["alone", 4],
@@ -196,6 +199,7 @@ def main():
     generated(MODEL_DOC, "results", m.results_markdown(data), args.write)
     generated(LIBRARY_DOC, "network", net.results_markdown(data["network"]), args.write)
     generated(FUND_DOC, "fund", fund.results_markdown(data["fund"], m.central(data)), args.write)
+    generated(PITCH_DOC, "tools", tools_company.results_markdown(data["tools_company"]), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
 

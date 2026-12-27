@@ -107,3 +107,11 @@ fund:
   arrangements:                # assumed running costs; replace with quotes
     own: {name: "Own licensed fund", fixed: 150000, percent: 0.000}
     hosted: {name: "Hosted by an existing loan fund", fixed: 25000, percent: 0.010}
+
+# Tools company (economics/regional/tools_company.py, docs/12). All assumed.
+tools_company:
+  fee: 6000                    # USD per co-op per year
+  cost_to_serve: 1000          # hosting and support per co-op per year
+  fixed: 450000                # small team, audit, insurance
+  investment: 500000
+  customers: [10, 90, 300, 1000]

@@ -6,6 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fund as f
 import model
+import tools_company
 
 
 class FundTest(unittest.TestCase):
@@ -48,6 +49,14 @@ class FundTest(unittest.TestCase):
         paid = f.member_outcomes(self.c, self.p, "own", 1000, True)
         unpaid = f.member_outcomes(self.c, self.p, "own", 1000, False)
         self.assertTrue(all(a >= b for a, b in zip(paid, unpaid)))
+
+
+class ToolsCompanyTest(unittest.TestCase):
+    def test_break_even_by_hand(self):
+        # 450,000 / (6,000 - 1,000) = 90 co-ops, where profit is exactly zero
+        c = model.load()["tools_company"]
+        self.assertEqual(tools_company.break_even(c), 90)
+        self.assertEqual(tools_company.result(c, 90), 0)
 
 
 if __name__ == "__main__":
