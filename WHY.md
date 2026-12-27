@@ -18,6 +18,14 @@ Rents cover what the homes cost to run, finance and renew.
 [pooled their savings and lent to each other](https://econpapers.repec.org/RePEc:cup:jechis:v:61:y:2001:i:02:p:366-389_02).
 They knew who could be trusted, because they were neighbours.
 
+**They built their own way in.** In 1925, in Kerala, India,
+[14 young workers](https://www.thenewsminute.com/kerala/from-caste-struggles-to-cyberpark-100-years-of-uralungal-workers-cooperative)
+shut out by caste started a building co-op. Today it has
+[more than 13,000 worker-members](https://www.thenews.coop/?p=196778).
+
+**They owned the whole chain.** In India, [nearly 11 million dairy farmers](https://documents1.worldbank.org/curated/en/748851468771700148/pdf/308270IN0Milk01ion01see0also0307591.pdf)
+came to own their village co-ops, and through them the dairies that sell their milk.
+
 **They looked after each other when it went wrong.** When a large Mondragon co-op in Spain
 collapsed in 2013, it had 1,895 worker-members. Within about three years,
 [92% had a new job or early retirement](https://cleo.rutgers.edu/wp-content/uploads/2020/02/Inter-Cooperation-Mechanisms-in-Mondragon-Managing-the-Crisis-of-Fagor-ElectrodomEsticos.pdf), and more than half had moved to sister co-ops.

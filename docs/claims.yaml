@@ -118,6 +118,8 @@ claims:
      where: [docs/19-historical-evidence.md, WHY.md], claim: "Worker co-ops last at least as long as ordinary firms, on average"}
   - {id: C-68, verdict: untested, where: [docs/18-protective-charter.md, kits/workshop/legal-and-bylaws.md],
      claim: "Limiting long-term non-member work stops co-ops turning into ordinary companies"}
+  - {id: C-69, verdict: contradicted, source: "https://www.businessdailyafrica.com/bd/corporate/companies/how-dead-man-signed-off-kuscco-accounts-in-sh13-3bn-heist-4920348 (read 2026-12-26; press report of a forensic audit)",
+     where: [docs/18-protective-charter.md], claim: "A signed yearly audit is enough to protect a fund shared by many co-ops"}
   - {id: C-42, verdict: untested, where: [docs/19-historical-evidence.md],
      claim: "Ostrom's principles work equally well for clinics, housing and factories"}
   - {id: C-43, verdict: untested, where: [docs/19-historical-evidence.md],

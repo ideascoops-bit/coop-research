@@ -90,6 +90,26 @@ second source.
 bylaw 14 of the [workshop kit](../kits/workshop/legal-and-bylaws.md) now limit long-term work by
 people who cannot become members.
 
+## Beyond the West
+
+| Case | What happened | Lesson |
+|---|---|---|
+| [Uralungal, Kerala](https://www.thenews.coop/?p=196778), since 1925 | [Fourteen young workers](https://www.thenewsminute.com/kerala/from-caste-struggles-to-cyberpark-100-years-of-uralungal-workers-cooperative) shut out by caste formed a building co-op. It now reports 19,272 workers, 13,174 of them members | A worker co-op can grow large and last a century |
+| [India's dairy co-ops](https://documents1.worldbank.org/curated/en/748851468771700148/pdf/308270IN0Milk01ion01see0also0307591.pdf) | Villages own district dairies, which own state marketing bodies. Nearly 11 million farmers were members by 2002, helped by large public and foreign funding | Small producers can own the whole chain, with professional managers and early support |
+| [Kenya's savings co-ops](https://saccoreview.co.ke/?p=22445) | About 6.8 million members and Sh1.08 trillion in regulated co-ops in 2024 | Saving together can reach a large share of a country |
+| [KUSCCO, Kenya](https://www.businessdailyafrica.com/bd/corporate/companies/how-dead-man-signed-off-kuscco-accounts-in-sh13-3bn-heist-4920348) | A forensic audit reported Sh13.3 billion lost at the **umbrella body** that held deposits from 247 savings co-ops. It said accounts carried the forged signature of an auditor who had died. Court cases have followed | The shared fund is the most dangerous place. Trust no single signature |
+| [Tanzania](https://documents1.worldbank.org/curated/en/649601468765032908/pdf/multi0page.pdf), 1970s | The State moved people into planned villages and abolished farmer co-ops that rivalled the ruling party | Co-operation cannot be forced |
+| [Savings circles in Benin](https://re.public.polimi.it/bitstream/11311/1100012/1/Enforcement_Roscas_EJDR_Feb2019_pre-print.pdf) | Groups with written rules had fewer missed payments, as did groups led by one president rather than a committee. These are links, not proven causes | Write the rules down, and make someone responsible |
+
+**Two warnings for our own design:**
+
+- **Our shared fund has the same shape as KUSCCO.** We strengthened
+  [clause 2 of the charter](18-protective-charter.md) because a yearly audit alone was not enough.
+- **Uralungal does not fit our new membership rule.** About a third of its workers are not members,
+  above our 20% limit, and it has lasted a century. The limit is a judgement, not a proven number.
+
+The Uralungal figures come from the co-op itself, in co-op and news media.
+
 ## The big theories
 
 - **Elinor Ostrom: strong evidence.** A review of
@@ -122,4 +142,5 @@ people who cannot become members.
 2. Reliable inequality data for co-op regions such as Emilia-Romagna. Estimates of
    co-ops' share of its economy range from about 15% to 30%.
 3. A second source for the 19th-century worker co-ops and communities.
-4. Traditions beyond Western Europe and its offshoots.
+4. Independent studies of Uralungal, and more cases from Latin America, East Asia and the Arab world.
+5. How the KUSCCO court cases end.

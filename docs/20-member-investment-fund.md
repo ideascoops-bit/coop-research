@@ -34,7 +34,7 @@ Members ($200/year) ──> Fund ──┬─ 40% cost-rent housing deposits
 | Any one project | At most 10% of the fund, once it passes $5M | One failure cannot sink it |
 | Loans to insiders | None to directors or their families | Conflicts of interest |
 | Reporting | Full accounts and every loss, each quarter | Members can check |
-| Audit | Independent, every year | [Charter clause 2](18-protective-charter.md) |
+| Audit | Independent, every year, plus bank-confirmed balances every quarter and no loans to insiders | [Charter clause 2](18-protective-charter.md), after losses at a [Kenyan shared fund](19-historical-evidence.md#beyond-the-west) |
 | Closing | Members' money back first, the rest to a similar body | [Charter clause 1](18-protective-charter.md) |
 
 Equal Exchange, a US worker co-op, shows that a similar deal can attract money. It

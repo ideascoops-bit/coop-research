@@ -26,10 +26,19 @@ outside body hold a veto?
 
 ### 2. Independent audit
 
-*Lesson: German credit co-ops, whose regional federations audited them.*
+*Lessons: German credit co-ops, whose regional federations audited them; and KUSCCO in Kenya,
+where an investigation reported a dead auditor's forged signature on the accounts.*
 
 > An auditor independent of management examines the Cooperative each year. The auditor
 > reports directly to members, and the full report is published to them within 30 days.
+>
+> The auditor sends the report to members without passing it through management, and gets
+> balances straight from each bank and borrower. No auditor serves more than five years in a row.
+> Every payment above the published limit needs two unrelated people to approve it.
+>
+> Any body that holds money for several cooperatives, such as a federation fund, follows this
+> clause too. It also shows its members bank-confirmed balances every quarter, and may not lend
+> to its own directors, managers or their families.
 
 ### 3. Competent directors
 
