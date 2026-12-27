@@ -25,9 +25,9 @@ units:
      question: "What share of Italian worker buyouts under the Marcora law survived five years?"}
   - {id: W-12, issue: 12, kind: verdict, skill: Economics, decides: "C-43",
      question: "Is income inequality lower in regions with many co-ops, after allowing for other causes?"}
-  - {id: W-13, kind: number, skill: Community workshops, decides: "C-59",
+  - {id: W-13, issue: 13, kind: number, skill: Community workshops, decides: "C-59",
      question: "What share of Precious Plastic workspaces were still running three years after opening?"}
-  - {id: W-14, kind: verdict, skill: Farm economics, decides: "C-60",
+  - {id: W-14, issue: 14, kind: verdict, skill: Farm economics, decides: "C-60",
      question: "Do small farms using Khok Nong Na earn more, or owe less, than similar farms nearby?"}
-  - {id: W-15, kind: number, skill: Construction costs, decides: "C-61",
+  - {id: W-15, issue: 15, kind: number, skill: Construction costs, decides: "C-61",
      question: "What does a finished Cuby home cost per square foot in the US, from a source other than the company?"}

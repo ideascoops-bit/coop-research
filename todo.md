@@ -127,7 +127,7 @@ priority because they affect whether the concept is viable.
 - [x] Build a website with an interactive model. (`site/`, checked by `verify.py`.)
 - [ ] Turn on GitHub Pages, then link the site from the README and the repository page.
 - [ ] Check the project's video and audio against `docs/26-media-checklist.md`.
-- [x] Post the open questions as public issues. (#1 to #12.)
+- [x] Post the open questions as public issues. (#1 to #15.)
 - [ ] Build one complete **starter kit** (plans, budget, legal forms, training, checklist) for
       a single blueprint, before widening the library.
 - [ ] Decide who maintains the blueprints and how that is paid for (document 21).

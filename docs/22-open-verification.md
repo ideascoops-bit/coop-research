@@ -60,9 +60,9 @@ From [`work-units.yaml`](work-units.yaml), with the most important first:
 | [W-10](https://github.com/ideascoops-bit/coop-research/issues/10) | May a SCIC reimburse members' medical surcharges without insurer authorisation? | French insurance law | C-27 | open |
 | [W-11](https://github.com/ideascoops-bit/coop-research/issues/11) | What share of Italian worker buyouts under the Marcora law survived five years? | Economic history | Document 19, gap 2 | open |
 | [W-12](https://github.com/ideascoops-bit/coop-research/issues/12) | Is income inequality lower in regions with many co-ops, after allowing for other causes? | Economics | C-43 | open |
-| `W-13` | What share of Precious Plastic workspaces were still running three years after opening? | Community workshops | C-59 | open |
-| `W-14` | Do small farms using Khok Nong Na earn more, or owe less, than similar farms nearby? | Farm economics | C-60 | open |
-| `W-15` | What does a finished Cuby home cost per square foot in the US, from a source other than the company? | Construction costs | C-61 | open |
+| [W-13](https://github.com/ideascoops-bit/coop-research/issues/13) | What share of Precious Plastic workspaces were still running three years after opening? | Community workshops | C-59 | open |
+| [W-14](https://github.com/ideascoops-bit/coop-research/issues/14) | Do small farms using Khok Nong Na earn more, or owe less, than similar farms nearby? | Farm economics | C-60 | open |
+| [W-15](https://github.com/ideascoops-bit/coop-research/issues/15) | What does a finished Cuby home cost per square foot in the US, from a source other than the company? | Construction costs | C-61 | open |
 <!-- units:end -->
 
 ## Take part
