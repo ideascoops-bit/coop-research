@@ -54,7 +54,7 @@ From [`work-units.yaml`](work-units.yaml), with the most important first:
 | `W-04` | Would typical households invest about $200 a year in local co-op shares? | Survey research | C-09 | open |
 | `W-05` | How far above market rent would a newly bought cost-rent building start? (0.10 = 10%) | Property finance | `housing_premium` | open |
 | `W-06` | What share of its loan book does an established co-op loan fund lose each year? | Community lending | Fund loss rate | open |
-| `W-07` | Can a North Carolina co-op sell member investment shares under G.S. 78A-17.1? | Securities law | Fund launch | open |
+| `W-07` | Can a single North Carolina housing or worker co-op raise money from residents under G.S. 78A-17.1, which appears closed to investment funds? | Securities law | Fund launch | open |
 | `W-08` | Can members of a North Carolina co-op be stopped from repealing an asset lock? | Co-op law | Charter clause 1 | open |
 | `W-09` | Does loi 47-1775 art. 19 nonies bar a SCIC from paying ristournes? | French co-op law | C-21 | open |
 | `W-10` | May a SCIC reimburse members' medical surcharges without insurer authorisation? | French insurance law | C-27 | open |

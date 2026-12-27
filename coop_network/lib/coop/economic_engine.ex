@@ -13,7 +13,8 @@ defmodule Coop.EconomicEngine do
   **Money is held in whole cents (integers)** and rates in basis points (1% = 100),
   so totals always balance exactly. Use `cents/1` and `dollars/1` to convert.
 
-  The excess layer is modeled as if a policy were in force. None is bound (F-001).
+  No excess policy is bound (F-001), so by default the co-op bears claims above the
+  retention and keeps the 4% allocation. Set `excess_policy_bound: true` to model one.
   """
 
   @basis 10_000
@@ -30,6 +31,7 @@ defmodule Coop.EconomicEngine do
             escrow_cap: 25_000_000,
             claim_retention: 25_000_000,
             excess_policy_limit: 200_000_000,
+            excess_policy_bound: false,
             annual_yield_bps: 400,
             physicians: %{},
             scholars: %{},
@@ -131,7 +133,7 @@ defmodule Coop.EconomicEngine do
             claim_amount,
             state.escrow_cap,
             state.claim_retention,
-            state.excess_policy_limit,
+            if(state.excess_policy_bound, do: state.excess_policy_limit, else: 0),
             state.annual_yield_bps
           )
 
@@ -176,8 +178,11 @@ defmodule Coop.EconomicEngine do
         allocations.indemnity_escrow - allocations.excess_insurance - patient_rebate -
         clinician_dividend
 
+    # With no policy to pay for, the premium allocation stays in the treasury.
+    unspent_premium = if state.excess_policy_bound, do: 0, else: allocations.excess_insurance
+
     new_treasury_balance =
-      state.treasury_balance + treasury_remainder -
+      state.treasury_balance + treasury_remainder + unspent_premium -
         claim_totals.retention_gap - claim_totals.uncovered
 
     %{

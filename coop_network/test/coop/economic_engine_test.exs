@@ -88,7 +88,8 @@ defmodule Coop.EconomicEngineTest do
   end
 
   test "pays a claim from escrow, retention gap, excess coverage, and uncovered loss" do
-    claim_state = EconomicEngine.step_year(EconomicEngine.new(), claims: %{1 => 15_000_000})
+    insured = %{EconomicEngine.new() | excess_policy_bound: true}
+    claim_state = EconomicEngine.step_year(insured, claims: %{1 => 15_000_000})
     physician = claim_state.physicians[1]
 
     assert physician.escrow_balance == 5_400_000
@@ -98,27 +99,37 @@ defmodule Coop.EconomicEngineTest do
     assert claim_state.cumulative_uncovered_claims == 0
     assert claim_state.treasury_balance == 22_800_000
 
-    excess_state = EconomicEngine.step_year(EconomicEngine.new(), claims: %{1 => 40_000_000})
+    excess_state = EconomicEngine.step_year(insured, claims: %{1 => 40_000_000})
     assert excess_state.cumulative_retention_gap == 25_000_000
     assert excess_state.cumulative_excess_paid == 15_000_000
     assert excess_state.cumulative_uncovered_claims == 0
     assert excess_state.treasury_balance == 12_800_000
 
-    uncovered_state = EconomicEngine.step_year(EconomicEngine.new(), claims: %{1 => 300_000_000})
+    uncovered_state = EconomicEngine.step_year(insured, claims: %{1 => 300_000_000})
     assert uncovered_state.cumulative_retention_gap == 25_000_000
     assert uncovered_state.cumulative_excess_paid == 175_000_000
     assert uncovered_state.cumulative_uncovered_claims == 100_000_000
     assert uncovered_state.treasury_balance == -87_200_000
   end
 
+  test "without a policy, the co-op bears claims above the retention" do
+    state = EconomicEngine.step_year(EconomicEngine.new(), claims: %{1 => 40_000_000})
+
+    assert state.cumulative_excess_paid == 0
+    assert state.cumulative_uncovered_claims == 15_000_000
+    # 14% reserve + unspent 4% premium - $400,000 claim
+    assert state.treasury_balance == 37_800_000 + 10_800_000 - 40_000_000
+  end
+
   test "shows operating deficits instead of inventing patronage surplus" do
+    # Same year-one deficit as the V2 model: -$4,522
     state =
       EconomicEngine.step_year(
         EconomicEngine.new(),
         operating_costs: 216_452_200
       )
 
-    assert state.treasury_balance == -11_252_200
+    assert state.treasury_balance == -452_200
     assert state.cumulative_patient_rebates == 0
     assert state.cumulative_practitioner_dividends == 0
   end
@@ -150,7 +161,12 @@ defmodule Coop.EconomicEngineTest do
       families = :rand.uniform(3_000)
       dues = 10_000 + :rand.uniform(30_000)
       doctors = :rand.uniform(7)
-      start = %{EconomicEngine.new(families, dues, doctors) | annual_yield_bps: 0}
+
+      start = %{
+        EconomicEngine.new(families, dues, doctors)
+        | annual_yield_bps: 0,
+          excess_policy_bound: :rand.uniform(2) == 1
+      }
 
       Enum.reduce(1..8, start, fn _year, before ->
         claims =
@@ -161,8 +177,8 @@ defmodule Coop.EconomicEngineTest do
 
         revenue = EconomicEngine.calculate_gross_revenue(before)
 
-        premium =
-          EconomicEngine.calculate_allocations(revenue, before.allocation_vector).excess_insurance
+        parts = EconomicEngine.calculate_allocations(revenue, before.allocation_vector)
+        premium = if before.excess_policy_bound, do: parts.excess_insurance, else: 0
 
         insurer = now.cumulative_excess_paid - before.cumulative_excess_paid
 

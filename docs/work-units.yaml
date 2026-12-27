@@ -14,7 +14,7 @@ units:
   - {id: W-06, kind: number, skill: Community lending, decides: "Fund loss rate",
      question: "What share of its loan book does an established co-op loan fund lose each year?"}
   - {id: W-07, kind: verdict, skill: Securities law, decides: "Fund launch",
-     question: "Can a North Carolina co-op sell member investment shares under G.S. 78A-17.1?"}
+     question: "Can a single North Carolina housing or worker co-op raise money from residents under G.S. 78A-17.1, which appears closed to investment funds?"}
   - {id: W-08, kind: verdict, skill: Co-op law, decides: "Charter clause 1",
      question: "Can members of a North Carolina co-op be stopped from repealing an asset lock?"}
   - {id: W-09, kind: verdict, skill: French co-op law, decides: "C-21",
