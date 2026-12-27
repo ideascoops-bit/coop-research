@@ -125,7 +125,7 @@ priority because they affect whether the concept is viable.
 ## Phase 1c — Reaching people (added 2026-12-26)
 
 - [x] Build a website with an interactive model. (`site/`, checked by `verify.py`.)
-- [ ] Turn on GitHub Pages, then link the site from the README and the repository page.
+- [x] Turn on GitHub Pages, then link the site from the README and the repository page.
 - [ ] Check the project's video and audio against `docs/26-media-checklist.md`.
 - [x] Post the open questions as public issues. (#1 to #15.)
 - [ ] Build one complete **starter kit** (plans, budget, legal forms, training, checklist) for

@@ -6,7 +6,7 @@ Homes, clinics, workplaces and food can belong to the people who use them. Commu
 done it before. We are collecting what worked, what failed and what it takes, so the next
 group can start further ahead. Every idea here is open to use, question and test.
 
-**[Why we are building this →](WHY.md)**
+**[See what your town could own →](https://ideascoops-bit.github.io/coop-research/)** · **[Why we are building this →](WHY.md)**
 
 | I want to… | Go to |
 |---|---|
