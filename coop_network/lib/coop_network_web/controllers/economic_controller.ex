@@ -16,12 +16,7 @@ defmodule CoopNetworkWeb.EconomicController do
 
     gross_revenue = EconomicEngine.calculate_gross_revenue(state)
 
-    allocations =
-      EconomicEngine.new()
-      |> Map.fetch!(:allocation_vector)
-      |> Enum.map(fn {key, percentage} ->
-        {key, gross_revenue * percentage}
-      end)
+    allocations = EconomicEngine.calculate_allocations(gross_revenue, state.allocation_vector)
 
     allocation_rows =
       for {key, amount} <- allocations do
@@ -86,8 +81,11 @@ defmodule CoopNetworkWeb.EconomicController do
   defp percentage_label(:indemnity_escrow), do: "8%"
   defp percentage_label(:excess_insurance), do: "4%"
 
-  defp format_money(amount) do
-    amount
+  defp format_money(cents) when cents < 0, do: "-" <> format_money(-cents)
+
+  defp format_money(cents) do
+    cents
+    |> EconomicEngine.dollars()
     |> round()
     |> Integer.to_string()
     |> String.graphemes()

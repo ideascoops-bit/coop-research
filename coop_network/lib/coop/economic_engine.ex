@@ -9,61 +9,73 @@ defmodule Coop.EconomicEngine do
   - Malpractice Escrow Cap: $250,000 per physician. Excess overflows into retirement equity.
   - Health Corps Trust: $65,000/yr per scholar. 5-year 20% annual debt forgiveness -> Class B/C equity.
   - Subchapter T Patronage Split: 50% Class A (Patients), 35% Class B/C (Clinicians/Researchers), 15% Reserves.
+
+  **Money is held in whole cents (integers)** and rates in basis points (1% = 100),
+  so totals always balance exactly. Use `cents/1` and `dollars/1` to convert.
+
+  The excess layer is modeled as if a policy were in force. None is bound (F-001).
   """
 
+  @basis 10_000
+
   defstruct member_families: 1000,
-            monthly_dues: 225.0,
+            monthly_dues: 22_500,
             allocation_vector: %{
-              clinical_ops: 0.62,
-              treasury_reserve: 0.14,
-              health_corps: 0.12,
-              indemnity_escrow: 0.08,
-              excess_insurance: 0.04
+              clinical_ops: 6_200,
+              treasury_reserve: 1_400,
+              health_corps: 1_200,
+              indemnity_escrow: 800,
+              excess_insurance: 400
             },
-            escrow_cap: 250_000.0,
-            claim_retention: 250_000.0,
-            excess_policy_limit: 2_000_000.0,
-            annual_yield_rate: 0.04,
+            escrow_cap: 25_000_000,
+            claim_retention: 25_000_000,
+            excess_policy_limit: 200_000_000,
+            annual_yield_bps: 400,
             physicians: %{},
             scholars: %{},
-            treasury_balance: 0.0,
-            health_corps_balance: 0.0,
-            cumulative_patient_rebates: 0.0,
-            cumulative_practitioner_dividends: 0.0,
-            cumulative_retention_gap: 0.0,
-            cumulative_uncovered_claims: 0.0,
-            cumulative_excess_paid: 0.0,
+            treasury_balance: 0,
+            health_corps_balance: 0,
+            cumulative_patient_rebates: 0,
+            cumulative_practitioner_dividends: 0,
+            cumulative_retention_gap: 0,
+            cumulative_uncovered_claims: 0,
+            cumulative_excess_paid: 0,
             patronage_ledger: %{},
-            cumulative_restitution_paid: 0.0,
-            cumulative_restitution_shortfall: 0.0,
+            cumulative_restitution_paid: 0,
+            cumulative_restitution_shortfall: 0,
             misconduct_status: :none,
             year: 0
 
   defmodule PhysicianAccount do
-    @moduledoc "Tracks individual physician indemnity escrow and retirement wealth conversion."
+    @moduledoc "Tracks individual physician indemnity escrow and retirement wealth conversion, in cents."
     defstruct id: nil,
-              escrow_balance: 0.0,
-              retirement_equity: 0.0,
+              escrow_balance: 0,
+              retirement_equity: 0,
               claims_history: []
   end
 
   defmodule Scholar do
-    @moduledoc "Tracks Health Corps scholar tuition funding, service vesting, and equity conversion."
+    @moduledoc "Tracks Health Corps scholar tuition funding, service vesting, and equity conversion, in cents."
     defstruct id: nil,
-              total_funded: 0.0,
+              total_funded: 0,
               contract_principal: nil,
               years_served: 0,
-              vested_equity: 0.0,
+              vested_equity: 0,
               # :active | :completed | :defaulted
               status: :active
   end
 
-  @doc "Initializes the Economic Engine state."
-  def new(member_families \\ 1000, monthly_dues \\ 225.0, physician_count \\ 4) do
-    physicians =
-      1..physician_count
-      |> Enum.map(fn id -> {id, %PhysicianAccount{id: id}} end)
-      |> Enum.into(%{})
+  @doc "Converts dollars to whole cents."
+  def cents(dollars) when is_integer(dollars), do: dollars * 100
+  def cents(dollars) when is_float(dollars), do: round(dollars * 100)
+
+  @doc "Converts cents to dollars, for display only."
+  def dollars(cents) when is_integer(cents), do: cents / 100
+
+  @doc "Initializes the Economic Engine state. Monthly dues are in cents."
+  def new(member_families \\ 1000, monthly_dues \\ 22_500, physician_count \\ 4)
+      when is_integer(monthly_dues) do
+    physicians = Map.new(1..physician_count, fn id -> {id, %PhysicianAccount{id: id}} end)
 
     %__MODULE__{
       member_families: member_families,
@@ -74,7 +86,7 @@ defmodule Coop.EconomicEngine do
 
   @doc "Calculates total annual gross revenue."
   def calculate_gross_revenue(%__MODULE__{member_families: n, monthly_dues: d}) do
-    n * d * 12.0
+    n * d * 12
   end
 
   @doc """
@@ -82,7 +94,7 @@ defmodule Coop.EconomicEngine do
   Tax qualification and distribution mechanics remain subject to co-op tax review.
   """
   def record_patronage(state, patron_id, amount, basis \\ :draft) do
-    amount = max(amount, 0.0)
+    amount = max(amount, 0)
 
     entry = %{
       amount: amount,
@@ -95,7 +107,7 @@ defmodule Coop.EconomicEngine do
     %{state | patronage_ledger: Map.put(state.patronage_ledger, patron_id, [entry | existing])}
   end
 
-  @doc "Executes a single annual cycle of the economic engine."
+  @doc "Executes a single annual cycle. Claims and operating costs are in cents."
   def step_year(state, opts \\ []) do
     # %{physician_id => amount}
     claims = Keyword.get(opts, :claims, %{})
@@ -105,23 +117,22 @@ defmodule Coop.EconomicEngine do
     allocations = calculate_allocations(gross_revenue, state.allocation_vector)
 
     # 1. Update Physician Indemnity & Wealth Overflow
-    num_mds = map_size(state.physicians)
-    annual_md_allocation = allocations.indemnity_escrow / max(num_mds, 1)
+    deposits = split_evenly(allocations.indemnity_escrow, Enum.sort(Map.keys(state.physicians)))
 
     {updated_physicians, claim_totals} =
       state.physicians
       |> Enum.map(fn {id, md_acc} ->
-        claim_amount = Map.get(claims, id, 0.0)
+        claim_amount = Map.get(claims, id, 0)
 
         updated_acc =
           update_physician_account(
             md_acc,
-            annual_md_allocation,
+            deposits[id],
             claim_amount,
             state.escrow_cap,
             state.claim_retention,
             state.excess_policy_limit,
-            state.annual_yield_rate
+            state.annual_yield_bps
           )
 
         {{id, updated_acc.account}, updated_acc.totals}
@@ -134,7 +145,7 @@ defmodule Coop.EconomicEngine do
     claim_totals =
       Enum.reduce(
         claim_totals,
-        %{retention_gap: 0.0, excess_paid: 0.0, uncovered: 0.0},
+        %{retention_gap: 0, excess_paid: 0, uncovered: 0},
         fn totals, sum ->
           %{
             retention_gap: sum.retention_gap + totals.retention_gap,
@@ -154,11 +165,11 @@ defmodule Coop.EconomicEngine do
       max(
         gross_revenue - ops_cost - allocations.treasury_reserve - allocations.health_corps -
           allocations.indemnity_escrow - allocations.excess_insurance,
-        0.0
+        0
       )
 
-    patient_rebate = net_surplus * 0.50
-    clinician_dividend = net_surplus * 0.35
+    patient_rebate = share(net_surplus, 5_000)
+    clinician_dividend = share(net_surplus, 3_500)
 
     treasury_remainder =
       gross_revenue - ops_cost - allocations.health_corps -
@@ -186,34 +197,45 @@ defmodule Coop.EconomicEngine do
 
   # --- Internal Helpers ---
 
-  defp calculate_allocations(revenue, vector) do
-    %{
-      clinical_ops: revenue * vector.clinical_ops,
-      treasury_reserve: revenue * vector.treasury_reserve,
-      health_corps: revenue * vector.health_corps,
-      indemnity_escrow: revenue * vector.indemnity_escrow,
-      excess_insurance: revenue * vector.excess_insurance
-    }
+  # Rounds to the nearest cent, half up. Amounts are never negative here.
+  defp share(amount, bps), do: div(amount * bps + div(@basis, 2), @basis)
+
+  # Splits cents evenly; the first accounts receive any leftover cents.
+  defp split_evenly(total, ids) do
+    count = max(length(ids), 1)
+    {each, extra} = {div(total, count), rem(total, count)}
+
+    ids
+    |> Enum.with_index()
+    |> Map.new(fn {id, index} -> {id, if(index < extra, do: each + 1, else: each)} end)
   end
 
-  defp update_physician_account(acc, allocation, claim, cap, retention, policy_limit, yield_rate) do
-    claim = max(claim, 0.0)
+  @doc "Splits revenue by the allocation vector. Operations take any rounding cents."
+  def calculate_allocations(revenue, vector) do
+    others =
+      vector |> Map.delete(:clinical_ops) |> Map.new(fn {k, bps} -> {k, share(revenue, bps)} end)
+
+    Map.put(others, :clinical_ops, revenue - Enum.sum(Map.values(others)))
+  end
+
+  defp update_physician_account(acc, allocation, claim, cap, retention, policy_limit, yield_bps) do
+    claim = max(claim, 0)
     from_escrow = min(acc.escrow_balance, claim)
     escrow_after_claim = acc.escrow_balance - from_escrow
 
     retention_remaining =
-      max(min(claim, retention) - from_escrow, 0.0)
+      max(min(claim, retention) - from_escrow, 0)
 
     from_equity = min(acc.retirement_equity, retention_remaining)
     equity_after_claim = acc.retirement_equity - from_equity
     retention_gap = retention_remaining - from_equity
 
-    above_retention = max(claim - retention, 0.0)
-    policy_remaining = max(policy_limit - retention, 0.0)
+    above_retention = max(claim - retention, 0)
+    policy_remaining = max(policy_limit - retention, 0)
     excess_paid = min(above_retention, policy_remaining)
-    uncovered = max(above_retention - policy_remaining, 0.0)
+    uncovered = max(above_retention - policy_remaining, 0)
 
-    interest = escrow_after_claim * yield_rate
+    interest = share(escrow_after_claim, yield_bps)
     total_escrow_candidate = escrow_after_claim + interest + allocation
 
     # Enforce Cap & Calculate Overflow to Retirement Equity
@@ -221,11 +243,11 @@ defmodule Coop.EconomicEngine do
       if total_escrow_candidate > cap do
         {cap, total_escrow_candidate - cap}
       else
-        {total_escrow_candidate, 0.0}
+        {total_escrow_candidate, 0}
       end
 
     # Compound yield on existing retirement equity + add new overflow
-    existing_equity_yield = equity_after_claim * yield_rate
+    existing_equity_yield = share(equity_after_claim, yield_bps)
     final_retirement_equity = equity_after_claim + existing_equity_yield + overflow
 
     claims_log = if claim > 0, do: [claim | acc.claims_history], else: acc.claims_history
@@ -246,50 +268,40 @@ defmodule Coop.EconomicEngine do
   end
 
   @doc "Processes annual service vesting for a Health Corps scholar."
-  def vest_scholar(%Scholar{status: :active} = scholar, annual_stipend \\ 65_000.0) do
-    new_funded = scholar.total_funded + annual_stipend
+  def vest_scholar(%Scholar{status: :active} = scholar, annual_stipend \\ 6_500_000) do
     new_years = scholar.years_served + 1
-
-    contract_principal =
-      scholar.contract_principal ||
-        annual_stipend * 5
-
-    vested_delta = contract_principal * 0.20
-    new_vested = scholar.vested_equity + vested_delta
-
-    status = if new_years >= 5, do: :completed, else: :active
+    contract_principal = scholar.contract_principal || annual_stipend * 5
+    vested_delta = share(contract_principal, 2_000)
 
     %{
       scholar
-      | total_funded: new_funded,
+      | total_funded: scholar.total_funded + annual_stipend,
         contract_principal: contract_principal,
         years_served: new_years,
-        vested_equity: new_vested,
-        status: status
+        vested_equity: min(scholar.vested_equity + vested_delta, contract_principal),
+        status: if(new_years >= 5, do: :completed, else: :active)
     }
   end
 
-  @doc "Calculates clawback promissory note if scholar exits prior to 5-year commitment."
-  def calculate_scholar_clawback(
-        %Scholar{
-          contract_principal: contract_principal,
-          total_funded: funded,
-          years_served: years
-        },
-        interest_rate \\ 0.06
-      ) do
-    unvested_ratio = max(1.0 - years * 0.20, 0.0)
-    principal = contract_principal || funded
-    unvested_principal = principal * unvested_ratio
-    # 10-year simple interest promissory note return
-    unvested_principal * (1.0 + interest_rate * 10.0)
+  @doc """
+  Calculates what a scholar owes on leaving before the five-year commitment ends.
+
+  Only money actually paid out and not yet vested is repayable (contract section 5).
+  Interest is ten years of simple interest on that amount, an upper estimate: the
+  contract says "amortized", which would cost less. Counsel must settle this (F-015).
+  """
+  def calculate_scholar_clawback(%Scholar{} = scholar, interest_bps \\ 600) do
+    principal = scholar.contract_principal || scholar.total_funded
+    vested = share(principal, min(scholar.years_served, 5) * 2_000)
+    unvested = max(scholar.total_funded - vested, 0)
+    unvested + share(unvested, interest_bps * 10)
   end
 
   @doc "Enforces a misconduct finding, paying restitution before retaining the residual in treasury."
   def enforce_fraud_trigger(
         state,
         physician_id,
-        restitution_amount \\ 0.0,
+        restitution_amount \\ 0,
         finding_status \\ :pending
       ) do
     if finding_status != :confirmed do
@@ -298,14 +310,15 @@ defmodule Coop.EconomicEngine do
       case Map.fetch(state.physicians, physician_id) do
         {:ok, bad_actor} ->
           available_amount = bad_actor.escrow_balance + bad_actor.retirement_equity
-          restitution_paid = min(max(restitution_amount, 0.0), available_amount)
-          restitution_shortfall = max(restitution_amount - restitution_paid, 0.0)
+          restitution_paid = min(max(restitution_amount, 0), available_amount)
+          restitution_shortfall = max(restitution_amount - restitution_paid, 0)
           residual_to_treasury = available_amount - restitution_paid
           updated_treasury = state.treasury_balance + residual_to_treasury
 
           %{
             state
-            | physicians: Map.put(state.physicians, physician_id, %PhysicianAccount{id: physician_id}),
+            | physicians:
+                Map.put(state.physicians, physician_id, %PhysicianAccount{id: physician_id}),
               treasury_balance: updated_treasury,
               cumulative_restitution_paid: state.cumulative_restitution_paid + restitution_paid,
               cumulative_restitution_shortfall:

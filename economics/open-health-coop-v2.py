@@ -374,6 +374,9 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
 
             # Deposit remaining indemnity into escrow
             escrows[physician] = escrows[physician] * (1 + p["yield"]) + indemnity_per_md_after
+            # Retirement equity earns the same yield as escrow (matches docs/01
+            # and the Elixir engine).
+            equities[physician] *= 1 + p["yield"]
             if escrows[physician] > p["escrow_cap"]:
                 overflow = escrows[physician] - p["escrow_cap"]
                 equities[physician] += overflow
