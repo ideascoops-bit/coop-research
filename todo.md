@@ -128,8 +128,10 @@ priority because they affect whether the concept is viable.
 - [x] Turn on GitHub Pages, then link the site from the README and the repository page.
 - [ ] Check the project's video and audio against `docs/26-media-checklist.md`.
 - [x] Post the open questions as public issues. (#1 to #15.)
-- [ ] Build one complete **starter kit** (plans, budget, legal forms, training, checklist) for
-      a single blueprint, before widening the library.
+- [x] Draft the first **starter kit** before widening the library. (`kits/workshop/`)
+- [ ] Have a co-op lawyer, an accountant and a working shop owner each review the workshop kit.
+- [ ] Replace the kit's example figures with quotes from one real shop.
+- [ ] Find one group willing to try the kit's first two stages (C-64).
 - [ ] Decide who maintains the blueprints and how that is paid for (document 21).
 - [ ] Upload them to YouTube, then link them from `WHY.md` and the website.
 - [ ] After the upload, remove the large media files from the main download, keeping

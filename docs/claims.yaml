@@ -91,6 +91,13 @@ claims:
      claim: "Physician posts, not money, limit how many scholars a health co-op can take"}
   - {id: C-58, verdict: untested, where: [docs/26-media-checklist.md],
      claim: "The project video's figure of 0.86% and its slide 'Why Cash Transfers Fail' are supported by evidence"}
+  # --- workshop starter kit ---
+  - {id: C-62, verdict: conditional, check: workshop_pay_exceeds_machines, where: [kits/workshop/README.md],
+     claim: "In the example workshop, covering losses while sales build up costs more than the machines"}
+  - {id: C-63, verdict: conditional, check: workshop_small_start_halves_need, where: [kits/workshop/budget.md],
+     claim: "Starting small and shared more than halves the money the example workshop needs"}
+  - {id: C-64, verdict: untested, where: [kits/workshop/README.md],
+     claim: "A group can open and sustain a worker-owned workshop using this kit"}
   # --- ideas from videos (WHY.md) ---
   - {id: C-59, verdict: untested, where: [WHY.md],
      claim: "Free, complete starter kits let small workshops spread and last"}

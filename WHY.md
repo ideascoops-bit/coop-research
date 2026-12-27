@@ -91,6 +91,7 @@ with you.
 
 ---
 
-**Start here:** [the map of blueprints](docs/17-blueprint-library.md) ·
+**Start here:** [the first starter kit](kits/workshop/README.md) ·
+[the map of blueprints](docs/17-blueprint-library.md) ·
 [pick a question](docs/22-open-verification.md) ·
 [check our claims](docs/claims.yaml)

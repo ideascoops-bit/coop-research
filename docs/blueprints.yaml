@@ -37,10 +37,10 @@ blueprints:
     next: One real building budget with a dated loan quote
   - id: worker-firms
     name: Worker-owned firms and industrial guild
-    docs: [docs/05-sector-legal-overlays.md]
+    docs: [docs/05-sector-legal-overlays.md, kits/workshop/README.md]
     needs: [charter, ledger, member-capital]
     helps: [housing, federation]
-    gates: {design: partial, budget: open, law: open, data: open, pilot: open}
+    gates: {design: partial, budget: partial, law: open, data: open, pilot: open}
     next: Accounts from 20 existing worker-owned firms
   - id: federation
     name: Federation, shared reserve and audit

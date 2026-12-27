@@ -23,11 +23,13 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "economics" / "regional"))
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "economics"))
+sys.path.insert(0, str(ROOT / "kits" / "workshop"))
 import model as m  # noqa: E402
 import network as net  # noqa: E402
 import fund  # noqa: E402
 import tools_company  # noqa: E402
 import scholar_capacity  # noqa: E402
+import budget as workshop  # noqa: E402
 import evidence  # noqa: E402
 import site_data  # noqa: E402
 
@@ -39,6 +41,7 @@ LIBRARY_DOC = ROOT / "docs" / "17-blueprint-library.md"
 PITCH_DOC = ROOT / "docs" / "12-coop-accelerator-pitch-thesis.md"
 FUND_DOC = ROOT / "docs" / "20-member-investment-fund.md"
 SCHOLAR_DOC = ROOT / "docs" / "24-scholar-capacity.md"
+KIT_DOC = ROOT / "kits" / "workshop" / "budget.md"
 UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
 BLUEPRINTS = ROOT / "docs" / "blueprints.yaml"
 GATES = ("design", "budget", "law", "data", "pilot")
@@ -132,6 +135,9 @@ def claim_checks(data):
     v2 = m.load_node_model()
     cfg = v2.load_config()
     equity = {g: v2.run_scenario("claim check", cfg, cfg["cost_inflation"], g)[-1]["md1_equity"] for g in (0, 0.03)}
+    shop = workshop.load()
+    kit = workshop.money_needed(shop)
+    small = workshop.money_needed(workshop.scenario(shop, dict(workshop.SCENARIOS)["Small start: shared shop, fewer machines, a quarter of the paid hours at first"]))
     escrow = 0.0
     for _ in range(4):                              # years to reach the $250k cap
         escrow = escrow * 1.04 + 54_000
@@ -158,6 +164,8 @@ def claim_checks(data):
         "bylaws_lack_protections": lambda: not any(w in bylaws for w in ("dissolution", "independent audit", "conflict of interest", "quorum")),
         "own_fund_loses_money": lambda: own_members[len(own_members) // 2] < 1,
         "hosting_cuts_startup_cost": lambda: fund_plan["hosted"]["grant"] < 0.25 * fund_plan["own"]["grant"] < 500_000,
+        "workshop_pay_exceeds_machines": lambda: kit["early_losses"] > shop["equipment"],
+        "workshop_small_start_halves_need": lambda: small["need"] < 0.5 * kit["need"],
         "posts_limit_scholars": lambda: all(posts < min(money, 1) for money, posts in (scholar_capacity.limits(cfg, a) for a in (1, 3, 4, 5))),
         "retirement_equity_agrees": lambda: equity == {0: 398_330, 0.03: 486_171},
         "escrow_unfunded_early": lambda: escrow < 250_000,
@@ -184,7 +192,7 @@ def verify_claims(data):
 
 def verify_links():
     broken = []
-    for path in [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"), *(ROOT / "feedback").glob("*.md")]:
+    for path in [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"), *(ROOT / "feedback").glob("*.md"), *(ROOT / "kits").rglob("*.md")]:
         for target in re.findall(r"\]\(([^)#\s]+)(?:#[^)]*)?\)", path.read_text(encoding="utf-8")):
             if not re.match(r"[a-z]+:", target) and not (path.parent / target).exists():
                 broken.append(f"{path.relative_to(ROOT)} -> {target}")
@@ -213,6 +221,7 @@ def main():
     generated(FUND_DOC, "fund", fund.results_markdown(data["fund"], m.central(data)), args.write)
     generated(PITCH_DOC, "tools", tools_company.results_markdown(data["tools_company"]), args.write)
     generated(SCHOLAR_DOC, "scholars", scholar_capacity.results_markdown(m.load_node_model().load_config()), args.write)
+    generated(KIT_DOC, "workshop", workshop.results_markdown(workshop.load()), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
 
@@ -221,6 +230,7 @@ def main():
               ("regional model tests", [sys.executable, "economics/regional/test_model.py"], ROOT),
               ("network model tests", [sys.executable, "economics/regional/test_network.py"], ROOT),
               ("fund model tests", [sys.executable, "economics/regional/test_fund.py"], ROOT),
+              ("workshop budget tests", [sys.executable, "kits/workshop/test_budget.py"], ROOT),
               ("evidence rule tests", [sys.executable, "tools/test_evidence.py"], ROOT)]
     if args.elixir:
         suites.append(("Elixir tests", ["mix", "test"], ROOT / "coop_network"))
