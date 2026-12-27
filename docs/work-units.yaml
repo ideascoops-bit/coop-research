@@ -1,0 +1,27 @@
+# Small, checkable questions anyone can pick up. Order = how much the answer matters.
+# kind: number (a share is written 0.08, not 8%) or verdict (supported/contradicted/unclear)
+units:
+  - {id: W-01, kind: number, skill: Accounting, decides: "`worker_margin`",
+     question: "What share of sales do small manufacturing or service firms pay out as owner profit?"}
+  - {id: W-02, kind: number, skill: Accounting or co-op finance, decides: "`worker_equity`",
+     question: "How many dollars of own capital does a worker-owned firm hold per $1 of yearly sales?"}
+  - {id: W-03, kind: number, skill: Economics, decides: "`worker_penalty`",
+     question: "How much higher (or lower, if negative) are a worker co-op's costs than a similar firm's, as a share of sales?"}
+  - {id: W-04, kind: verdict, skill: Survey research, decides: "C-09",
+     question: "Would typical households invest about $200 a year in local co-op shares?"}
+  - {id: W-05, kind: number, skill: Property finance, decides: "`housing_premium`",
+     question: "How far above market rent would a newly bought cost-rent building start? (0.10 = 10%)"}
+  - {id: W-06, kind: number, skill: Community lending, decides: "Fund loss rate",
+     question: "What share of its loan book does an established co-op loan fund lose each year?"}
+  - {id: W-07, kind: verdict, skill: Securities law, decides: "Fund launch",
+     question: "Can a North Carolina co-op sell member investment shares under G.S. 78A-17.1?"}
+  - {id: W-08, kind: verdict, skill: Co-op law, decides: "Charter clause 1",
+     question: "Can members of a North Carolina co-op be stopped from repealing an asset lock?"}
+  - {id: W-09, kind: verdict, skill: French co-op law, decides: "C-21",
+     question: "Does loi 47-1775 art. 19 nonies bar a SCIC from paying ristournes?"}
+  - {id: W-10, kind: verdict, skill: French insurance law, decides: "C-27",
+     question: "May a SCIC reimburse members' medical surcharges without insurer authorisation?"}
+  - {id: W-11, kind: number, skill: Economic history, decides: "Document 19, gap 2",
+     question: "What share of Italian worker buyouts under the Marcora law survived five years?"}
+  - {id: W-12, kind: verdict, skill: Economics, decides: "C-43",
+     question: "Is income inequality lower in regions with many co-ops, after allowing for other causes?"}

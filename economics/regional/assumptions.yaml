@@ -1,0 +1,109 @@
+# Every input to the regional model. Change a value, run `python3 verify.py --write`,
+# and every downstream number moves with it.
+#   value     central case      low/high  range swept by the Monte Carlo
+#   good      which end of the range favours the co-op thesis (low | high)
+#   confidence: sourced  = read from the cited source
+#               derived  = arithmetic on sourced values
+#               assumed  = placeholder judgement; replace with evidence
+fixed:
+  horizon_years: 30
+  households: 100000            # scaled closed economy; results are per household or shares
+  monte_carlo_draws: 2000
+  monte_carlo_seed: 20261226
+  mean_household_spending_usd: 78535      # sourced: BLS Consumer Expenditures 2024
+  mean_household_net_worth_usd: 1290000   # derived, approximate: top 1% ~$55T at 31.7% (CBS/Fed, 2025Q3) / ~134M households
+
+groups:   # wealth groups: bottom 50%, next 40%, next 9%, top 1%
+  names: [bottom50, next40, next9, top1]
+  population: [0.50, 0.40, 0.09, 0.01]
+  # sourced: Fed DFA via FRED WFRBSB50215, WFRBSN40188, WFRBSN09161, WFRBST01134 (2026Q3)
+  net_worth: [0.025, 0.299, 0.386, 0.290]
+  # sourced: Fed DFA via FRED WFRBSB50203, WFRBSN40176, WFRBSN09149, WFRBST01122 (2026Q3)
+  business_ownership: [0.004, 0.112, 0.416, 0.468]
+  # derived from BLS 2024 spending by INCOME quintile, used as a proxy for wealth groups
+  spending: [0.302, 0.506, 0.173, 0.019]
+  rent_paid: [0.75, 0.22, 0.03, 0.00]     # assumed: renters concentrated in bottom half
+  worker_owner: [0.45, 0.45, 0.09, 0.01]  # assumed: who works in worker-owned firms
+  # assumed: fraction of a lasting income change that ends up as wealth
+  saving_rate: [0.15, 0.25, 0.40, 0.50]
+
+parameters:
+  # --- shared -----------------------------------------------------------
+  seed_coverage:      {value: 0.01, low: 0.002, high: 0.03, good: high, confidence: assumed, source: "Share of each sector's addressable spending served in year 0"}
+  max_coverage:       {value: 0.50, low: 0.20, high: 0.80, good: high, confidence: assumed, source: "Ceiling on voluntary participation"}
+  retention:          {value: 0.50, low: 0.30, high: 0.80, good: high, confidence: assumed, source: "Share of surplus kept for replication rather than distributed; SCIC legal minimum is 57.5%"}
+  owner_loss_share:   {value: 0.70, low: 0.40, high: 1.00, good: high, confidence: assumed, source: "Displaced owners' loss that is NOT recovered by redeploying their capital"}
+  real_return:        {value: 0.03, low: 0.01, high: 0.05, good: high, confidence: assumed, source: "Real return on accumulated differences in wealth"}
+  baseline_growth:    {value: 0.02, low: 0.01, high: 0.03, good: low, confidence: assumed, source: "Real growth of total wealth without co-ops"}
+  # --- rental housing at cost-rent ---------------------------------------
+  housing_share:      {value: 0.072, low: 0.060, high: 0.085, good: high, confidence: sourced, source: "BLS 2024: rented dwellings $5,660 / $78,535"}
+  housing_opex:       {value: 0.40, low: 0.30, high: 0.50, good: low, confidence: assumed, source: "Operating cost share of market rent; the rest pays for land and capital"}
+  housing_premium:    {value: 0.10, low: -0.10, high: 0.40, good: low, confidence: assumed, source: "Entry capital charge relative to that built into market rent; positive when buying at today's prices and rates"}
+  rent_growth:        {value: 0.03, low: 0.01, high: 0.045, good: high, confidence: assumed, source: "Nominal annual growth of market rents"}
+  price_to_rent:      {value: 15.0, low: 10.0, high: 22.0, good: low, confidence: assumed, source: "Property cost per $1 of annual market rent"}
+  housing_ltv:        {value: 0.85, low: 0.70, high: 0.94, good: high, confidence: assumed, source: "Debt share; 0.94 is the Zurich municipal-guarantee case in docs/09"}
+  housing_failure:    {value: 0.012, low: 0.005, high: 0.030, good: low, confidence: derived, source: "Quebec 2008 study: 94.2% five-year housing co-op survival -> 1.2%/yr"}
+  # --- groceries -----------------------------------------------------------
+  grocery_share:      {value: 0.079, low: 0.070, high: 0.090, good: high, confidence: sourced, source: "BLS 2024: food at home 7.9% of spending"}
+  grocery_margin:     {value: 0.017, low: 0.007, high: 0.030, good: high, confidence: sourced, source: "FMI: average food-retailer net profit 1.7% in 2024 (1.6% 2023, 2.3% 2022)"}
+  grocery_penalty:    {value: 0.005, low: 0.000, high: 0.020, good: low, confidence: assumed, source: "Extra cost of a small co-op versus a chain, share of sales"}
+  grocery_equity:     {value: 0.10, low: 0.05, high: 0.20, good: low, confidence: assumed, source: "Own capital needed per $1 of annual sales"}
+  # --- primary care (the documented health node) ----------------------------
+  health_share:       {value: 0.020, low: 0.010, high: 0.034, good: high, confidence: assumed, source: "Primary-care-type spending; high = full $225/month dues relative to mean spending"}
+  health_surplus:     {value: null, low: -0.10, high: 0.10, good: high, confidence: derived, source: "Central value is COMPUTED from economics/open-health-coop-v2.py; range assumed"}
+  health_equity:      {value: 0.15, low: 0.08, high: 0.30, good: low, confidence: assumed, source: "Own capital needed per $1 of annual dues"}
+  # --- childcare -------------------------------------------------------------
+  childcare_share:    {value: 0.010, low: 0.005, high: 0.020, good: high, confidence: assumed, source: "Not separately published in the BLS 2024 release"}
+  childcare_margin:   {value: 0.010, low: 0.000, high: 0.020, good: high, confidence: sourced, source: "US Treasury 2021 / CEA 2022: provider margins usually under 1%"}
+  childcare_penalty:  {value: 0.000, low: -0.010, high: 0.010, good: low, confidence: assumed, source: "Volunteer parent labour could make this negative"}
+  childcare_equity:   {value: 0.10, low: 0.05, high: 0.20, good: low, confidence: assumed, source: "Own capital needed per $1 of annual fees"}
+  # --- worker-owned firms (industrial / artisan guilds) -------------------------
+  worker_share:       {value: 0.30, low: 0.15, high: 0.45, good: high, confidence: assumed, source: "Household spending that worker-owned firms could plausibly supply"}
+  worker_margin:      {value: 0.08, low: 0.04, high: 0.12, good: high, confidence: assumed, source: "Profit share of sales going to outside owners"}
+  worker_penalty:     {value: 0.010, low: -0.020, high: 0.040, good: low, confidence: assumed, source: "Cost disadvantage (or advantage, if negative) of worker ownership"}
+  worker_equity:      {value: 0.40, low: 0.20, high: 0.70, good: low, confidence: assumed, source: "Own capital needed per $1 of annual sales"}
+  # --- failure outside housing ----------------------------------------------------
+  failure:            {value: 0.06, low: 0.030, high: 0.091, good: low, confidence: derived, source: "Quebec: 62% five-year survival -> 9.1%/yr; 64% at 5y and 46% at 10y -> 6.4%/yr after year 5"}
+
+# Network model (economics/regional/network.py): does linking blueprints add robustness?
+# All money is a share of one co-op's yearly sales. Everything here is assumed except
+# `result_sd`, which is set so a stand-alone co-op matches Quebec's five-year survival.
+network:
+  sizes: [1, 2, 4, 8, 16]
+  years: 10
+  draws: 2000
+  seed: 20261226
+  mean_result: 0.02         # average yearly surplus
+  result_sd: 0.074          # calibrated: ~62% of stand-alone co-ops survive five years
+  start_reserve: 0.05
+  reserve_cap: 0.15         # surplus above this is paid out
+  pooled_share: 0.30        # part of reserves and surplus held in the common fund
+  aid_cap: 0.25             # most of the fund one co-op may draw in a year
+  common_shock: 0.30        # correlation: recessions and rate rises hit everyone
+  partners: 2               # sister co-ops each one relies on
+  partner_loss: 0.03        # loss in the year after a partner fails
+  guarantee_drag: 0.0       # yearly surplus lost to weaker discipline under an unlimited guarantee
+
+# Member investment fund (economics/regional/fund.py, docs/20-member-investment-fund.md).
+# Loss rates are not repeated here: they come from `failure` and `housing_failure` above.
+fund:
+  years: 20
+  draws: 2000
+  seed: 20261226
+  member_investment: 200       # USD per member per year; about 0.25% of average spending
+  members_start: 200
+  years_to_full_membership: 5
+  sizes: [1000, 5000, 20000]   # members once recruitment is complete
+  housing_part: 0.50           # share of invested money in housing; the rest in worker firms
+  housing_yield: 0.04          # assumed
+  worker_yield: 0.09           # assumed; the central worker firm earns about 17% on its capital
+  liquid_part: 0.20            # kept in insured deposits or Treasury bills
+  liquid_yield: 0.03           # assumed
+  target_return: 0.02          # yearly return aimed for, not promised
+  bad_year_chance: 0.15        # assumed
+  bad_year_factor: 3.0         # failures in a bad year versus a normal one
+  normal_redemptions: 0.05     # share of the fund members ask back each year
+  loan_repayments: 0.08        # share of invested money returning each year
+  arrangements:                # assumed running costs; replace with quotes
+    own: {name: "Own licensed fund", fixed: 150000, percent: 0.000}
+    hosted: {name: "Hosted by an existing loan fund", fixed: 25000, percent: 0.010}

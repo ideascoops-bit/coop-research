@@ -1,0 +1,94 @@
+# Claims register: what this project claims and how far each claim is established.
+# `python3 verify.py` re-tests every entry that has a `check`.
+#
+#   proven        follows from arithmetic or accounting, whatever the inputs
+#   conditional   true in the model for the stated inputs; as good as those inputs
+#   sourced       supported by a cited outside source (read directly or via search summary, as noted)
+#   untested      nobody has checked it; do not rely on it
+#   contradicted  the repository's own numbers or a cited source disagree
+claims:
+  # --- the thesis -------------------------------------------------------------
+  - {id: C-01, verdict: proven, check: transfer_identity, where: [docs/16-mathematical-model.md],
+     claim: "Co-ops redistribute margin: gains to members, workers and reserves equal owners' losses minus waste"}
+  - {id: C-02, verdict: proven, check: price_level_only, where: [docs/16-mathematical-model.md],
+     claim: "Co-ops lower the level of living costs once; they do not lower the lasting rate of inflation"}
+  - {id: C-03, verdict: conditional, check: ceiling_below_10_percent, where: [docs/16-mathematical-model.md],
+     claim: "Even at 100% coverage the modelled sectors can shift less than 10% of household spending"}
+  - {id: C-04, verdict: conditional, check: self_funding_is_slow, where: [docs/16-mathematical-model.md],
+     claim: "Growing only from own surplus, co-ops stay under 5% coverage after 30 years"}
+  - {id: C-05, verdict: conditional, check: investment_changes_scale, where: [docs/16-mathematical-model.md],
+     claim: "Members investing 0.25% of spending a year raises the bottom half's gain more than tenfold"}
+  - {id: C-06, verdict: conditional, check: wealth_shift_is_small, where: [docs/16-mathematical-model.md],
+     claim: "At that investment level the top-1% wealth share still moves by less than half a point in 30 years"}
+  - {id: C-07, verdict: conditional, check: housing_is_dearer_at_first, where: [docs/16-mathematical-model.md],
+     claim: "Cost-rent housing bought at today's prices costs members more in the first years"}
+  - {id: C-08, verdict: conditional, check: thin_margin_sectors, where: [docs/16-mathematical-model.md],
+     claim: "Groceries and childcare have too little margin to fund their own spread"}
+  - {id: C-09, verdict: untested, where: [README.md],
+     claim: "Enough people would join, invest in and competently run co-ops at the modelled scale"}
+  # --- the health node -----------------------------------------------------------
+  - {id: C-10, verdict: contradicted, check: node_has_no_surplus, where: [README.md, docs/12-coop-accelerator-pitch-thesis.md],
+     claim: "At $225 a month the health node generates a surplus to distribute 50/35/15"}
+  - {id: C-11, verdict: contradicted, check: vector_needs_higher_dues, where: [README.md, docs/01-economic-engine.md],
+     claim: "The 62/14/12/8/4 split is affordable at $225 a month"}
+  - {id: C-12, verdict: contradicted, check: escrow_unfunded_early, where: [docs/open-health-coop/malpractice-risk-pool.md],
+     claim: "Physician escrow covers the $250,000 retention during the first four years"}
+  - {id: C-13, verdict: contradicted, check: saas_fee_not_in_budget, where: [docs/12-coop-accelerator-pitch-thesis.md],
+     claim: "A chapter comfortably affords the $180,000 a year software fee (the budget holds $48,000, and the node has no surplus)"}
+  # --- the French documents --------------------------------------------------------
+  - {id: C-20, verdict: contradicted, check: scic_reserve_conflict,
+     where: [docs/13-eu-fr-expat-health-coop-model.md, docs/15-scic-regional-economic-impact.md],
+     claim: "A SCIC can place 15% of surplus in reserves and distribute 85% (the legal minimum reserve is 57.5%)"}
+  - {id: C-21, verdict: contradicted,
+     source: "https://fr.wikipedia.org/wiki/Société_coopérative_d'intérêt_collectif - secondary; confirm in loi 47-1775 art. 19 nonies",
+     where: [docs/13-eu-fr-expat-health-coop-model.md, docs/14-eu-fr-professional-and-investor-framework.md, docs/15-scic-regional-economic-impact.md],
+     claim: "A SCIC can pay ristournes (patronage rebates) to its members"}
+  - {id: C-22, verdict: contradicted, source: "Document 13 section 3 itself bills 70% of the tariff to CPAM",
+     where: [docs/13-eu-fr-expat-health-coop-model.md, docs/15-scic-regional-economic-impact.md],
+     claim: "The model puts zero strain on Assurance Maladie"}
+  - {id: C-23, verdict: conditional, check: french_ops_remainder, where: [docs/13-eu-fr-expat-health-coop-model.md],
+     claim: "With employer charges near 42% (assumed), listed French staff leave under 20% of the operations budget for rent and specialist fees"}
+  - {id: C-24, verdict: sourced, check: french_stipend_multiple, source: "https://sante.gouv.fr/le-principe-du-cesp (EUR 1,200/month gross; via search summary)",
+     where: [docs/15-scic-regional-economic-impact.md],
+     claim: "The EUR 65,000 stipend is over four times the State's own medical service-commitment allowance"}
+  - {id: C-25, verdict: contradicted, check: swiss_gap_conversion, source: "Swiss BWO figures via https://www.comparis.ch/immobilien/wohnungssuche/genossenschaftswohnung (search summary)",
+     where: [docs/08-cooperative-family-infrastructure.md, docs/15-scic-regional-economic-impact.md],
+     claim: "Cost-rent makes comparable homes 30-50% cheaper (like-for-like Swiss figures imply about 14-21%)"}
+  - {id: C-26, verdict: sourced, source: "https://bofip.impots.gouv.fr (CGI art. 209 VIII, via search summary); document 14 cites 209-0 A instead",
+     where: [docs/14-eu-fr-professional-and-investor-framework.md],
+     claim: "Surplus a SCIC places in indivisible reserves is deductible from corporate tax"}
+  - {id: C-27, verdict: untested, where: [docs/13-eu-fr-expat-health-coop-model.md],
+     claim: "A SCIC may reimburse members' medical surcharges without authorisation as an insurer or mutuelle"}
+  - {id: C-28, verdict: untested, where: [docs/13-eu-fr-expat-health-coop-model.md],
+     claim: "250,000 to 400,000 foreign retirees in France form the addressable market"}
+  - {id: C-29, verdict: untested, where: [docs/15-scic-regional-economic-impact.md],
+     claim: "Fertility gains measured in Brazilian housing-credit lotteries transfer to French cost-rent housing"}
+  # --- blueprints working together -----------------------------------------------------
+  - {id: C-30, verdict: contradicted, check: links_alone_weaken, where: [docs/17-blueprint-library.md],
+     claim: "Adding and linking more blueprints makes the system more robust by itself"}
+  - {id: C-31, verdict: conditional, check: shared_fund_needs_scale, where: [docs/17-blueprint-library.md],
+     claim: "A capped shared reserve cuts failures in a network of 16 co-ops but not in one of 4"}
+  - {id: C-32, verdict: conditional, check: guarantee_needs_discipline, where: [docs/17-blueprint-library.md],
+     claim: "An unlimited guarantee is worse than a capped fund if it weakens discipline by 2% of sales"}
+  - {id: C-33, verdict: proven, check: bylaws_lack_protections, where: [docs/18-protective-charter.md],
+     claim: "The template bylaws have no dissolution, independent audit, conflict-of-interest or quorum clause"}
+  # --- member investment fund and startup money ---------------------------------------------
+  - {id: C-50, verdict: conditional, check: own_fund_loses_money, where: [docs/20-member-investment-fund.md],
+     claim: "Members of a separate 5,000-person fund lose money over 10 years if they bear its running costs"}
+  - {id: C-51, verdict: conditional, check: hosting_cuts_startup_cost, where: [docs/20-member-investment-fund.md, docs/21-startup-funding.md],
+     claim: "Hosting the fund inside an existing lender cuts the startup grant by more than 75%"}
+  - {id: C-52, verdict: untested, where: [docs/20-member-investment-fund.md],
+     claim: "North Carolina law allows the member fund as drafted"}
+  - {id: C-53, verdict: untested, where: [docs/21-startup-funding.md],
+     claim: "Y Combinator or a similar accelerator would back a company built around co-ops"}
+  # --- history ------------------------------------------------------------------------------
+  - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (search summary)",
+     where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
+  - {id: C-41, verdict: sourced, source: "https://doaj.org/article/4d0e363695e147a98796da286efd6a0a (search summary)",
+     where: [docs/19-historical-evidence.md], claim: "Ostrom's design principles are well supported for shared natural resources"}
+  - {id: C-42, verdict: untested, where: [docs/19-historical-evidence.md],
+     claim: "Ostrom's principles work equally well for clinics, housing and factories"}
+  - {id: C-43, verdict: untested, where: [docs/19-historical-evidence.md],
+     claim: "Co-ops can greatly reduce inequality peacefully and without political change"}
+  - {id: C-44, verdict: untested, where: [docs/19-historical-evidence.md],
+     claim: "Dalio's cycles predict what happens to unequal, indebted societies"}

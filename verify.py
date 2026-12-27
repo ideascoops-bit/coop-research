@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""Verify everything in this repository that a computer can verify.
+
+    python3 verify.py            run every check; exit code 1 if anything fails
+    python3 verify.py --write    regenerate model outputs, then run every check
+    python3 verify.py --elixir   also run the Elixir test suite (needs mix)
+
+It cannot verify law, tax, insurance, or the realism of assumptions. Those are
+listed by status in docs/claims.yaml.
+"""
+import argparse
+import re
+import subprocess
+import sys
+import tempfile
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "economics" / "regional"))
+sys.path.insert(0, str(ROOT / "tools"))
+import model as m  # noqa: E402
+import network as net  # noqa: E402
+import fund  # noqa: E402
+import evidence  # noqa: E402
+
+TRAJECTORIES = ROOT / "economics" / "regional" / "trajectories.csv"
+MODEL_DOC = ROOT / "docs" / "16-mathematical-model.md"
+CLAIMS = ROOT / "docs" / "claims.yaml"
+LIBRARY_DOC = ROOT / "docs" / "17-blueprint-library.md"
+FUND_DOC = ROOT / "docs" / "20-member-investment-fund.md"
+UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
+BLUEPRINTS = ROOT / "docs" / "blueprints.yaml"
+GATES = ("design", "budget", "law", "data", "pilot")
+VERDICTS = {"proven", "conditional", "sourced", "untested", "contradicted"}
+failures = []
+
+
+def check(name, ok, detail=""):
+    print(f"  {'ok  ' if ok else 'FAIL'} {name}" + (f" - {detail}" if detail and not ok else ""))
+    if not ok:
+        failures.append(name)
+
+
+def run_tests(suites):
+    """Run independent test suites at the same time; report them in order."""
+    def run(suite):
+        _, command, cwd = suite
+        return subprocess.run(command, cwd=cwd, capture_output=True, text=True)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for (name, _, _), done in zip(suites, pool.map(run, suites)):
+            check(name, done.returncode == 0, "\n" + (done.stdout + done.stderr)[-2000:])
+
+
+def generated(path, marker, text, write):
+    """Check (or rewrite) the generated block between two markers in a document."""
+    start, end = f"<!-- {marker}:start -->", f"<!-- {marker}:end -->"
+    head, rest = path.read_text(encoding="utf-8").split(start)
+    old, tail = rest.split(end)
+    if write:
+        path.write_text(f"{head}{start}\n{text}{end}{tail}", encoding="utf-8")
+        old = f"\n{text}"
+    check(f"{marker} tables in {path.name} match code", old == f"\n{text}", "run --write")
+
+
+def blueprint_tables():
+    items = yaml.safe_load(BLUEPRINTS.read_text(encoding="utf-8"))["blueprints"]
+    by_id = {b["id"]: b for b in items}
+    check("blueprint IDs are unique", len(by_id) == len(items))
+    check("blueprint documents exist", all((ROOT / d).exists() for b in items for d in b["docs"]))
+    known = all(x in by_id for b in items for x in b["needs"] + b["helps"])
+    check("blueprint links point to real blueprints", known)
+    check("blueprint gates are valid", all(
+        tuple(b["gates"]) == GATES and set(b["gates"].values()) <= {"done", "partial", "open"} for b in items))
+    if not known:
+        return ""
+    step, level = {}, 1
+    while len(step) < len(items):
+        ready = [b["id"] for b in items if b["id"] not in step and all(n in step for n in b["needs"])]
+        if not ready:
+            check("blueprint dependencies are not circular", False)
+            return ""
+        step.update(dict.fromkeys(ready, level))
+        level += 1
+    check("blueprint dependencies are not circular", True)
+    lines = ["| Build order | Blueprint | Needs first | " + " | ".join(g.capitalize() for g in GATES) + " | Next step |",
+             "|---:|---|---|" + "---|" * len(GATES) + "---|"]
+    for b in sorted(items, key=lambda b: step[b["id"]]):
+        needs = ", ".join(by_id[n]["name"] for n in b["needs"]) or "–"
+        lines.append(f"| {step[b['id']]} | {b['name']} | {needs} | "
+                     + " | ".join(b["gates"][g] for g in GATES) + f" | {b['next']} |")
+    lines += ["", "| Blueprint | Strengthens |", "|---|---|"]
+    lines += [f"| {b['name']} | {', '.join(by_id[h]['name'] for h in b['helps'])} |" for b in items if b["helps"]]
+    return "\n".join(lines) + "\n"
+
+
+def node_csv():
+    v2 = m.load_node_model()
+    with tempfile.TemporaryDirectory() as folder:
+        v2.OUTPUT_PATH = str(Path(folder) / "out.csv")
+        v2.main()
+        return Path(v2.OUTPUT_PATH).read_bytes()
+
+
+# --------------------------------------------------------------- claim checks
+# Each returns True when the verdict recorded in docs/claims.yaml still holds.
+def claim_checks(data):
+    p = m.central(data)
+    node = m.node_viability()["as documented"]
+    central = m.simulate(data, p)[-1]
+    invested = m.simulate(data, p, 0.0025)[-1]
+    dues = 3_000_000                                # EUR, documents 13-15
+    french_staff = 4 * 180_000 + 2 * 85_000 + 3 * 65_000
+    q = data["network"]
+    linked = {(mode, n): net.measure(q, n, mode)["failure"]
+              for mode, n in (("alone", 4), ("alone", 16), ("linked", 16), ("fund", 4), ("fund", 16))}
+    drag = net.measure(dict(q, guarantee_drag=0.02), 16, "unlimited")["failure"]
+    bylaws = (ROOT / "docs/open-health-coop/legal/01-articles-and-bylaws.md").read_text(encoding="utf-8").lower()
+    fc = data["fund"]
+    fund_plan = {key: fund.plan(fc, p, key, 5000) for key in ("own", "hosted")}
+    own_members = fund.member_outcomes(fc, p, "own", 5000, False)
+    escrow = 0.0
+    for _ in range(4):                              # years to reach the $250k cap
+        escrow = escrow * 1.04 + 54_000
+    return {
+        "transfer_identity": lambda: abs(central["ledger_residual"]) < 0.01,
+        "price_level_only": lambda: -central["price_level_all"] <= sum(m.ceiling(p).values()),
+        "ceiling_below_10_percent": lambda: sum(m.ceiling(p).values()) < 0.10,
+        "node_has_no_surplus": lambda: node["surplus_share"] < 0,
+        "vector_needs_higher_dues": lambda: node["vector_dues"] > 225,
+        "self_funding_is_slow": lambda: central["coverage_worker"] < 0.05 and central["coverage_housing"] < 0.05,
+        "investment_changes_scale": lambda: invested["bottom50_gain_usd"] > 10 * central["bottom50_gain_usd"],
+        "wealth_shift_is_small": lambda: abs(invested["top1_wealth_share"] - 0.290) < 0.005,
+        "housing_is_dearer_at_first": lambda: m.rent_discount(0, p["housing_opex"], p["housing_premium"], p["rent_growth"]) < 0,
+        "thin_margin_sectors": lambda: m.growth_rate(p, "grocery") < 0.01 and m.growth_rate(p, "childcare") < 0,
+        "scic_reserve_conflict": lambda: 0.15 < 0.15 + 0.85 * 0.50 and abs(0.15 + 0.85 * 0.50 - 0.575) < 1e-12,
+        "french_stipend_multiple": lambda: 65_000 / (1_200 * 12) > 4,
+        "french_ops_remainder": lambda: 0.62 * dues - french_staff * 1.42 < 0.62 * dues * 0.20,
+        "saas_fee_not_in_budget": lambda: 180_000 > 48_000 and 180_000 / 2_700_000 > 0.06,
+        "swiss_gap_conversion": lambda: abs(1 - 1 / 1.165 - 0.142) < 0.001 and abs(1 - 1 / 1.26 - 0.206) < 0.001,
+        "links_alone_weaken": lambda: linked["linked", 16] > linked["alone", 16],
+        "shared_fund_needs_scale": lambda: linked["fund", 16] < linked["alone", 16] and linked["fund", 4] > linked["alone", 4],
+        "guarantee_needs_discipline": lambda: drag > linked["fund", 16],
+        "bylaws_lack_protections": lambda: not any(w in bylaws for w in ("dissolution", "independent audit", "conflict of interest", "quorum")),
+        "own_fund_loses_money": lambda: own_members[len(own_members) // 2] < 1,
+        "hosting_cuts_startup_cost": lambda: fund_plan["hosted"]["grant"] < 0.25 * fund_plan["own"]["grant"] < 500_000,
+        "escrow_unfunded_early": lambda: escrow < 250_000,
+    }
+
+
+def verify_claims(data):
+    claims = yaml.safe_load(CLAIMS.read_text(encoding="utf-8"))["claims"]
+    checks = claim_checks(data)
+    ids = [c["id"] for c in claims]
+    check("claim IDs are unique", len(ids) == len(set(ids)))
+    used = set()
+    for c in claims:
+        ok = c["verdict"] in VERDICTS
+        ok &= all((ROOT / path).exists() for path in c["where"])
+        ok &= bool(c.get("check") or c.get("source") or c["verdict"] == "untested")
+        if c.get("check"):
+            used.add(c["check"])
+            ok &= c["check"] in checks and bool(checks[c["check"]]())
+        check(f"{c['id']} [{c['verdict']}] {c['claim'][:70]}", ok)
+    check("every claim check is used", used == set(checks), str(set(checks) - used))
+    print("  tally:", ", ".join(f"{n} {v}" for v, n in sorted(Counter(c["verdict"] for c in claims).items())))
+
+
+def verify_links():
+    broken = []
+    for path in [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"), *(ROOT / "feedback").glob("*.md")]:
+        for target in re.findall(r"\]\(([^)#\s]+)(?:#[^)]*)?\)", path.read_text(encoding="utf-8")):
+            if not re.match(r"[a-z]+:", target) and not (path.parent / target).exists():
+                broken.append(f"{path.relative_to(ROOT)} -> {target}")
+    check("relative links resolve", not broken, "; ".join(broken))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--write", action="store_true")
+    parser.add_argument("--elixir", action="store_true")
+    args = parser.parse_args()
+    data = m.load()
+
+    print("Generated outputs")
+    trajectories, node = m.trajectories_csv(data).encode(), node_csv()
+    node_path = ROOT / "economics" / "coop_model_v2_results.csv"
+    if args.write:
+        TRAJECTORIES.write_bytes(trajectories)
+        node_path.write_bytes(node)
+    check("node model CSV matches code", node_path.read_bytes() == node, "run --write")
+    check("regional CSV matches code", TRAJECTORIES.exists() and TRAJECTORIES.read_bytes() == trajectories, "run --write")
+    generated(MODEL_DOC, "results", m.results_markdown(data), args.write)
+    generated(LIBRARY_DOC, "network", net.results_markdown(data["network"]), args.write)
+    generated(FUND_DOC, "fund", fund.results_markdown(data["fund"], m.central(data)), args.write)
+    generated(UNITS_DOC, "units", evidence.table(), args.write)
+    generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
+
+    print("Tests")
+    suites = [("node model tests", [sys.executable, "economics/test_open-health-coop-v2.py"], ROOT),
+              ("regional model tests", [sys.executable, "economics/regional/test_model.py"], ROOT),
+              ("network model tests", [sys.executable, "economics/regional/test_network.py"], ROOT),
+              ("fund model tests", [sys.executable, "economics/regional/test_fund.py"], ROOT),
+              ("evidence rule tests", [sys.executable, "tools/test_evidence.py"], ROOT)]
+    if args.elixir:
+        suites.append(("Elixir tests", ["mix", "test"], ROOT / "coop_network"))
+    run_tests(suites)
+
+    _, _, errors = evidence.load()
+    check("submitted evidence follows the rules", not errors, "; ".join(errors))
+
+    print("Claims (docs/claims.yaml)")
+    verify_claims(data)
+    print("Documents")
+    verify_links()
+    print(f"\n{len(failures)} failure(s)" if failures else "\nAll checks passed.")
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

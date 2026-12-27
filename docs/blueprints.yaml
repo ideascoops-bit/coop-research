@@ -1,0 +1,93 @@
+# The blueprint library. `python3 verify.py --write` turns this into the tables in
+# docs/17-blueprint-library.md and fails if a dependency is missing or circular.
+#
+# needs:  must exist first.   helps: gets stronger when this one is present.
+# gates:  what has been established so far
+#   design  written        budget  costs and income reconcile    law  counsel has approved
+#   data    key inputs measured, not assumed    pilot  tried by real members
+# Gate values: done | partial | open
+blueprints:
+  - id: charter
+    name: Common charter and protective rules
+    docs: [docs/18-protective-charter.md, docs/02-legal-architecture.md, docs/open-health-coop/legal/01-articles-and-bylaws.md]
+    needs: []
+    helps: [member-capital, federation, housing, worker-firms, health, food, culinary, childcare]
+    gates: {design: partial, budget: open, law: open, data: partial, pilot: open}
+    next: Counsel review of the draft clauses in one jurisdiction
+  - id: ledger
+    name: Open accounting and verification
+    docs: [docs/01-economic-engine.md, docs/16-mathematical-model.md, docs/22-open-verification.md, coop_network/README.md]
+    needs: [charter]
+    helps: [member-capital, federation]
+    gates: {design: done, budget: open, law: open, data: partial, pilot: open}
+    next: Publish a standard set of accounts any co-op can fill in
+  - id: member-capital
+    name: Member investment fund
+    docs: [docs/20-member-investment-fund.md, docs/21-startup-funding.md]
+    needs: [charter, ledger]
+    helps: [housing, worker-firms]
+    gates: {design: partial, budget: partial, law: open, data: open, pilot: open}
+    next: Securities counsel opinion and a host loan fund in North Carolina
+  - id: housing
+    name: Cost-rent and limited-equity housing
+    docs: [docs/05-sector-legal-overlays.md, docs/08-cooperative-family-infrastructure.md]
+    needs: [charter, ledger, member-capital]
+    helps: [childcare, education]
+    gates: {design: partial, budget: open, law: open, data: open, pilot: open}
+    next: One real building budget with a dated loan quote
+  - id: worker-firms
+    name: Worker-owned firms and industrial guild
+    docs: [docs/05-sector-legal-overlays.md]
+    needs: [charter, ledger, member-capital]
+    helps: [housing, federation]
+    gates: {design: partial, budget: open, law: open, data: open, pilot: open}
+    next: Accounts from 20 existing worker-owned firms
+  - id: federation
+    name: Federation, shared reserve and audit
+    docs: [docs/06-federation-protocol-schema.md, docs/open-health-coop/research/civic-scaling-layers.md]
+    needs: [charter, ledger]
+    helps: [housing, worker-firms, health, food, culinary, childcare]
+    gates: {design: partial, budget: open, law: open, data: open, pilot: open}
+    next: Decide the aid rules tested in document 17
+  - id: health
+    name: Health co-op
+    docs: [docs/open-health-coop/README.md, docs/11-hsa-hdhp-coop-framework.md]
+    needs: [charter, ledger]
+    helps: [childcare, education]
+    gates: {design: done, budget: open, law: open, data: partial, pilot: open}
+    next: Close the budget (F-003) and the first-year insurance gap (F-001)
+  - id: food
+    name: Agrarian commons
+    docs: [docs/05-sector-legal-overlays.md]
+    needs: [charter, ledger]
+    helps: [culinary, health]
+    gates: {design: partial, budget: open, law: open, data: open, pilot: open}
+    next: Farm budget with yields and crop-loss history
+  - id: culinary
+    name: Culinary and artisan guild
+    docs: [docs/10-culinary-and-artisan-guild-mso.md]
+    needs: [charter, ledger]
+    helps: [food]
+    gates: {design: partial, budget: open, law: open, data: open, pilot: open}
+    next: Shared-kitchen budget from an existing operator
+  - id: childcare
+    name: Parent and educator childcare
+    docs: [docs/08-cooperative-family-infrastructure.md]
+    needs: [charter, ledger]
+    helps: [worker-firms]
+    gates: {design: partial, budget: open, law: open, data: open, pilot: open}
+    next: Show how it survives on margins under 1% without subsidy
+  - id: education
+    name: Education trust
+    docs: [docs/open-health-coop/legal/04-health-corps-contract.md]
+    needs: [charter, ledger, health]
+    helps: [health, worker-firms]
+    gates: {design: partial, budget: open, law: open, data: open, pilot: open}
+    next: Fund whole commitments, not single years (F-006)
+  - id: france
+    name: French overlay
+    docs: [docs/13-eu-fr-expat-health-coop-model.md, docs/14-eu-fr-professional-and-investor-framework.md, docs/15-scic-regional-economic-impact.md]
+    needs: [charter, ledger, health]
+    helps: []
+    gates: {design: partial, budget: open, law: open, data: open, pilot: open}
+    next: Resolve the surplus rules with French counsel (F-011)
