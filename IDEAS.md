@@ -50,4 +50,4 @@ An idea that is set aside can come back when someone finds something new.
 | A yearly audit protects a shared fund | [It did not in Kenya](docs/19-historical-evidence.md#beyond-the-west) |
 | Everyone in Athens shared responsibility | [Most adults could not vote](docs/19-historical-evidence.md#athens). The methods are still useful |
 
-The full list of tested claims is in [the claims register](docs/claims.yaml).
+The full list of tested claims is in [the claims list](docs/claims.md).

@@ -114,10 +114,11 @@ priority because they affect whether the concept is viable.
 - [ ] Read the full papers behind `docs/19`, replace its Wikipedia links, and fill its gaps.
 - [ ] **F-003:** Choose dues that give the health node a surplus. Break-even is
       $225/month as documented and $294/month at the repository's pay benchmarks.
-      A plan that balances at $225 is ready to choose or reject: `docs/27`.
+      `docs/27` compares three plans; one balances at $225. Needs outside review.
 - [x] **F-003:** Cost the build-up period (`docs/29`).
-- [ ] **F-003:** Decide whether the first clinic starts with one doctor, and test it with
-      non-binding pledges from 200 to 300 families.
+- [ ] **F-003:** Find someone who runs a direct primary care clinic to check `docs/29`,
+      especially how fast it fills and the cost of cover for an absent doctor.
+- [ ] Get the first outside review of any claim (`REVIEW.md`).
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay

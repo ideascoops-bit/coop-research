@@ -6,6 +6,9 @@
 #   sourced       supported by a cited outside source (read directly or via search summary, as noted)
 #   untested      nobody has checked it; do not rely on it
 #   contradicted  the repository's own numbers or a cited source disagree
+#
+# When someone outside the project reviews a claim, add it here, including reviews that disagree:
+#   reviews: [{by: github-name, says: holds up | is wrong | depends, link: https://...}]
 claims:
   # --- the thesis -------------------------------------------------------------
   - {id: C-01, verdict: proven, check: transfer_identity, where: [docs/16-mathematical-model.md],

@@ -1,7 +1,7 @@
 # 29. Opening the Clinic: What It Costs to Get to Full Size
 
 > **Status: Model, not a quote.** It uses the simpler plan in [document 27](27-us-clinic-budget-options.md),
-> which has not been adopted. Several setup figures are assumptions, listed below.
+> with a North Carolina example. Several setup figures are assumptions, listed below. Put in your own.
 
 **The short answer:** a clinic for 1,000 families that balances once full still needs
 **$1.2 to $2.2 million** to get there. A much safer first step is **one doctor and 200 families
@@ -46,8 +46,8 @@ full.
 2. **Families who sign up early are worth more than almost anything else.** For a one-doctor clinic, 200
    founding families cut the money needed by about two-thirds.
 3. **Hiring slowly is cheaper but takes far longer:** about seven years to fill instead of two.
-   It also protects us: if only 700 families ever join, the clinic can stop at three doctors.
-   Hiring all four at once would lose money every year.
+   It also limits the risk: if only 700 families ever join, the clinic can stop at three doctors.
+   With only 700 families, hiring all four at once would lose money every year.
 4. **Higher doctor pay is the greatest danger.** At $330,000, the one-doctor clinic never covers its bills.
 
 ## A safer way to start

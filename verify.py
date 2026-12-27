@@ -49,6 +49,8 @@ FRENCH_DOC = ROOT / "docs" / "13-eu-fr-expat-health-coop-model.md"
 IMPACT_DOC = ROOT / "docs" / "15-scic-regional-economic-impact.md"
 US_DOC = ROOT / "docs" / "27-us-clinic-budget-options.md"
 OPENING_DOC = ROOT / "docs" / "29-opening-the-clinic.md"
+CLAIMS_DOC = ROOT / "docs" / "claims.md"
+REVIEWS = {"holds up", "is wrong", "depends"}
 UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
 BLUEPRINTS = ROOT / "docs" / "blueprints.yaml"
 GATES = ("design", "budget", "law", "data", "pilot")
@@ -81,6 +83,24 @@ def generated(path, marker, text, write):
         path.write_text(f"{head}{start}\n{text}{end}{tail}", encoding="utf-8")
         old = f"\n{text}"
     check(f"{marker} tables in {path.name} match code", old == f"\n{text}", "run --write")
+
+
+def claims_table():
+    """List every claim for readers, grouped by verdict, with a link to review each one."""
+    claims = yaml.safe_load(CLAIMS.read_text(encoding="utf-8"))["claims"]
+    cell = lambda text: str(text).replace("|", "\\|")
+    lines = []
+    for verdict in ("proven", "conditional", "sourced", "untested", "contradicted"):
+        group = [c for c in claims if c["verdict"] == verdict]
+        lines += [f"## {verdict.capitalize()} ({len(group)})", "", "| Claim | What it says | Basis | Read more | Reviews |", "|---|---|---|---|---|"]
+        for c in group:
+            basis = "Rerun by `verify.py`" if c.get("check") else cell(c.get("source", "None yet"))
+            where = "<br>".join(f"[{Path(w).stem}]({'../' + w if not w.startswith('docs/') else w[5:]})" for w in c["where"])
+            reviews = [f"[{r['says']}]({r['link']}) ({r['by']})" for r in c.get("reviews", [])]
+            reviews.append(f"[Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+{c['id']})")
+            lines.append(f"| {c['id']} | {cell(c['claim'])} | {basis} | {where} | {'<br>'.join(reviews)} |")
+        lines.append("")
+    return "\n".join(lines)
 
 
 def blueprint_tables():
@@ -199,6 +219,7 @@ def verify_claims(data):
         ok = c["verdict"] in VERDICTS
         ok &= all((ROOT / path).exists() for path in c["where"])
         ok &= bool(c.get("check") or c.get("source") or c["verdict"] == "untested")
+        ok &= all(set(r) == {"by", "says", "link"} and r["says"] in REVIEWS for r in c.get("reviews", []))
         if c.get("check"):
             used.add(c["check"])
             ok &= c["check"] in checks and bool(checks[c["check"]]())
@@ -244,6 +265,7 @@ def main():
         generated(doc, "french10", french_budget.ten_years_markdown(french_budget.load()), args.write)
     generated(US_DOC, "usbudget", us_budget.results_markdown(us_budget.load()), args.write)
     generated(OPENING_DOC, "opening", us_opening.results_markdown(us_opening.load()), args.write)
+    generated(CLAIMS_DOC, "claims", claims_table(), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
 

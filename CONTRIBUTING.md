@@ -28,6 +28,9 @@ We actively seek contributions across four main domains:
 - Editing research papers for clarity, academic rigor, and peer review.
 - Adding real-world case studies of successful multi-stakeholder co-ops, Community Land Trusts (CLTs), and mutual aid organizations.
 
+### Review a Claim or a Model
+- Say whether it holds up, is wrong, or depends, and how you checked. Start with [`REVIEW.md`](REVIEW.md).
+
 ### Share an Idea
 - Add any idea, at any stage, to [`IDEAS.md`](IDEAS.md) or an issue. No proof is needed to start.
   Evidence comes later, before an idea goes into a plan.

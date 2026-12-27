@@ -1,7 +1,7 @@
 # 27. US Clinic: How to Close the Budget
 
-> **Status: Options for a decision.** Nothing here has been adopted. The main model still uses the
-> plan as written. Figures are for the first year, with 1,000 families paying $225 a month.
+> **Status: Options to compare, for any group planning a clinic.** The [main model](operations-deficit-scenarios.md) uses the
+> first one. Figures are for the first year, with 1,000 families paying $225 a month.
 
 **The short answer:** the clinic is not overstaffed with doctors. It promises too much from each
 dollar before paying its bills. Buying ordinary malpractice insurance and making smaller promises

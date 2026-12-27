@@ -6,6 +6,9 @@ Homes, clinics, workplaces and food can belong to the people who use them. Commu
 done it before. We are collecting what worked, what failed and what it takes, so the next
 group can start further ahead. Every idea here is open to use, question and test.
 
+**This is a research reference, not a company or a plan for one town.** Take what fits your community,
+and tell us what holds up and what does not.
+
 **[See what your town could own →](https://ideascoops-bit.github.io/coop-research/)** · **[Why we are building this →](WHY.md)**
 
 | I want to… | Go to |
@@ -16,6 +19,7 @@ group can start further ahead. Every idea here is open to use, question and test
 | Learn from history | [Historical evidence](docs/19-historical-evidence.md) |
 | Share an idea | [Ideas we are exploring, and what we learned](IDEAS.md) |
 | Start something | [Kit: a worker-owned workshop](kits/workshop/README.md) (first draft) |
+| Check our work, or prove us wrong | [How to review a claim or a model](REVIEW.md) |
 | Help | [Pick an open question](docs/22-open-verification.md) |
 
 ---

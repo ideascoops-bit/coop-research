@@ -1,7 +1,7 @@
 # Know Your Clinic: A 90-Minute Session for New Members
 
 > **Draft, not yet tried.** Figures come from the
-> [simpler US budget option](../../docs/27-us-clinic-budget-options.md), which has not been adopted. Replace them
+> [simpler US budget option](../../docs/27-us-clinic-budget-options.md), an example. Replace them
 > with your clinic's own.
 
 **Goal:** everyone leaves able to explain where the money goes, what could go wrong, and how to have a
