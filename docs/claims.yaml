@@ -113,6 +113,8 @@ claims:
      claim: "With ordinary malpractice insurance and smaller promises, the US clinic balances at $225 a month"}
   - {id: C-71, verdict: conditional, check: us_simpler_plan_needs_members, where: [docs/27-us-clinic-budget-options.md],
      claim: "Even the simpler US plan loses money if only 850 families join"}
+  - {id: C-72, verdict: untested, where: [docs/open-health-coop/legal/05-when-care-goes-wrong.md],
+     claim: "Telling members about mistakes early and offering quick help reduces lawsuits at a small co-op clinic"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

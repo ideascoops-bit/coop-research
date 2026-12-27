@@ -1,0 +1,50 @@
+# Ideas
+
+**Every idea is welcome, including half-formed ones.** We write down what happened to each, even when it did
+not work, so the next person can start further ahead.
+
+[**Share an idea**](https://github.com/ideascoops-bit/coop-research/issues/new?template=idea.md). You
+do not need proof or expertise. One sentence is enough.
+
+## How an idea moves
+
+1. **New:** someone shares it
+2. **Exploring:** we look for evidence, law and people who have tried it
+3. **In a plan:** it is written into a blueprint, with its open questions
+4. **Changed** or **set aside:** we learned something, and we say what
+
+An idea that is set aside can come back when someone finds something new.
+
+## Exploring
+
+| Idea | What we know so far | What would help |
+|---|---|---|
+| Members share responsibility when care goes wrong | Blocking lawsuits is unlikely to be fair or lawful. [Early honesty, quick help and mediation](docs/open-health-coop/legal/05-when-care-goes-wrong.md) look better | A malpractice lawyer and an insurer |
+| One insurance policy for the whole clinic | Practices can buy group cover. [Separate limits for each doctor](docs/27-us-clinic-budget-options.md#insuring-the-clinic) look safest | A real quote |
+| Open the student fund to nurses and other clinics | One clinic has [too few jobs](docs/24-scholar-capacity.md) for the students it could fund | Nearby clinics that would hire them |
+| Free starter kits that others can copy | Early plywood co-ops [became a template](docs/19-historical-evidence.md#why-co-ops-and-communities-closed) for later ones | A group to try [the workshop kit](kits/workshop/README.md) |
+| Small factories where less experienced crews build homes | [One of our videos](WHY.md) inspired it. Not tested | A builder and real costs |
+| Food from a few acres, designed as a whole | Inspired by a video. Not tested | A farmer's yearly accounts |
+
+## In a plan
+
+| Idea | Where |
+|---|---|
+| Neighbours invest small amounts together | [Shared fund](docs/20-member-investment-fund.md) |
+| Rules that stop a co-op being sold off or captured | [Protective charter](docs/18-protective-charter.md) |
+| Everyone who works there can become an owner | [Charter clause 9](docs/18-protective-charter.md) |
+| Members chosen by lot to check on leaders | [Charter clause 5](docs/18-protective-charter.md) |
+
+## Changed or set aside
+
+| Idea | What we learned |
+|---|---|
+| Members give up the right to sue the co-op | It could leave injured people with nothing, and may not hold up in court. Counsel still needs to confirm |
+| Doctors insure themselves from day one | The fund is [empty when it is needed most](docs/malpractice-funding-review-brief.md) |
+| Four doctors for the French clinic | It needed [one or two](docs/13-eu-fr-expat-health-coop-model.md) |
+| Co-ops grow fast from their own surplus | [Too slow](docs/16-mathematical-model.md) without outside or member investment |
+| Linked co-ops are always safer | Links alone can [spread trouble](docs/17-blueprint-library.md) |
+| A yearly audit protects a shared fund | [It did not in Kenya](docs/19-historical-evidence.md#beyond-the-west) |
+| Everyone in Athens shared responsibility | [Most adults could not vote](docs/19-historical-evidence.md#athens). The methods are still useful |
+
+The full list of tested claims is in [the claims register](docs/claims.yaml).

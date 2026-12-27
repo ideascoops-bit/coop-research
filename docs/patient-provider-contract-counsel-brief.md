@@ -79,6 +79,10 @@ The arbitration addendum proposes standalone execution, plain-language fiduciary
 
 The Member Agreement waives vicarious liability, ostensible agency, and enterprise liability against the Cooperative, its Board, and non-treating members. Counsel must assess enforceability under North Carolina law and any credentialing or payer-contract implications.
 
+**Proposed alternative (2026-12-26):** replace this waiver and the arbitration addendum with
+[early disclosure, quick help and optional mediation](open-health-coop/legal/05-when-care-goes-wrong.md).
+Members would keep the right to go to court. Please review both versions.
+
 ---
 
 ## 4. Specific Questions for North Carolina Health Counsel

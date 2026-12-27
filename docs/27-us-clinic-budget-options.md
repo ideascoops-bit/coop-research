@@ -63,6 +63,32 @@ in this budget.
 
 Both surveys were answered by doctors who chose to take part.
 
+## Insuring the clinic
+
+The practice can buy **one group policy**. The insurer still looks at each doctor's
+specialty and history. The main choice is how the protection is divided:
+
+| | How it works | Trade-off |
+|---|---|---|
+| Separate limits | Each doctor has their own amount of cover | Costs more; one claim cannot use up another doctor's cover |
+| Shared limits | Everyone draws from one pot | [Costs less](https://www.wtwco.com/en-US/Insights/2020/09/physicians-professional-liability-limits); [one large claim](https://www.tdia.com/101/med-mal-101/limits-shared-vs-separate/) can leave others short |
+
+**Our suggestion:** separate limits for each doctor, plus cover for the co-op itself. The budget
+does not yet include that extra cover.
+
+**Ask the broker for:**
+
+1. A price with separate limits, and one with shared limits
+2. Cover for the co-op, the medical practice and the management company, if they are separate
+3. Cover for nurses and medical assistants
+4. Whether legal defence costs reduce the money available for claims
+5. The cost of "tail" cover when a doctor leaves or the policy ends
+6. Whether early apologies, offers and mediation are allowed. See
+   [when care goes wrong](open-health-coop/legal/05-when-care-goes-wrong.md)
+
+**Tell the broker:** four family doctors, direct primary care, about 2,500 patients, North Carolina, no
+surgery or births, not yet open.
+
 ## What to check before relying on this
 
 1. **A malpractice quote** for four family doctors in North Carolina. The figure used comes from

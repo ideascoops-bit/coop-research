@@ -24,6 +24,9 @@ Member acknowledges and agrees that:
 1. Each treating Physician operates through an independent **Professional Limited Liability Company (PLLC)** and is not an employee or agent of the Cooperative.
 2. The Cooperative's physical clinics, diagnostic equipment, real estate, and pooled member funds are strictly partitioned from the individual professional liabilities of any Practitioner.
 
+> **Sections 3 and 4 may be replaced.** They ask members to give up rights, which may be neither
+> enforceable nor fair. See the [proposed replacement](05-when-care-goes-wrong.md).
+
 ## 3. Covenant of Individual-Only Recourse
 In consideration of mutual cooperative ownership and reduced membership fees, Member agrees that any legal or equitable claim arising out of clinical diagnosis, treatment, or medical advice shall be brought **solely and exclusively against**:
 1. The individual treating Practitioner's PLLC;

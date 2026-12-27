@@ -14,6 +14,7 @@ group can start further ahead. Every idea here is open to use, question and test
 | See the whole map | [Blueprint library](docs/17-blueprint-library.md) |
 | Know if it could work | [The mathematical model](docs/16-mathematical-model.md) |
 | Learn from history | [Historical evidence](docs/19-historical-evidence.md) |
+| Share an idea | [Ideas we are exploring, and what we learned](IDEAS.md) |
 | Start something | [Kit: a worker-owned workshop](kits/workshop/README.md) (first draft) |
 | Help | [Pick an open question](docs/22-open-verification.md) |
 
