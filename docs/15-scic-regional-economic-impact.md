@@ -142,6 +142,9 @@ The financial viability of a regional SCIC node relies on strict deterministic r
 ### 10-Year Financial Simulation (1,000 Household Cohort)
 At **1,000 member households** contributing **€250/month** (€3,000/year = **€3,000,000 gross annual revenue**), the co-op's fixed allocation vector ($\vec{\alpha}$) generates the following 10-year capital trajectory (compounding reserves at 4.0% annual yield):
 
+> **Do not rely on this table yet.** It assumes the clinic breaks even. The
+> [budget check in document 13](13-eu-fr-expat-health-coop-model.md) shows a yearly loss with four GPs.
+
 | Year | Annual Gross Revenue | Treasury Reserve (14%) | Health Bursary Trust (12%) | Physician Risk Escrow (8%) | Cumulative MD Equity Overflow |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Yr 1** | €3,000,000 | €420,000 | €360,000 | €240,000 | €0 |

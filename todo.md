@@ -116,8 +116,10 @@ priority because they affect whether the concept is viable.
       $225/month as documented and $294/month at the repository's pay benchmarks.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay
       ristournes, then rewrite the 50/35/15 split in documents 13 to 15.
-- [ ] **F-012:** Build a French bottom-up budget with employer charges, rent and
-      specialist fees.
+- [x] **F-012:** Build a French bottom-up budget with employer charges, rent and
+      specialist fees. (`economics/french_budget.py`)
+- [ ] **F-012, rest:** Get real French salaries and a rent quote, add consultation income,
+      choose two or four GPs, then rebuild the ten-year tables in documents 13 and 15.
 - [x] **F-013:** Reset the aggregate insurance limit each policy year, then update
       the tests, CSV and malpractice brief before specialist review.
 - [x] **F-014:** Reconcile document 12 with the budget and member control, and delete

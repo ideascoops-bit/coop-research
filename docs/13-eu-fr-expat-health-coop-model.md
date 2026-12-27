@@ -96,6 +96,43 @@ The cooperative entity operates physically as a **`Maison de Santé Pluriprofess
 
 ## 4. 10-Year Actuarial Financial Model
 
+### Budget check: the plan as written does not balance
+
+The allocations below assume that running the clinic costs exactly 62% of dues. This budget
+adds the costs up instead.
+
+<!-- french:start -->
+| A year | Plan as written | Right-sized |
+|---|---:|---:|
+| GPs | 4 | 2 |
+| Members' dues | €3,000,000 | €3,000,000 |
+| Salaries | -€1,085,000 | -€575,000 |
+| Employer charges and salary tax | -€590,969 | -€312,889 |
+| Rent, equipment and other running costs | -€718,272 | -€380,524 |
+| Reserve, bursaries, escrow and insurance (38%) | -€1,140,000 | -€1,140,000 |
+| **Left for specialist fees** | **-€534,240** | **€591,587** |
+| Per household | -€534 | €592 |
+
+- Employer charges and salary tax add **54%** to salaries.
+- Members would need about **1.1 full-time GPs**, at the median of 1,481 patients each in French health centres.
+<!-- french:end -->
+
+**What it means:** four GPs is more than this many members need, and dues cannot pay for
+them. Smaller patient lists could be a choice, but members would have to pay more. Two GPs
+leave money for specialist fees and allow one to be away.
+
+**What it leaves out:**
+- Consultation fees paid by the French health system. They provide about 80% of health centres'
+  funding, so an approved clinic could do better than this.
+- Whether the co-op may pay members' specialist fees at all, which is a question for counsel (C-27).
+
+**How sure we are:** payroll rates are for 2026, from published rate tables. Other running costs
+use the national pattern, where staff are about 70% of costs
+([government inspectors' report, 2024](https://www.vie-publique.fr/files/rapport/pdf/297303.pdf)).
+Salaries are this document's own, and household size is assumed. The same report found that only a
+third of health centres covered their costs in 2022. Change any figure in
+`economics/french_budget.yaml`.
+
 The financial model is driven by a deterministic allocation vector ($\vec{\alpha}$) applied to member dues. At a baseline scale of **1,000 expat retiree households** contributing **€250 per month** (€3,000/year per household = **€3,000,000 gross annual revenue**), funds are routed into five segregated functional accounts:
 
 $$\text{Gross Annual Revenue } (R) = N_{\text{families}} \times D_{\text{monthly}} \times 12 = 1,000 \times €250 \times 12 = €3,000,000$$
@@ -110,6 +147,9 @@ $$\vec{\alpha} = \begin{bmatrix} \alpha_{\text{clinical\_ops}} \\ \alpha_{\text{
 * **Catastrophic Excess Insurance Umbrella ($E = 0.04 R = €120,000$)**: Group wholesale reinsurance policy covering catastrophic inpatient claims above primary retentions.
 
 ### 10-Year Financial Simulation Table (1,000 Expat Households @ €250/mo, 4% Compound Yield)
+
+> **Do not rely on this table yet.** It assumes the clinic breaks even every year. With four GPs
+> it would not, and the shortfall would use up the reserve.
 
 | Year | Annual Revenue | Co-op Treasury Reserve (14%) | Health Bursary Trust (12%) | Individual GP Escrow (Capped at €250k) | Total GP Retirement Wealth Overflow |
 | :---: | :---: | :---: | :---: | :---: | :---: |

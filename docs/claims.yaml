@@ -46,8 +46,10 @@ claims:
   - {id: C-22, verdict: contradicted, source: "Document 13 section 3 itself bills 70% of the tariff to CPAM",
      where: [docs/13-eu-fr-expat-health-coop-model.md, docs/15-scic-regional-economic-impact.md],
      claim: "The model puts zero strain on Assurance Maladie"}
-  - {id: C-23, verdict: conditional, check: french_ops_remainder, where: [docs/13-eu-fr-expat-health-coop-model.md],
-     claim: "With employer charges near 42% (assumed), listed French staff leave under 20% of the operations budget for rent and specialist fees"}
+  - {id: C-23, verdict: conditional, check: french_plan_loses_money, where: [docs/13-eu-fr-expat-health-coop-model.md],
+     claim: "With four GPs as written, the French clinic loses money every year, before paying any specialist fees"}
+  - {id: C-65, verdict: conditional, check: french_right_sized_balances, where: [docs/13-eu-fr-expat-health-coop-model.md],
+     claim: "With two GPs, the French clinic covers its costs and has money left for specialist fees"}
   - {id: C-24, verdict: sourced, check: french_stipend_multiple, source: "https://sante.gouv.fr/le-principe-du-cesp (EUR 1,200/month gross; via search summary)",
      where: [docs/15-scic-regional-economic-impact.md],
      claim: "The EUR 65,000 stipend is over four times the State's own medical service-commitment allowance"}

@@ -36,7 +36,7 @@ dependencies: everything in step 1 comes before step 2.
 | 4 | Cost-rent and limited-equity housing | Common charter and protective rules, Open accounting and verification, Member investment fund | partial | open | open | open | open | One real building budget with a dated loan quote |
 | 4 | Worker-owned firms and industrial guild | Common charter and protective rules, Open accounting and verification, Member investment fund | partial | partial | open | open | open | Accounts from 20 existing worker-owned firms |
 | 4 | Education trust | Common charter and protective rules, Open accounting and verification, Health co-op | partial | open | open | open | open | Fund whole commitments, not single years (F-006) |
-| 4 | French overlay | Common charter and protective rules, Open accounting and verification, Health co-op | partial | open | open | open | open | Resolve the surplus rules with French counsel (F-011) |
+| 4 | French overlay | Common charter and protective rules, Open accounting and verification, Health co-op | partial | partial | open | open | open | Resolve the surplus rules with French counsel (F-011) |
 
 | Blueprint | Strengthens |
 |---|---|

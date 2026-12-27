@@ -28,6 +28,7 @@ import model as m  # noqa: E402
 import network as net  # noqa: E402
 import fund  # noqa: E402
 import tools_company  # noqa: E402
+import french_budget  # noqa: E402
 import scholar_capacity  # noqa: E402
 import budget as workshop  # noqa: E402
 import evidence  # noqa: E402
@@ -42,6 +43,7 @@ PITCH_DOC = ROOT / "docs" / "12-coop-accelerator-pitch-thesis.md"
 FUND_DOC = ROOT / "docs" / "20-member-investment-fund.md"
 SCHOLAR_DOC = ROOT / "docs" / "24-scholar-capacity.md"
 KIT_DOC = ROOT / "kits" / "workshop" / "budget.md"
+FRENCH_DOC = ROOT / "docs" / "13-eu-fr-expat-health-coop-model.md"
 UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
 BLUEPRINTS = ROOT / "docs" / "blueprints.yaml"
 GATES = ("design", "budget", "law", "data", "pilot")
@@ -122,8 +124,7 @@ def claim_checks(data):
     node = m.node_viability()["as documented"]
     central = m.simulate(data, p)[-1]
     invested = m.simulate(data, p, 0.0025)[-1]
-    dues = 3_000_000                                # EUR, documents 13-15
-    french_staff = 4 * 180_000 + 2 * 85_000 + 3 * 65_000
+    france = french_budget.load()
     q = data["network"]
     linked = {(mode, n): net.measure(q, n, mode)["failure"]
               for mode, n in (("alone", 4), ("alone", 16), ("linked", 16), ("fund", 4), ("fund", 16))}
@@ -154,7 +155,8 @@ def claim_checks(data):
         "thin_margin_sectors": lambda: m.growth_rate(p, "grocery") < 0.01 and m.growth_rate(p, "childcare") < 0,
         "scic_reserve_conflict": lambda: 0.15 < 0.15 + 0.85 * 0.50 and abs(0.15 + 0.85 * 0.50 - 0.575) < 1e-12,
         "french_stipend_multiple": lambda: 65_000 / (1_200 * 12) > 4,
-        "french_ops_remainder": lambda: 0.62 * dues - french_staff * 1.42 < 0.62 * dues * 0.20,
+        "french_plan_loses_money": lambda: french_budget.budget(france, "as_written")["left"] < 0,
+        "french_right_sized_balances": lambda: french_budget.budget(france, "right_sized")["left"] > 0,
         "tools_fee_is_small": lambda: data["tools_company"]["fee"] < 0.01 * 2_700_000,
         "tools_company_breaks_even_under_100": lambda: 0 < tools_company.break_even(data["tools_company"]) < 100,
         "swiss_gap_conversion": lambda: abs(1 - 1 / 1.165 - 0.142) < 0.001 and abs(1 - 1 / 1.26 - 0.206) < 0.001,
@@ -222,6 +224,7 @@ def main():
     generated(PITCH_DOC, "tools", tools_company.results_markdown(data["tools_company"]), args.write)
     generated(SCHOLAR_DOC, "scholars", scholar_capacity.results_markdown(m.load_node_model().load_config()), args.write)
     generated(KIT_DOC, "workshop", workshop.results_markdown(workshop.load()), args.write)
+    generated(FRENCH_DOC, "french", french_budget.results_markdown(french_budget.load()), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
 
@@ -230,6 +233,7 @@ def main():
               ("regional model tests", [sys.executable, "economics/regional/test_model.py"], ROOT),
               ("network model tests", [sys.executable, "economics/regional/test_network.py"], ROOT),
               ("fund model tests", [sys.executable, "economics/regional/test_fund.py"], ROOT),
+              ("French budget tests", [sys.executable, "economics/test_french_budget.py"], ROOT),
               ("workshop budget tests", [sys.executable, "kits/workshop/test_budget.py"], ROOT),
               ("evidence rule tests", [sys.executable, "tools/test_evidence.py"], ROOT)]
     if args.elixir:

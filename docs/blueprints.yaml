@@ -89,5 +89,5 @@ blueprints:
     docs: [docs/13-eu-fr-expat-health-coop-model.md, docs/14-eu-fr-professional-and-investor-framework.md, docs/15-scic-regional-economic-impact.md]
     needs: [charter, ledger, health]
     helps: []
-    gates: {design: partial, budget: open, law: open, data: open, pilot: open}
+    gates: {design: partial, budget: partial, law: open, data: open, pilot: open}
     next: Resolve the surplus rules with French counsel (F-011)
