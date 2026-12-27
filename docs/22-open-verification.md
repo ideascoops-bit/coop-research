@@ -78,11 +78,13 @@ From [`work-units.yaml`](work-units.yaml), with the most important first:
 
 ## Using videos, podcasts and books
 
-These are good sources of **ideas**, and weak evidence. A popular talk can be moving and
-wrong. For each one:
+People join because something moved them. Videos and stories do that better than tables, so
+they have a home of their own in [WHY.md](../WHY.md). They are not proof, so each one also
+leads somewhere we can check. For each one:
 
 1. Save the link, title, speaker and the minute that matters.
-2. Write the one claim that made it inspiring, as a sentence that could be false.
+2. Say in one sentence why it moved you, and add it to WHY.md. Then write the claim behind
+   it, as a sentence that could be false.
 3. Match it to a blueprint, or note that none fits. A gap may mean a new blueprint.
 4. Find the study, law or accounts behind the claim.
 5. Add the claim to [`claims.yaml`](claims.yaml) as `untested`. Create a work unit if

@@ -102,8 +102,9 @@ priority because they affect whether the concept is viable.
 - [x] Rewrite document 12 to match the mission terms in `docs/21-startup-funding.md`
       and remove its duplicate (F-014).
 - [ ] Interview five co-ops and count reachable customers before any pitch (C-55).
-- [ ] Turn the links in `video-inspiration.md` into claims, using the steps in
-      `docs/22-open-verification.md`. (The file was empty on 2026-12-26.)
+- [x] Write a welcoming front door for new contributors. (`WHY.md`, README opening.)
+- [ ] Add the videos from `video-inspiration.md` to `WHY.md`, each with the claim it
+      leads to, using the steps in `docs/22-open-verification.md`. (The file was empty on 2026-12-26.)
 - [ ] Have counsel review the draft clauses in `docs/18-protective-charter.md`, then
       merge the approved ones into the bylaws.
 - [ ] Decide the federation's aid rules: limit, conditions and minimum network size.

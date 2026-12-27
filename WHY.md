@@ -1,0 +1,84 @@
+# Why We Are Building This
+
+Imagine a town where the clinic belongs to its patients. The workshop belongs to the people
+who work in it. The rent on your home pays for the building, and stays steady because nobody
+is waiting to sell it.
+
+Nobody had to win an election first. Neighbours started it, and kept going.
+
+**Parts of that town already exist.**
+
+## People have done this before
+
+**They built homes.** In the city of Zurich, co-ops own
+[about a quarter of rented flats](https://www.comparis.ch/immobilien/wohnungssuche/genossenschaftswohnung).
+Rents cover what the homes cost to run, finance and renew.
+
+**They built banks.** In 19th-century Germany, villagers who struggled to get fair credit
+[pooled their savings and lent to each other](https://econpapers.repec.org/RePEc:cup:jechis:v:61:y:2001:i:02:p:366-389_02).
+They knew who could be trusted, because they were neighbours.
+
+**They looked after each other when it went wrong.** When a large Mondragon co-op in Spain
+collapsed in 2013, its sister co-ops
+[helped many of its workers into new jobs](https://cleo.rutgers.edu/articles/inter-cooperation-mechanisms-in-mondragon-managing-the-crisis-of-fagor-electrodomesticos).
+
+**They last.** In Quebec,
+[62% of co-ops](https://resources.uwcc.wisc.edu//community%20development/2008_Quebec_Survival_Report.pdf)
+were still going after five years, well ahead of other new businesses.
+
+None of these people had a perfect plan. Many made mistakes, and we have
+[written those down too](docs/19-historical-evidence.md).
+
+## What if the plans were free?
+
+Each of those communities had to work much of it out for itself. We want the next one to
+start further ahead, with open blueprints that anyone can use, question and improve:
+
+- **Homes** that become more affordable as they age
+- **Workplaces** owned by the people in them
+- **Clinics** that answer to their patients
+- **Food and childcare** organised by the people who rely on them
+- **A shared fund** that helps the next group begin
+
+Each one can stand alone. Connected well, they can protect each other.
+
+## Small amounts, many people
+
+Our model suggests that about **$17 a month** from each household could take co-ops from
+rare to common within 30 years. It also shows the gains would be modest at first, and that
+co-ops cannot fix everything. You can [check the working](docs/16-mathematical-model.md)
+and change any number you disagree with.
+
+We tell you that because hope lasts longer when it is honest.
+
+## There is a place for you
+
+| If you are… | You could… |
+|---|---|
+| A nurse, builder, farmer, cook or teacher | Tell us where a blueprint would fail in real life |
+| An accountant, lawyer or economist | [Answer one open question](docs/22-open-verification.md) |
+| A co-op member or manager | Share what worked, and what you wish you had known |
+| A programmer or designer | Improve the tools and make them easier to use |
+| A historian or a good researcher | Find the cases we have missed |
+| Someone who thinks we are wrong | Prove it; that helps more than agreement |
+
+You do not need permission or a credential. AI tools can help you search, and other people
+will check your work, just as you can check theirs.
+
+## Voices that inspired us
+
+Talks and films that made us want to start. They are here to move you. The last column shows
+what we are doing to find out whether each idea holds up.
+
+| Watch | Why it moved us | The idea we are testing |
+|---|---|---|
+| *First videos coming soon* | | |
+
+Know one that belongs here? Open an issue with the link and one sentence on why it stayed
+with you.
+
+---
+
+**Start here:** [the map of blueprints](docs/17-blueprint-library.md) ·
+[pick a question](docs/22-open-verification.md) ·
+[check our claims](docs/claims.yaml)

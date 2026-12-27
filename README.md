@@ -1,12 +1,24 @@
 # Open Guild Framework: High-Tech Localism
 
-> **An Open-Source Research Framework for Cooperative Infrastructure, Mutual Aid, and Local Economic Sovereignty**
+> **Open blueprints for communities that want to own more of what they depend on.**
+
+Homes, clinics, workplaces and food can belong to the people who use them. Communities have
+done it before. We are collecting what worked, what failed and what it takes, so the next
+group can start further ahead. Every idea here is open to use, question and test.
+
+**[Why we are building this →](WHY.md)**
+
+| I want to… | Go to |
+|---|---|
+| Feel what this is about | [Why we are building this](WHY.md) |
+| See the whole map | [Blueprint library](docs/17-blueprint-library.md) |
+| Know if it could work | [The mathematical model](docs/16-mathematical-model.md) |
+| Learn from history | [Historical evidence](docs/19-historical-evidence.md) |
+| Help | [Pick an open question](docs/22-open-verification.md) |
 
 ---
 
 ## Overview
-
-The **Open Guild Framework** is a modular, rule-based architecture designed to restore economic self-determination to local communities. By replacing extractive corporate middlemen and bureaucratic administrative drag with transparent, automated software engines and multi-stakeholder governance, the framework enables towns and regions to build self-sustaining commons across **Healthcare**, **Agriculture**, **Manufacturing**, and **Housing**.
 
 This repository is a **research and design framework** drawing on **Elinor Ostrom’s commons governance** and exploring cooperative economics, legal structures, and software. It is not a complete or launch-ready legal, financial, or technical package. The models and templates require validation, and several core questions remain open in [the feedback tracker](feedback/findings.md).
 
@@ -18,12 +30,7 @@ python3 verify.py
 ```
 
 This re-runs the models and tests, checks that published tables match the code, and
-re-tests each checkable claim in [`docs/claims.yaml`](docs/claims.yaml). Start with
-[the blueprint library](docs/17-blueprint-library.md) for the map of the project, then
-[the mathematical model](docs/16-mathematical-model.md) for what the thesis can and
-cannot support today.
-
-**Want to help?** Pick a question from [open verification](docs/22-open-verification.md).
+re-tests each checkable claim in [`docs/claims.yaml`](docs/claims.yaml).
 
 ### Status legend
 
@@ -36,9 +43,11 @@ cannot support today.
 
 ## The 4-Pillar Guild Matrix
 
-The framework addresses the four foundational pillars required to sustain a modern Western community:
+Four of the blueprints, with early design figures. **The outcomes are goals, not results.**
+For example, the health co-op does not yet earn a surplus at $225 a month. See the
+[claims register](docs/claims.yaml) for what has been tested.
 
-| Pillar | Focus Area | Retainer & Reserve Mechanics | Core Economic Outcome |
+| Pillar | Focus Area | Retainer & Reserve Mechanics | Intended Outcome |
 | :--- | :--- | :--- | :--- |
 | **Health Co-op** | Direct Primary Care & Proactive Health | $225/mo per family retainer; 8% allocated to self-insured indemnity escrow. | Eliminates 30% insurance billing bloat; unspent risk capital converts to physician retirement equity. |
 | **Agrarian Commons** | Organic Farming & Regional Food | $180/mo farm share retainer; 18% equipment/cold-storage reserve. | Insulates farmers from commodity market crashes; delivers affordable organic food directly to members. |
