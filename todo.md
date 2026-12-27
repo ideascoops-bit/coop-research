@@ -118,8 +118,11 @@ priority because they affect whether the concept is viable.
       ristournes, then rewrite the 50/35/15 split in documents 13 to 15.
 - [x] **F-012:** Build a French bottom-up budget with employer charges, rent and
       specialist fees. (`economics/french_budget.py`)
-- [ ] **F-012, rest:** Get real French salaries and a rent quote, add consultation income,
-      choose two or four GPs, then rebuild the ten-year tables in documents 13 and 15.
+- [x] Choose two GPs, estimate consultation income and rebuild the ten-year tables in
+      documents 13 and 15.
+- [ ] **F-012, rest:** Get real French salaries and a rent quote.
+- [ ] Decide what to do with the French plan's spare escrow money (€120,000 a year) and its
+      oversized bursary fund.
 - [x] **F-013:** Reset the aggregate insurance limit each policy year, then update
       the tests, CSV and malpractice brief before specialist review.
 - [x] **F-014:** Reconcile document 12 with the budget and member control, and delete

@@ -44,6 +44,7 @@ FUND_DOC = ROOT / "docs" / "20-member-investment-fund.md"
 SCHOLAR_DOC = ROOT / "docs" / "24-scholar-capacity.md"
 KIT_DOC = ROOT / "kits" / "workshop" / "budget.md"
 FRENCH_DOC = ROOT / "docs" / "13-eu-fr-expat-health-coop-model.md"
+IMPACT_DOC = ROOT / "docs" / "15-scic-regional-economic-impact.md"
 UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
 BLUEPRINTS = ROOT / "docs" / "blueprints.yaml"
 GATES = ("design", "budget", "law", "data", "pilot")
@@ -156,6 +157,7 @@ def claim_checks(data):
         "scic_reserve_conflict": lambda: 0.15 < 0.15 + 0.85 * 0.50 and abs(0.15 + 0.85 * 0.50 - 0.575) < 1e-12,
         "french_stipend_multiple": lambda: 65_000 / (1_200 * 12) > 4,
         "french_plan_loses_money": lambda: french_budget.budget(france, "as_written")["left"] < 0,
+        "french_survives_rising_costs": lambda: all(r["left_rising"] > 0 for r in french_budget.ten_years(france)),
         "french_right_sized_balances": lambda: french_budget.budget(france, "right_sized")["left"] > 0,
         "tools_fee_is_small": lambda: data["tools_company"]["fee"] < 0.01 * 2_700_000,
         "tools_company_breaks_even_under_100": lambda: 0 < tools_company.break_even(data["tools_company"]) < 100,
@@ -225,6 +227,8 @@ def main():
     generated(SCHOLAR_DOC, "scholars", scholar_capacity.results_markdown(m.load_node_model().load_config()), args.write)
     generated(KIT_DOC, "workshop", workshop.results_markdown(workshop.load()), args.write)
     generated(FRENCH_DOC, "french", french_budget.results_markdown(french_budget.load()), args.write)
+    for doc in (FRENCH_DOC, IMPACT_DOC):
+        generated(doc, "french10", french_budget.ten_years_markdown(french_budget.load()), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
 

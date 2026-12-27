@@ -142,21 +142,22 @@ The financial viability of a regional SCIC node relies on strict deterministic r
 ### 10-Year Financial Simulation (1,000 Household Cohort)
 At **1,000 member households** contributing **€250/month** (€3,000/year = **€3,000,000 gross annual revenue**), the co-op's fixed allocation vector ($\vec{\alpha}$) generates the following 10-year capital trajectory (compounding reserves at 4.0% annual yield):
 
-> **Do not rely on this table yet.** It assumes the clinic breaks even. The
-> [budget check in document 13](13-eu-fr-expat-health-coop-model.md) shows a yearly loss with four GPs.
+*Rebuilt on 2026-12-26 for two GPs. See [the full budget](13-eu-fr-expat-health-coop-model.md).*
 
-| Year | Annual Gross Revenue | Treasury Reserve (14%) | Health Bursary Trust (12%) | Physician Risk Escrow (8%) | Cumulative MD Equity Overflow |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **Yr 1** | €3,000,000 | €420,000 | €360,000 | €240,000 | €0 |
-| **Yr 2** | €3,000,000 | €856,800 | €720,000 | €122,400 | €0 |
-| **Yr 3** | €3,000,000 | €1,311,072 | €1,080,000 | €187,296 | €0 |
-| **Yr 4** | €3,000,000 | €1,783,515 | €1,440,000 | €250,000 *(Cap Met)* | €4,788 |
-| **Yr 5** | €3,000,000 | €2,274,855 | €1,800,000 | €250,000 | €74,979 |
-| **Yr 6** | €3,000,000 | €2,785,850 | €2,160,000 | €250,000 | €147,979 |
-| **Yr 7** | €3,000,000 | €3,317,284 | €2,520,000 | €250,000 | €223,898 |
-| **Yr 8** | €3,000,000 | €3,869,975 | €2,880,000 | €250,000 | €302,854 |
-| **Yr 9** | €3,000,000 | €4,444,774 | €3,240,000 | €250,000 | €384,968 |
-| **Yr 10** | €3,000,000 | **€5,042,565** | **€3,600,000** | **€250,000** | **€470,366** |
+<!-- french10:start -->
+| Year | Treasury reserve | Bursary money paid in, total | Malpractice fund, each GP | Retirement money, each GP | Spare escrow money, total | Left for specialist fees that year | Same, if costs rise 3% a year and dues do not |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | €420,000 | €360,000 | €60,000 | €0 | €120,000 | €591,587 | €591,587 |
+| 2 | €856,800 | €720,000 | €122,400 | €0 | €240,000 | €591,587 | €553,535 |
+| 3 | €1,311,072 | €1,080,000 | €187,296 | €0 | €360,000 | €591,587 | €514,341 |
+| 4 | €1,783,515 | €1,440,000 | €250,000 | €4,788 | €480,000 | €591,587 | €473,971 |
+| 5 | €2,274,855 | €1,800,000 | €250,000 | €74,979 | €600,000 | €591,587 | €432,390 |
+| 6 | €2,785,850 | €2,160,000 | €250,000 | €147,979 | €720,000 | €591,587 | €389,562 |
+| 7 | €3,317,284 | €2,520,000 | €250,000 | €223,898 | €840,000 | €591,587 | €345,449 |
+| 8 | €3,869,975 | €2,880,000 | €250,000 | €302,854 | €960,000 | €591,587 | €300,012 |
+| 9 | €4,444,774 | €3,240,000 | €250,000 | €384,968 | €1,080,000 | €591,587 | €253,213 |
+| 10 | €5,042,565 | €3,600,000 | €250,000 | €470,366 | €1,200,000 | €591,587 | €205,009 |
+<!-- french10:end -->
 
 ### Tax Exemptions Under French SCIC Law (*Réserves Impartageables*)
 French tax law grants substantial advantages to SCIC entities:

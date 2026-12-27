@@ -27,6 +27,17 @@ class FrenchBudgetTest(unittest.TestCase):
             b = f.budget(self.i, staff)
             self.assertAlmostEqual(b["revenue"], b["staff"] + b["other"] + b["promises"] + b["left"])
 
+    def test_ten_years_by_hand(self):
+        rows = f.ten_years(self.i)
+        self.assertAlmostEqual(rows[1]["treasury"], 420_000 * 1.04 + 420_000)
+        self.assertAlmostEqual(rows[3]["overflow"], 187_296 * 1.04 + 60_000 - 250_000)
+        self.assertEqual(rows[9]["escrow"], 250_000)
+        self.assertAlmostEqual(rows[0]["left"], rows[0]["left_rising"])
+
+    def test_visits_are_limited_by_the_smaller_of_need_and_capacity(self):
+        self.assertAlmostEqual(f.visits(self.i), 1_700 / 1_481 * 3_396)
+        self.assertEqual(f.visits(dict(self.i, households=9_000)), 2 * 3_396)
+
 
 if __name__ == "__main__":
     unittest.main()

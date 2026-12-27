@@ -96,13 +96,13 @@ The cooperative entity operates physically as a **`Maison de Santé Pluriprofess
 
 ## 4. 10-Year Actuarial Financial Model
 
-### Budget check: the plan as written does not balance
+### Budget: two GPs
 
-The allocations below assume that running the clinic costs exactly 62% of dues. This budget
-adds the costs up instead.
+The first version of this plan had four GPs. Adding up the costs showed a yearly loss, so on
+2026-12-26 the project chose two.
 
 <!-- french:start -->
-| A year | Plan as written | Right-sized |
+| A year | First version | Chosen plan |
 |---|---:|---:|
 | GPs | 4 | 2 |
 | Members' dues | €3,000,000 | €3,000,000 |
@@ -115,15 +115,16 @@ adds the costs up instead.
 
 - Employer charges and salary tax add **54%** to salaries.
 - Members would need about **1.1 full-time GPs**, at the median of 1,481 patients each in French health centres.
+- Consultation fees could add up to **€116,945** a year (3,898 visits at €30). They are not counted above.
 <!-- french:end -->
 
-**What it means:** four GPs is more than this many members need, and dues cannot pay for
-them. Smaller patient lists could be a choice, but members would have to pay more. Two GPs
-leave money for specialist fees and allow one to be away.
+**What it means:** two GPs cover the members, leave money for specialist fees, and let one be away.
+Each would have about 850 patients, so there is room for longer appointments.
 
 **What it leaves out:**
-- Consultation fees paid by the French health system. They provide about 80% of health centres'
-  funding, so an approved clinic could do better than this.
+- Consultation fees. About 80% of French health centres' funding comes from fees, so an approved
+  clinic could do better than this. The State normally pays 70%; patients or their top-up
+  insurance pay the rest.
 - Whether the co-op may pay members' specialist fees at all, which is a question for counsel (C-27).
 
 **How sure we are:** payroll rates are for 2026, from published rate tables. Other running costs
@@ -140,29 +141,39 @@ $$\text{Gross Annual Revenue } (R) = N_{\text{families}} \times D_{\text{monthly
 $$\vec{\alpha} = \begin{bmatrix} \alpha_{\text{clinical\_ops}} \\ \alpha_{\text{treasury}} \\ \alpha_{\text{health\_corps}} \\ \alpha_{\text{indemnity}} \\ \alpha_{\text{excess}} \end{bmatrix} = \begin{bmatrix} 0.62 \\ 0.14 \\ 0.12 \\ 0.08 \\ 0.04 \end{bmatrix}$$
 
 ### Functional Allocations (€3,000,000 Annual Gross Revenue)
-* **Clinical & Practitioner Operations ($C = 0.62 R = €1,860,000$)**: Funds 4 full-time bilingual French GPs (€180,000/yr base salary each), 2 clinical nutritionists (€85,000/yr each), 3 care coordinators (€65,000/yr each), specialist fee reimbursement pools, and facility rent.
+* **Clinical & Practitioner Operations ($C = 0.62 R = €1,860,000$)**: Funds 2 full-time bilingual French GPs (€180,000/yr base salary each), 1 clinical nutritionist (€85,000/yr), 2 care coordinators (€65,000/yr each), specialist fee reimbursement pools, and facility rent.
 * **Equipment & Treasury Reserve ($T = 0.14 R = €420,000$)**: In-house point-of-care ultrasound, lab diagnostic gear, and liquidity buffer compounding at 4% annual interest.
 * **Health Bursary Trust / *Bourses de Santé* ($H = 0.12 R = €360,000$)**: Fully sponsors 5 local French medical students per year (€65,000/yr tuition and living stipend) in exchange for a 5-year post-residency service commitment inside the co-op clinic.
-* **Physician Risk Escrow Accounts ($I = 0.08 R = €240,000$)**: €60,000/yr allocated pro-rata across 4 GPs into segregated self-insured indemnity accounts capped at €250,000 per doctor.
+* **Physician Risk Escrow Accounts ($I = 0.08 R = €240,000$)**: €60,000/yr for each of the 2 GPs, into segregated self-insured indemnity accounts capped at €250,000 per doctor. The other €120,000/yr is spare (see below).
 * **Catastrophic Excess Insurance Umbrella ($E = 0.04 R = €120,000$)**: Group wholesale reinsurance policy covering catastrophic inpatient claims above primary retentions.
 
-### 10-Year Financial Simulation Table (1,000 Expat Households @ €250/mo, 4% Compound Yield)
+### 10-Year Financial Simulation (1,000 households, €250 a month, two GPs)
 
-> **Do not rely on this table yet.** It assumes the clinic breaks even every year. With four GPs
-> it would not, and the shortfall would use up the reserve.
+<!-- french10:start -->
+| Year | Treasury reserve | Bursary money paid in, total | Malpractice fund, each GP | Retirement money, each GP | Spare escrow money, total | Left for specialist fees that year | Same, if costs rise 3% a year and dues do not |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | €420,000 | €360,000 | €60,000 | €0 | €120,000 | €591,587 | €591,587 |
+| 2 | €856,800 | €720,000 | €122,400 | €0 | €240,000 | €591,587 | €553,535 |
+| 3 | €1,311,072 | €1,080,000 | €187,296 | €0 | €360,000 | €591,587 | €514,341 |
+| 4 | €1,783,515 | €1,440,000 | €250,000 | €4,788 | €480,000 | €591,587 | €473,971 |
+| 5 | €2,274,855 | €1,800,000 | €250,000 | €74,979 | €600,000 | €591,587 | €432,390 |
+| 6 | €2,785,850 | €2,160,000 | €250,000 | €147,979 | €720,000 | €591,587 | €389,562 |
+| 7 | €3,317,284 | €2,520,000 | €250,000 | €223,898 | €840,000 | €591,587 | €345,449 |
+| 8 | €3,869,975 | €2,880,000 | €250,000 | €302,854 | €960,000 | €591,587 | €300,012 |
+| 9 | €4,444,774 | €3,240,000 | €250,000 | €384,968 | €1,080,000 | €591,587 | €253,213 |
+| 10 | €5,042,565 | €3,600,000 | €250,000 | €470,366 | €1,200,000 | €591,587 | €205,009 |
+<!-- french10:end -->
 
-| Year | Annual Revenue | Co-op Treasury Reserve (14%) | Health Bursary Trust (12%) | Individual GP Escrow (Capped at €250k) | Total GP Retirement Wealth Overflow |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **Yr 1** | €3,000,000 | €420,000 | €360,000 | €60,000 | €0 |
-| **Yr 2** | €3,000,000 | €856,800 | €720,000 | €122,400 | €0 |
-| **Yr 3** | €3,000,000 | €1,311,072 | €1,080,000 | €187,296 | €0 |
-| **Yr 4** | €3,000,000 | €1,783,515 | €1,440,000 | €250,000 | €4,788 |
-| **Yr 5** | €3,000,000 | €2,274,855 | €1,800,000 | €250,000 | €74,979 |
-| **Yr 6** | €3,000,000 | €2,785,850 | €2,160,000 | €250,000 | €147,979 |
-| **Yr 7** | €3,000,000 | €3,317,284 | €2,520,000 | €250,000 | €223,898 |
-| **Yr 8** | €3,000,000 | €3,869,975 | €2,880,000 | €250,000 | €302,854 |
-| **Yr 9** | €3,000,000 | €4,444,774 | €3,240,000 | €250,000 | €384,968 |
-| **Yr 10** | €3,000,000 | €5,042,565 | €3,600,000 | €250,000 | €470,366 |
+Savings earn an assumed 4% a year. Dues and costs stay level, except in the last column.
+
+**Two decisions this opens:**
+
+1. **The spare escrow money, €120,000 a year.** Two GPs need half the malpractice money that four
+   did. Members could lower dues by €10 a month, pay more specialist fees or build reserves.
+2. **The bursary fund looks too large.** If every GP job went to a returning scholar who served five
+   years, two jobs would take only four scholars every ten years, not five new students a year.
+   The fund could be smaller, or train nurses and doctors for other clinics too. See
+   [the same problem in the US plan](24-scholar-capacity.md).
 
 ---
 
