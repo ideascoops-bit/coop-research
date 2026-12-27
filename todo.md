@@ -116,7 +116,7 @@ priority because they affect whether the concept is viable.
       ristournes, then rewrite the 50/35/15 split in documents 13 to 15.
 - [ ] **F-012:** Build a French bottom-up budget with employer charges, rent and
       specialist fees.
-- [ ] **F-013:** Reset the aggregate insurance limit each policy year, then update
+- [x] **F-013:** Reset the aggregate insurance limit each policy year, then update
       the tests, CSV and malpractice brief before specialist review.
 - [x] **F-014:** Reconcile document 12 with the budget and member control, and delete
       its duplicate in `docs/schemas/`.
@@ -231,7 +231,7 @@ priority because they affect whether the concept is viable.
       and status; include the highest-priority findings.
 - [x] Add `docs/decisions/0001-who-contracts-with-patients.md` comparing patient
       contracting options.
-- [ ] Replace `coop_network/README.md` boilerplate with setup instructions and
+- [x] Replace `coop_network/README.md` boilerplate with setup instructions and
       the Elixir version required by `mix.exs`.
 - [ ] Review PDF, PPTX, and audio asset sizes; decide on Git LFS or release
       assets if they materially affect clone size.

@@ -13,24 +13,41 @@ models, milestone-gated escrow, and a Subchapter T economic engine.
 - `Coop.Accounting.PatronageEngine`: Declarative patronage allocations
 - Phoenix web views for members, rounds, nodes, and `/economics`
 
-The detailed architectural specification is maintained in `../../docs/`.
+The detailed architectural specification is maintained in [`../docs/`](../docs/README.md).
 Legal, economic, clinical, and jurisdictional templates
 require review by qualified local professionals before real-world use.
 
-## Installation
+## Run it
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `coop_network` to your list of dependencies in `mix.exs`:
+> **Prototype only.** Do not enter real member or patient data. See
+> [SECURITY.md](../SECURITY.md).
 
-```elixir
-def deps do
-  [
-    {:coop_network, "~> 0.1.0"}
-  ]
-end
+You need **Elixir 1.20** or later. Development used Erlang/OTP 29.
+
+```bash
+cd coop_network
+mix deps.get
+mix test
 ```
 
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/coop_network>.
+To start the site, choose a password and create a secret key:
 
+```bash
+export DEMO_ADMIN_PASSWORD="choose-a-password"
+export SECRET_KEY_BASE="$(openssl rand -hex 64)"
+mix phx.server
+```
+
+| Page | Needs login |
+|---|---|
+| <http://localhost:4000/> | No |
+| <http://localhost:4000/co-op-explorer.html> (economic explorer) | No |
+| <http://localhost:4000/login> | No |
+| `/members`, `/rounds`, `/nodes`, `/economics` | Yes |
+
+**Common problems**
+
+- **"Mutation routes disabled" (503):** one of the two variables above is missing. Set
+  both in the same terminal, then restart.
+- **"Admin login required" (401):** log in at `/login` with your chosen password.
+- **Address already in use:** another program is using port 4000. Stop it first.

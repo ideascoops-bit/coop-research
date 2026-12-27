@@ -286,7 +286,6 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
     treasury = 0.0
     tail_reserve = 0.0
     excess_reserve = 0.0  # designated reserve: 4% allocation when no policy bound
-    aggregate_used = 0.0
     rows = []
     scholar_cohorts = []
 
@@ -294,6 +293,9 @@ def run_scenario(name, p, cost_inflation, dues_growth, claims=None, years=10, us
         # Capture the beginning balance before any year flows; this is the
         # anchor for the cash-flow identity.
         beginning_treasury = treasury
+
+        # The aggregate limit applies per policy year, so it renews each year.
+        aggregate_used = 0.0
 
         # Apply reserve yield to the beginning balance.
         treasury = beginning_treasury * (1 + p["yield"]) if beginning_treasury > 0 else beginning_treasury
@@ -497,7 +499,8 @@ def main():
         ("Bottom-up ops + $3M claim in year 6", p, p["cost_inflation"], p["dues_growth"], {(6, 0): 3_000_000}),
         ("Bottom-up ops + $250k claim in year 1 (early-year, no escrow)", p, p["cost_inflation"], p["dues_growth"], {(1, 0): 250_000}),
         ("Bottom-up ops + policy bound + tail funded", p_bound, p["cost_inflation"], p["dues_growth"], {}),
-        ("Bottom-up ops + policy bound + tail funded + aggregate exhaustion", p_bound, p["cost_inflation"], p["dues_growth"], {(2, 0): 2_000_000, (3, 1): 2_000_000, (4, 2): 2_000_000}),
+        ("Bottom-up ops + policy bound + tail funded + aggregate exhaustion", p_bound, p["cost_inflation"], p["dues_growth"], {(3, 0): 2_000_000, (3, 1): 2_000_000, (3, 2): 2_000_000}),
+        ("Bottom-up ops + policy bound + tail funded + claims in separate years", p_bound, p["cost_inflation"], p["dues_growth"], {(2, 0): 2_000_000, (3, 1): 2_000_000, (4, 2): 2_000_000}),
         ("Bottom-up ops + policy bound + tail funded + per-claim limit", p_bound, p["cost_inflation"], p["dues_growth"], {(5, 0): 5_000_000}),
         # Operations-deficit response scenarios (illustrative, not selected):
         ("Bottom-up ops, $275/month dues, costs +3%, dues +3%", p_dues_275, p["cost_inflation"], p["dues_growth"], {}),

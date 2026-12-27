@@ -101,19 +101,28 @@ because treasury is negative.
 A single retention-sized claim in year 1 is fully uncovered because no layer has
 any funds.
 
-### Scenario C — Bound policy + funded tail + aggregate exhaustion
+### Scenario C — Bound policy + funded tail + three $2,000,000 claims
 
-Three $2,000,000 claims in years 2–4:
+**Corrected 2026-12-26.** Earlier versions of this brief never renewed the annual
+aggregate, so they understated cover in year 4. The timing of the claims matters:
 
-| Year | Excess policy paid | Aggregate used | Uncovered |
-|---|---|---|---|
-| 2 | $1,750,000 | $1,750,000 | $196,000 (deficit-driven) |
-| 3 | $1,750,000 | $3,500,000 | $138,220 |
-| 4 | $1,500,000 | $5,000,000 | $326,460 |
-| 5+ | $0 | $5,000,000 | $0 (no more claims in scenario) |
+**C1: all three claims in year 3**
 
-The $5M aggregate is exhausted by year 4; subsequent claims receive $0 from the
-excess layer.
+| Year | Escrow paid | Excess policy paid | Aggregate used that year | Uncovered |
+|---|---|---|---|---|
+| 3 | $335,340 | $5,000,000 (limit reached) | $5,000,000 | $664,660 |
+
+**C2: one claim in each of years 2, 3 and 4**
+
+| Year | Escrow paid | Excess policy paid | Aggregate used that year | Uncovered |
+|---|---|---|---|---|
+| 2 | $54,000 | $1,750,000 | $1,750,000 | $196,000 |
+| 3 | $111,780 | $1,750,000 | $1,750,000 | $138,220 |
+| 4 | $173,540 | $1,750,000 | $1,750,000 | $76,460 |
+
+In C2 the policy pays its full share each year. The uncovered amounts are the part of the
+$250,000 retention that young escrow accounts cannot meet. In C1 the aggregate runs out as
+well, by $250,000.
 
 ### Scenario D — Bound policy + funded tail + per-claim limit
 
@@ -160,7 +169,7 @@ after the claim is $60,777.)
 2. Is a $2,000,000 per-claim excess limit and $5,000,000 annual aggregate
    adequate for the modeled risk profile? What attachment point would an
    actuary recommend?
-3. Given three $2M claims in years 2–4, the $5M aggregate is exhausted by year 4.
+3. Three $2M claims in a single year would exhaust the $5M annual aggregate.
    What aggregate limit would be prudent for this risk profile?
 4. How would a captive or risk retention group be regulated in North Carolina?
    What capital and surplus requirements would apply?
@@ -217,9 +226,9 @@ after the claim is $60,777.)
 - `economics/coop_model_v2_results.csv` — generated scenario output
 
 ### Checks performed
-- All 24 tests in `economics/test_open-health-coop-v2.py` pass, including:
+- All 25 tests in `economics/test_open-health-coop-v2.py` pass, including:
   - ClaimWaterfallTest: escrow-first payment, equity shortfall coverage, negative-treasury cannot fund advances, per-claim limit capping, aggregate exhaustion
-  - BoundPolicyScenarioTest: premium paid when policy bound, aggregate exhaustion, per-claim limit capping
+  - BoundPolicyScenarioTest: premium paid when policy bound, aggregate exhaustion within one year, annual renewal, per-claim limit capping
   - ExcessReserveDrawdownTest: reserve drawn down by treasury-direct claims, monotonic accumulation without claims
   - CashConservationTest: independently verified `remainder = revenue − ops − education − indemnity − premium` and `ending = yielded − tail − advance − direct + repayment + remainder` for every scenario/year row
 - `git diff --check` is clean

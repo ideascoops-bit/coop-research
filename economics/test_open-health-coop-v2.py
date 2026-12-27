@@ -635,52 +635,21 @@ class BoundPolicyScenarioTest(unittest.TestCase):
                     msg=f"year {year}: tail_reserve {row['tail_reserve']} != {expected_cum_tail:.2f}",
                 )
 
-    def test_aggregate_exhaustion(self):
-        """Three $2M claims exhaust the $5M aggregate (3 x $1.75M = $5.25M > $5M)."""
-        import csv
-        from pathlib import Path
+    def scenario(self, claims):
+        return run_scenario("test", self.p, self.p["cost_inflation"], self.p["dues_growth"], claims)
 
-        csv_path = Path(__file__).with_name("coop_model_v2_results.csv")
-        if not csv_path.exists():
-            self.skipTest("coop_model_v2_results.csv not generated")
+    def test_aggregate_exhaustion_within_one_year(self):
+        """Three $2M claims in one year need 3 x $1.75M = $5.25M; the policy pays $5M."""
+        rows = self.scenario({(3, 0): 2_000_000, (3, 1): 2_000_000, (3, 2): 2_000_000})
+        self.assertEqual(rows[2]["claim_from_excess_policy"], 5_000_000)
+        self.assertEqual(rows[2]["aggregate_excess_used"], 5_000_000)
 
-        with open(csv_path, newline="", encoding="utf-8") as f:
-            reader = csv.DictReader(f)
-            rows = [r for r in reader if r["scenario"]
-                    == "Bottom-up ops + policy bound + tail funded + aggregate exhaustion"]
-
-        self.assertGreater(len(rows), 0, "No aggregate-exhaustion scenario rows found")
-
-        # Years 2, 3, 4 each have a $2M claim; excess due per claim = $1.75M.
-        # Aggregate caps at $5M: years 2-3 pay $1.75M each ($3.5M), year 4
-        # pays only $1.5M (remaining aggregate), year 5+ pays $0.
-        expected_excess_by_year = {
-            2: 1_750_000,
-            3: 1_750_000,
-            4: 1_500_000,  # aggregate exhausted: $5M - $3.5M = $1.5M remaining
-        }
-
-        for row in rows:
-            year = int(row["year"])
-            if year in expected_excess_by_year:
-                self.assertAlmostEqual(
-                    float(row["claim_from_excess_policy"]),
-                    expected_excess_by_year[year], delta=5,
-                    msg=f"year {year}: excess policy payment "
-                        f"{row['claim_from_excess_policy']} != {expected_excess_by_year[year]}",
-                )
-            elif year >= 5:
-                self.assertEqual(
-                    float(row["claim_from_excess_policy"]), 0.0,
-                    msg=f"year {year}: excess policy should pay $0 after aggregate exhausted",
-                )
-
-        # Aggregate used should reach exactly $5M by year 4 and stay there.
-        row_year4 = rows[3]  # year 4 (0-indexed = 3)
-        self.assertAlmostEqual(
-            float(row_year4["aggregate_excess_used"]), 5_000_000, delta=5,
-            msg=f"aggregate exhausted: {row_year4['aggregate_excess_used']} != 5,000,000",
-        )
+    def test_aggregate_limit_renews_each_policy_year(self):
+        """The same claims in three separate years are each paid $1.75M in full."""
+        rows = self.scenario({(2, 0): 2_000_000, (3, 1): 2_000_000, (4, 2): 2_000_000})
+        self.assertEqual([r["claim_from_excess_policy"] for r in rows[:6]],
+                         [0, 1_750_000, 1_750_000, 1_750_000, 0, 0])
+        self.assertEqual(rows[4]["aggregate_excess_used"], 0)
 
     def test_per_claim_limit_capping(self):
         """A $5M claim: excess pays only up to per-claim limit ($1.75M above
