@@ -73,9 +73,19 @@ outside body hold a veto?
 
 *Lesson: kibbutzim, where able members could leave and equal sharing was hard to hold.*
 
-> Changes to clauses 1, 2 or 8 require two general meetings at least 60 days apart, 25%
+> Changes to clauses 1, 2, 8 or 9 require two general meetings at least 60 days apart, 25%
 > of members taking part, and a three-quarters majority. A departing member receives
 > their paid-in capital at face value within a published period.
+
+### 9. Open door to membership
+
+*Lesson: successful plywood co-ops hired workers who could not join, and some ended as
+ordinary companies.*
+
+> Anyone who works regularly for the cooperative is invited to apply for membership within
+> 12 months. Non-members may do no more than 20% of yearly hours, leaving out new workers in
+> their first 12 months. If the limit is passed two years running, the board must publish a plan
+> to return below it.
 
 The numbers above are starting points, not established best practice.
 

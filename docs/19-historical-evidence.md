@@ -57,13 +57,38 @@ inequality destroys societies.
 | [UK Co-operative Group](https://assets.publishing.service.gov.uk/media/5c9b502be5274a527faae340/38336_U_BoE_Independent_Review_Hi_Res.pdf), 2013 | The group [lost £2.5bn](https://en.wikipedia.org/wiki/The_Co-operative_Group); its bank was short of about £1.9bn in capital. Reviews blamed poor management and a 2009 merger | Democracy does not replace competence | 3 |
 | [UK building societies](https://en.wikipedia.org/wiki/Building_society), 1989–1999 | Societies holding about two-thirds of sector assets converted; members got windfalls | Lock the assets | 1 |
 | [Kibbutzim](https://econpapers.repec.org/RePEc:aea:jecper:v:25:y:2011:i:1:p:185-208), from the 1980s | After a financial crisis, [richer ones kept more equality](https://econpapers.repec.org/RePEc:oup:qjecon:v:123:y:2008:i:3:p:1111-1159.) and lost fewer members | Full equality is costly when people can leave | 8 |
-| [US plywood co-ops](https://econpapers.repec.org/RePEc:aea:aecrev:v:82:y:1992:i:5:p:1083-105) | More inclined to adjust pay than jobs; membership was very profitable | Steadier jobs are possible | – |
+| [US plywood co-ops](https://econpapers.repec.org/RePEc:aea:aecrev:v:82:y:1992:i:5:p:1083-105) | More inclined to adjust pay than jobs; membership was very profitable, yet many hired non-members | Steadier jobs are possible, but keep membership open | 9 |
 | [Italian co-ops](https://site.unibo.it/startupdayunibo/en/coopfond) | By law, 3% of profits go to funds that develop co-ops | Built-in growth money works at scale | 7 |
 | [Quebec co-ops](https://resources.uwcc.wisc.edu//community%20development/2008_Quebec_Survival_Report.pdf) | 62% survived five years, against 35% of other firms | Co-ops can last; this is not proof of cause | – |
 
 Italy and Germany matter for the "without politics" idea. In both, **law shaped the
 sector**: a compulsory levy in Italy and an 1889 co-op law in Germany. Co-ops can start
 without political change, but the largest examples grew under supportive law.
+
+## Why co-ops and communities closed
+
+**The surprise: once started, worker co-ops last at least as well as other firms.** A
+[2013 review](https://institute.coop/sites/default/files/resources/070%202013_Olsen_The%20Relative%20Survival%20of%20Worker%20Cooperatives%20and%20Barriers%20to%20Their%20Creation.pdf) of studies from several countries found
+that their early survival matches or beats that of ordinary firms. In Uruguay, their risk of
+closing was [29% lower](https://docs.iza.org/dp7412.pdf), leaving out the smallest firms. The
+review concludes that co-ops are rare because **they are hard to start**, not because they fail.
+Groups choose to form co-ops, so this does not prove the co-op form is the cause.
+
+| Case | What happened | Lesson |
+|---|---|---|
+| [Knights of Labor co-ops](https://libcom.org/library/worker-cooperatives-american-history), 1880s | Hundreds of small shops. Many faded once the movement behind them was attacked and declined | Build several supporters, not one |
+| [Minneapolis coopers](https://libcom.org/library/worker-cooperatives-american-history), 1880s | Eight barrel shops, with co-op homes, shops and a laundry around them | Co-ops that support each other grow stronger |
+| [Plywood co-ops](https://libcom.org/library/worker-cooperatives-american-history), 1921 to the 2000s | Early co-ops became a template for later ones. Many then hired workers who could not join, at times nearly half the workforce. Some were sold; the rest shrank with their industry | A template helps. Success can end a co-op unless workers can join |
+| [Fourier communities](https://libcom.org/library/worker-cooperatives-american-history), 1840s | Dozens began, most poor and deep in debt. Nearly all were gone within about ten years | Do not start on borrowed hope |
+| [83 US communes](https://pmc.ncbi.nlm.nih.gov/articles/PMC5756541/), 19th century | Religious ones lasted 36 years on average, others 8. Results varied widely | Shared purpose and habits matter, not only shared money |
+| [Italian worker buyouts](https://geo.coop/sites/default/files/2021-07/ItalyWBOReport-15_17RapportoVietaDepedriCarrano.pdf), 1979–2014 | Of 107 from the 1980s, 60% were still open in the late 1990s and 36% by 2014. Of 10 from 2005–2009, eight were still open in 2014 | Workers can rescue failing firms, with patient funding |
+
+The Knights, coopers, plywood and Fourier rows rest on one sympathetic history. They need a
+second source.
+
+**What we changed because of this:** [clause 9 of the charter](18-protective-charter.md) and
+bylaw 14 of the [workshop kit](../kits/workshop/legal-and-bylaws.md) now limit long-term work by
+people who cannot become members.
 
 ## The big theories
 
@@ -84,7 +109,9 @@ without political change, but the largest examples grew under supportive law.
 
 ## Not confirmed
 
-- That many plywood co-ops closed because their industry shrank. Removed from the table.
+- That Italian buyouts survive far better than other firms. An
+  [ICA article](https://ica.coop/es/node/11907) gives 87% against 48%, but it compares taken-over
+  firms with brand-new ones, so we do not use it.
 - That rich Athenians hid wealth to avoid their duties. Removed.
 - The 1889 German co-op law, and the 15% to 30% range for Emilia-Romagna. Still in the text;
   each needs a source.
@@ -92,8 +119,7 @@ without political change, but the largest examples grew under supportive law.
 ## Gaps to fill
 
 1. Failure rates for German credit co-ops.
-2. Outcomes of Italian worker buyouts under the Marcora law.
-3. Reliable inequality data for co-op regions such as Emilia-Romagna. Estimates of
+2. Reliable inequality data for co-op regions such as Emilia-Romagna. Estimates of
    co-ops' share of its economy range from about 15% to 30%.
-4. Failed utopian communities and 19th-century worker co-ops.
-5. Traditions beyond Western Europe and its offshoots.
+3. A second source for the 19th-century worker co-ops and communities.
+4. Traditions beyond Western Europe and its offshoots.

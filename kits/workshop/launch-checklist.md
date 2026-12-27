@@ -65,6 +65,7 @@ Call a members' meeting within a week if any of these happen:
 
 - Cash falls below one month's costs
 - Billable hours stay under break-even for two months in a row
+- People who cannot become members do more than 20% of the hours
 - One customer makes up more than 40% of sales
 - Taxes or payroll will be late, even once
 

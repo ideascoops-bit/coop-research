@@ -88,8 +88,15 @@ by members not involved. Safety risks may lead to paid leave while this happens.
 **12. Open books.** Every member can see the accounts, except private personal details. The
 treasurer reports each month. An outside accountant reviews the books each year.
 
-**13. Changes.** Except for bylaw 9, members may change these bylaws by [two-thirds] vote after
+**13. Changes.** Except for bylaws 9 and 14, members may change these bylaws by [two-thirds] vote after
 [10] days' written notice.
+
+**14. Open door.** Everyone who works here regularly is invited to apply for membership within
+[12] months. Non-members may do no more than [20]% of yearly hours, leaving out people in their
+first [12] months. Changing this bylaw takes the same vote as bylaw 9.
+
+*Why this matters: some of the most successful US worker co-ops hired people who could never join,
+and ended up as ordinary companies. See [what history shows](../../docs/19-historical-evidence.md#why-co-ops-and-communities-closed).*
 
 State law also asks bylaws to cover other points, including how shares are paid for and how
 dividends are set (§ 54-116). Your lawyer should check the full list.

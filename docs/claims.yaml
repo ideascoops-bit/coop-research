@@ -114,6 +114,10 @@ claims:
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
   - {id: C-41, verdict: sourced, source: "https://doi.org/10.5751/ES-03704-150438 (abstract read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "Ostrom's design principles are well supported for shared natural resources"}
+  - {id: C-67, verdict: sourced, source: "https://institute.coop/sites/default/files/resources/070%202013_Olsen_The%20Relative%20Survival%20of%20Worker%20Cooperatives%20and%20Barriers%20to%20Their%20Creation.pdf and https://docs.iza.org/dp7412.pdf (read 2026-12-26)",
+     where: [docs/19-historical-evidence.md, WHY.md], claim: "Worker co-ops last at least as long as ordinary firms, on average"}
+  - {id: C-68, verdict: untested, where: [docs/18-protective-charter.md, kits/workshop/legal-and-bylaws.md],
+     claim: "Limiting long-term non-member work stops co-ops turning into ordinary companies"}
   - {id: C-42, verdict: untested, where: [docs/19-historical-evidence.md],
      claim: "Ostrom's principles work equally well for clinics, housing and factories"}
   - {id: C-43, verdict: untested, where: [docs/19-historical-evidence.md],

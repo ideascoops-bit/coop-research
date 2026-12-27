@@ -25,6 +25,9 @@ collapsed in 2013, it had 1,895 worker-members. Within about three years,
 **They last.** In Quebec,
 [62% of co-ops](https://resources.uwcc.wisc.edu//community%20development/2008_Quebec_Survival_Report.pdf)
 were still going after five years, well ahead of other new businesses.
+A [review of studies from several countries](https://institute.coop/sites/default/files/resources/070%202013_Olsen_The%20Relative%20Survival%20of%20Worker%20Cooperatives%20and%20Barriers%20to%20Their%20Creation.pdf)
+found that worker co-ops last at least as long as other firms. **The hard part is getting
+started. That is the part we want to make easier.**
 
 None of these people had a perfect plan. Many made mistakes, and we have
 [written those down too](docs/19-historical-evidence.md).
