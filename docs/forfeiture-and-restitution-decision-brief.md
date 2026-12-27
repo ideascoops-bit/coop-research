@@ -97,8 +97,8 @@ Whether an excess-liability policy pays any amount above the retention, and whet
 | Decision Item | Current State | Decision | Rationale | Approver | Date |
 |---|---|---|---|---|---|
 | Residual Balance Disposition | Elixir engine and simulator transfer residual balance to treasury; bylaws use permissive "may" language | | | | |
-| Trigger Conditions | Varies across documents; no single definition of "malpractice misconduct" applies | | | | |
-| Hearing Before Forfeiture/Restitution | Elixir engine requires a caller-supplied `:confirmed` flag before debiting escrow/equity, but does not verify that a hearing actually occurred | | | | |
+| Trigger Conditions | Same as Elixir engine — transfers residual balance to treasury; zeroes both accounts | | | | |
+| Hearing Before Forfeiture/Restitution | Elixir engine requires `:confirmed` flag before debiting escrow/equity, but does not verify that a hearing actually occurred | | | | |
 | Written Finding Before Residual Transfer | Elixir engine transfers residual balance to treasury without requiring a written finding of misconduct | | | | |
 
 ### 4.5 Documents and Code to Update After Approval
@@ -118,9 +118,19 @@ Once governance and counsel make decisions on Sections 4.1–4.3, the following 
 | `coop_network/lib/coop/economic_engine.ex` (`enforce_fraud_trigger/4`) | Zeroes both escrow and equity; transfers residual balance to treasury | Code change required if residual disposition changes |
 | `coop_network/priv/static/co-op-explorer.html` | Transfers residual account balance to treasury after paying restitution; zeroes both accounts | Code change required if residual disposition changes |
 
----
+### 4.6 Decision Implementation Checklist
 
-## 5. Constraints
+Once governance and counsel make decisions on Sections 4.1–4.3, the following items need to be implemented:
+
+| Item | What to Change | Files/Code to Update | Decision Dependency |
+|---|---|---|---|
+| Residual Balance Disposition | Elixir engine (`coop_network/lib/coop/economic_engine.ex`); Simulator (`coop-explorer.html`); All 10 documents listed in Section 3 | If residual balance transfers to treasury: no change needed. If remaining balance stays with physician: modify `coop_network/lib/coop/economic_engine.ex` `enforce_fraud_trigger/4` to stop zeroing escrow/equity after paying restitution; update simulator accordingly; update `coop_network/test/coop/economic_engine_test.exs` if test coverage needs adjustment | Decision 4.1 |
+| Trigger Conditions | Elixir engine (`open-health-coop-v2.py`); YAML config (`open-health-coop.yaml`); All 10 documents listed in Section 3 | If a single definition is chosen: update `economics/open-health-coop.yaml` `malpractice_ring_fence.misconduct_trigger` field; update `economics/open-health-coop-v2.py` `claim_waterfall` function to use new definition; update all 10 documents | Decision 4.2 |
+| Hearing Before Forfeiture/Restitution | Elixir engine (`open-health-coop-v2.py`); Simulator (`coop-explorer.html`); All 10 documents listed in Section 3 | If hearing is required before forfeiture/restitution: modify `economics/open-health-coop-v2.py` `enforce_fraud_trigger` to check for hearing flag before processing; update simulator similarly | Decision 4.3(a) |
+| Written Finding Before Residual Transfer | Elixir engine (`open-health-coop-v2.py`); Simulator (`coop-explorer.html`); All 10 documents listed in Section 3 | If written finding is required before residual transfer: modify `economics/open-health-coop-v2.py` `enforce_fraud_trigger` to require written finding flag in addition to `confirmed` flag; update simulator similarly | Decision 4.3(b) |
+
+
+### 5. Constraints
 
 - **No document-level changes** may be made until governance and counsel review.
 - **No code changes** may be made to the Elixir engine or simulator until governance and counsel decide.
