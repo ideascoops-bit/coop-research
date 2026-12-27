@@ -61,7 +61,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 2. **`01-economic-engine.md`**: Dalio transaction equations, indemnity escrow cap, and Subchapter T dividend formulas.
 3. **`02-legal-architecture.md`**: MSO legal ring-fencing, CPOM compliance, DPC safe harbor, and 9-seat tricameral bylaws.
 4. **`03-historical-postmortem.md`**: Analysis of 19th-century mutual aid lodge failures and Ostrom's 3-tier nested subsidiarity.
-5. **`04-local-ai-sovereignty.md`**: Local BEAM/Elixir state nodes, zero-knowledge data consent, and AI surplus distribution.
+5. **`04-local-ai-sovereignty.md`**: Proposed design for local data control and AI. Mostly not built; see document 25.
 6. **`coop_network/`**: Runnable Elixir/OTP application with Phoenix views, the economic engine, data-sovereignty modules, and the integrated Open Health Co-op blueprint.
 7. **`docs/05-sector-legal-overlays.md`**: Draft Agrarian Commons, Industrial Guild, and Housing Commons legal structures.
 8. **`docs/06-federation-protocol-schema.md`**: Layer 2 federation design and schema references.
@@ -77,7 +77,10 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 18. **[`docs/20-member-investment-fund.md`](20-member-investment-fund.md)**: Draft fund that lets members finance housing and worker-owned firms, North Carolina first.
 19. **[`docs/21-startup-funding.md`](21-startup-funding.md)**: Who could provide startup money, including accelerators, and terms that protect the mission.
 20. **[`docs/22-open-verification.md`](22-open-verification.md)**: How people with specialist knowledge, helped by AI, can answer and check open questions.
-21. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
+21. **[`docs/23-securities-counsel-brief.md`](23-securities-counsel-brief.md)**: Briefing pack for a North Carolina securities lawyer on member investment.
+22. **[`docs/24-scholar-capacity.md`](24-scholar-capacity.md)**: How many scholars one health co-op can pay for and employ.
+23. **[`docs/25-what-is-built.md`](25-what-is-built.md)**: What the software does today and what is only proposed.
+24. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution
 

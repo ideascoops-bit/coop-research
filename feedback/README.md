@@ -12,6 +12,9 @@ Each review should use a dated, descriptive filename such as
 - Findings ordered by priority
 - Evidence or reproducible checks
 - Recommendations
+- **Provenance:** who or what wrote it (person, or AI model and version), the date, and the
+  commit reviewed
+- **Checks run:** each command and its actual result, plus anything skipped and why
 - Any unresolved uncertainty or professional-review limitations
 
 Corrections and follow-ups should be added as new dated reviews or as clearly

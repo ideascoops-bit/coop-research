@@ -85,6 +85,10 @@ claims:
      claim: "The tools company breaks even with fewer than 100 paying co-ops"}
   - {id: C-55, verdict: untested, where: [docs/12-coop-accelerator-pitch-thesis.md],
      claim: "Enough co-ops would pay for these tools"}
+  - {id: C-56, verdict: conditional, check: retirement_equity_agrees, where: [docs/01-economic-engine.md],
+     claim: "A physician's retirement equity reaches $398,330 by year 10 with flat dues and no claims, or $486,171 if dues grow 3% a year"}
+  - {id: C-57, verdict: conditional, check: posts_limit_scholars, where: [docs/24-scholar-capacity.md],
+     claim: "Physician posts, not money, limit how many scholars a health co-op can take"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (search summary)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

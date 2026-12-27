@@ -116,8 +116,9 @@ Expected return after losses and before running costs: **3.3% a year**. The targ
 | Route | What the sources say | Fit |
 |---|---|---|
 | Hosted by an existing loan fund | The host's own offering and approvals may cover it | **First choice** |
-| [NC PACES crowdfunding](https://sosnc.gov/divisions/securities/crowdfunding_faqs) | Up to $2M; $5,000 per ordinary investor per year; NC residents; online platform | Good for a pilot |
-| [Federal Regulation Crowdfunding](https://www.sec.gov/resources-small-businesses/regulation-crowdfunding-guidance-issuers) | Up to $5M in 12 months through a registered platform; income-based limits | Later, across states |
+| [NC PACES crowdfunding](https://sosnc.gov/divisions/securities/crowdfunding_faqs) | Up to $2M; $5,000 per ordinary investor. **Excludes investment funds**, G.S. 78A-17.1(a)(6) | Single projects only |
+| [Federal Regulation Crowdfunding](https://www.law.cornell.edu/cfr/text/17/227.100) | Up to $5M in 12 months. **Excludes investment funds**, 227.100(b)(3) | Single projects only |
+| North Carolina mutual association, G.S. 78A-16(14) | State exemption, but earnings must follow patronage, § 54-126 | Better for one co-op than for a fund |
 | Exemption for nonprofit issuers, [G.S. 78A-16(9)](https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_78A/GS_78A-16.html) | Covers bodies run *exclusively* for charitable and similar purposes | Only if a charity runs it |
 
 **Questions for counsel**
@@ -125,13 +126,15 @@ Expected return after losses and before running costs: **3.3% a year**. The targ
 1. Is the member share a security? In *Reves*, the US Supreme Court treated a farmers'
    co-op's demand notes [as securities](https://businesslawtoday.org/2025/09/when-is-a-loan-a-security-analysis-treatment-of-loans-under-investment-company-act/),
    so assume yes until told otherwise.
-2. Can a fund that invests in other businesses use either crowdfunding route? Investment
-   funds are often excluded.
+2. Can single housing or worker co-ops use the crowdfunding routes that appear closed to
+   a fund?
 3. Does the Investment Company Act apply, and which exclusion fits?
 4. Does North Carolina law cap returns on co-op shares? Many states use 8%.
 5. Is a separate lending licence needed?
 
-These summaries came from search results and must be checked against the statutes.
+**Corrected 2026-12-26:** an earlier version called NC PACES "good for a pilot". The
+statute text excludes funds. The full question list, with sources read directly, is in
+[the briefing pack for counsel](23-securities-counsel-brief.md).
 
 ## France
 

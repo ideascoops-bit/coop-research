@@ -1,5 +1,9 @@
 # 04. Architectural Specification: Local AI & Data Sovereignty Layer
 
+> **Status: Proposed design.** Most of what follows is not built, including encryption,
+> zero-knowledge proofs, differential privacy, mutual TLS and local AI. See
+> [what is built](25-what-is-built.md).
+
 ## 1. Strategic Imperative: High-Tech Localism vs. AI Centralization
 
 The rapid acceleration of artificial intelligence presents a profound structural fork for local communities. Unchecked, centralized AI frameworks concentrate cognitive infrastructure, data ownership, and financial yield into institutional monopolies. This centralizing force drains financial capital and technical talent out of regional municipalities, compounding local brain drain while displacing skilled practitioners across clinical care, agriculture, and precision trades.

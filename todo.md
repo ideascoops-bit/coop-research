@@ -93,7 +93,7 @@ priority because they affect whether the concept is viable.
 - [x] Write the member investment fund blueprint for North Carolina, with a tested model.
       (`docs/20-member-investment-fund.md`, `economics/regional/fund.py`.)
 - [ ] Get a North Carolina securities lawyer's opinion on the fund (W-07). Take no money
-      before this.
+      before this. (Briefing pack ready: `docs/23-securities-counsel-brief.md`.)
 - [ ] Approach an existing co-op loan fund about hosting the pilot, and get real cost quotes.
       (Start with Shared Capital Cooperative; see the list in document 20.)
 - [ ] Test demand with 200 non-binding pledges (W-04).
@@ -134,7 +134,9 @@ priority because they affect whether the concept is viable.
       its historical CSV under an explicit repo-as-written name.
 - [x] Correct the $324k / $65k annual capacity from five to four scholar-years
       in the core documents and simulator copy.
-- [ ] Model how many overlapping five-year commitments the annual funding can
+- [ ] **Members to decide:** adopt the intake rule in `docs/24-scholar-capacity.md`, which
+      shows posts allow about 8 new scholars every 10 years. Define award length.
+- [x] Model how many overlapping five-year commitments the annual funding can
       sustain and identify the continuing funding source. (The V2 CSV adds
       explicit funding cohorts with remaining commitment years, annual commitment
       cost, remaining liability, and unfunded gap. Flat-funding scenarios reach
@@ -149,18 +151,9 @@ priority because they affect whether the concept is viable.
       define award duration. No external funding source or approved sustainable
       policy has been established;
       keep open.)
-- [ ] Reconcile year-10 retirement equity to the model output ($398,330 per the
-      review) or regenerate the model and correct all dependent figures. (DISCREPANCY
-      DOCUMENTED: methodology decision pending. Doc formula = constant $54K/year deposit
-      + equity compounded at 4% → $398,329.78. Elixir engine default (fixed $225/mo
-      dues) = same → $398,329.78. Python V2 model = 3% dues growth on indemnity +
-      equity NOT compounded → $442,201.82. Elixir engine with hypothetical growing dues
-      = 3% dues growth + equity compounded → $486,170.69. Two independent modeling
-      differences cause the gap: (1) dues growth on indemnity deposits (doc/Elixir
-      default use constant $54K; Python V2 uses 3% dues growth); (2) equity compounding
-      (doc + Elixir compound equity at 4%; Python V2 does not). Decision needed: align
-      all three implementations to one methodology. See docs/01-economic-engine.md
-      timeline table and reconciliation note.)
+- [x] Reconcile year-10 retirement equity to the model output ($398,330 per the
+      review) or regenerate the model and correct all dependent figures. (V2 paid no yield
+      on equity; fixed, and all three now agree. Checked by claim C-56.)
 - [x] Choose one supermajority rule and reconcile governance documents.
 - [ ] **F-005:** Define one forfeiture procedure requiring a finding after a hearing;
       specify restitution-first handling and apply it consistently in bylaws,
@@ -187,14 +180,14 @@ priority because they affect whether the concept is viable.
 
 ## Phase 3 — Implementation and evidence
 
-- [ ] Use integer cents or decimal arithmetic for money in the economic engine.
+- [x] Use integer cents or decimal arithmetic for money in the economic engine.
 - [x] Implement modeled claim waterfall accounting for escrow, retention,
       excess coverage, and uncovered amounts in the Elixir engine. (Coverage and
       funding assumptions remain unvalidated.)
-- [ ] Add tests for claims, deficits, restitution, clawback, scholar vesting, and
-      conservation; cover cap-pending-claims behavior. (Claims, deficit, and
-      restitution examples are present; clawback, conservation, and pending
-      claim coverage remain.)
+- [x] Add tests for claims, deficits, restitution, clawback, scholar vesting, and
+      conservation; cover cap-pending-claims behavior. (Clawback, cap and
+      cent-by-cent conservation tests added 2026-12-26. "Pending" claims are not modeled:
+      the engine pays claims in the year they arise.)
 - [x] Add CI for Elixir checks, model generation, and documented-number drift.
       (`.github/workflows/verify.yml`; first run on GitHub passed 2026-12-26.)
 - [x] Add `SECURITY.md` describing non-production status, patient-data limits,
@@ -215,8 +208,8 @@ priority because they affect whether the concept is viable.
       logout response cookie no longer authorizes it. (Covered by the security
       test `login cookie authorizes member pages and logout clears the browser
       session`.)
-- [ ] Separate implemented capabilities from architecture proposals, including
-      encryption, ZK proofs, differential privacy, and mTLS.
+- [x] Separate implemented capabilities from architecture proposals, including
+      encryption, ZK proofs, differential privacy, and mTLS. (`docs/25-what-is-built.md`.)
 
 ## Phase 4 — Counsel, risks, and housekeeping
 
@@ -235,5 +228,6 @@ priority because they affect whether the concept is viable.
 - [x] Replace `coop_network/README.md` boilerplate with setup instructions and
       the Elixir version required by `mix.exs`.
 - [ ] Review PDF, PPTX, and audio asset sizes; decide on Git LFS or release
-      assets if they materially affect clone size.
-- [ ] Record provenance and executed checks for each future review.
+      assets if they materially affect clone size. (Measured 2026-12-26: six files
+      make up about 152 MB, nearly the whole download. Moving them needs the owner's approval.)
+- [x] Record provenance and executed checks for each future review.

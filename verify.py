@@ -22,10 +22,12 @@ import yaml
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "economics" / "regional"))
 sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT / "economics"))
 import model as m  # noqa: E402
 import network as net  # noqa: E402
 import fund  # noqa: E402
 import tools_company  # noqa: E402
+import scholar_capacity  # noqa: E402
 import evidence  # noqa: E402
 
 TRAJECTORIES = ROOT / "economics" / "regional" / "trajectories.csv"
@@ -34,6 +36,7 @@ CLAIMS = ROOT / "docs" / "claims.yaml"
 LIBRARY_DOC = ROOT / "docs" / "17-blueprint-library.md"
 PITCH_DOC = ROOT / "docs" / "12-coop-accelerator-pitch-thesis.md"
 FUND_DOC = ROOT / "docs" / "20-member-investment-fund.md"
+SCHOLAR_DOC = ROOT / "docs" / "24-scholar-capacity.md"
 UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
 BLUEPRINTS = ROOT / "docs" / "blueprints.yaml"
 GATES = ("design", "budget", "law", "data", "pilot")
@@ -124,6 +127,9 @@ def claim_checks(data):
     fc = data["fund"]
     fund_plan = {key: fund.plan(fc, p, key, 5000) for key in ("own", "hosted")}
     own_members = fund.member_outcomes(fc, p, "own", 5000, False)
+    v2 = m.load_node_model()
+    cfg = v2.load_config()
+    equity = {g: v2.run_scenario("claim check", cfg, cfg["cost_inflation"], g)[-1]["md1_equity"] for g in (0, 0.03)}
     escrow = 0.0
     for _ in range(4):                              # years to reach the $250k cap
         escrow = escrow * 1.04 + 54_000
@@ -150,6 +156,8 @@ def claim_checks(data):
         "bylaws_lack_protections": lambda: not any(w in bylaws for w in ("dissolution", "independent audit", "conflict of interest", "quorum")),
         "own_fund_loses_money": lambda: own_members[len(own_members) // 2] < 1,
         "hosting_cuts_startup_cost": lambda: fund_plan["hosted"]["grant"] < 0.25 * fund_plan["own"]["grant"] < 500_000,
+        "posts_limit_scholars": lambda: all(posts < min(money, 1) for money, posts in (scholar_capacity.limits(cfg, a) for a in (1, 3, 4, 5))),
+        "retirement_equity_agrees": lambda: equity == {0: 398_330, 0.03: 486_171},
         "escrow_unfunded_early": lambda: escrow < 250_000,
     }
 
@@ -200,6 +208,7 @@ def main():
     generated(LIBRARY_DOC, "network", net.results_markdown(data["network"]), args.write)
     generated(FUND_DOC, "fund", fund.results_markdown(data["fund"], m.central(data)), args.write)
     generated(PITCH_DOC, "tools", tools_company.results_markdown(data["tools_company"]), args.write)
+    generated(SCHOLAR_DOC, "scholars", scholar_capacity.results_markdown(m.load_node_model().load_config()), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
 
