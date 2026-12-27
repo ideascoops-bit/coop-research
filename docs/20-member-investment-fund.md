@@ -45,6 +45,21 @@ and reports about $17M of outside investment. In Nova Scotia, community funds ha
 with the help of a 35% provincial tax credit. North Carolina members would not have that
 credit.
 
+## Possible hosts and partners
+
+Checked on 2026-12-26. Nobody here has been contacted or has agreed to anything.
+
+| Organisation | What its site says | What to ask |
+|---|---|---|
+| [Shared Capital Cooperative](https://sharedcapital.coop/about/) | Lends to co-ops [across the US](https://sharedcapital.coop/borrow). [Individuals can invest](https://sharedcapital.coop/invest/) from $500, or $50 a month | Could it host or earmark money for North Carolina? Its site does not say it hosts funds for others |
+| [Seed Commons](https://seedcommons.org/our-network) | A national network of local loan funds | Which members serve North Carolina, and how do new groups join? |
+| [Carolina Common Enterprise](https://us.coop/blog/north-carolinas-cooperative-ecosystem-is-building-inclusive-equitable-and-resilient-communities/) | Supports co-ops in North Carolina (2024 article; current activity not confirmed) | Local advice and introductions |
+
+**A simpler first step may exist.** If members can invest through Shared Capital's existing
+offering, a new fund may not be needed at the start. Two gaps remain: $50 a month is about
+three times the $200 a year assumed here, and the money would not be reserved for North
+Carolina. Counsel should review any plan to promote the offering to members.
+
 ## The numbers
 
 The break-even size follows from one line. If the fund earns \(y\) after losses, pays a

@@ -95,6 +95,7 @@ priority because they affect whether the concept is viable.
 - [ ] Get a North Carolina securities lawyer's opinion on the fund (W-07). Take no money
       before this.
 - [ ] Approach an existing co-op loan fund about hosting the pilot, and get real cost quotes.
+      (Start with Shared Capital Cooperative; see the list in document 20.)
 - [ ] Test demand with 200 non-binding pledges (W-04).
 - [x] Set up SETI-style open verification: work units, evidence format and checker.
       (`docs/22-open-verification.md`, `docs/work-units.yaml`, `tools/evidence.py`.)

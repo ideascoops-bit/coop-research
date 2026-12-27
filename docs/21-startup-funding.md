@@ -44,8 +44,9 @@ The [draft pitch](12-coop-accelerator-pitch-thesis.md) follows these terms.
 - **Co-op accelerators.** [Start.coop](https://medium.com/start-coop/how-to-invest-in-cooperatives-part-one-52f69350d16)
   has backed co-op startups with roughly $10,000 to $20,000 plus mentoring. Check that it
   is still taking applicants and on what terms.
-- **Co-op lenders.** The [Cooperative Fund](https://cooperativefund.org/investor-info/)
-  already takes investor money and lends to co-ops. A fund like this could also be a host.
+- **Co-op lenders.** [Shared Capital Cooperative](https://sharedcapital.coop/borrow) lends
+  to co-ops across the US. The [Cooperative Fund](https://cooperativefund.org/investor-info/)
+  covers New England and New York, not North Carolina.
 - **Research funders.** The open evidence work suits universities and foundations.
 
 ## What to ask for first
