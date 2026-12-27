@@ -44,7 +44,7 @@ Each one can stand alone. Connected well, they can protect each other.
 
 ## Small amounts, many people
 
-Our model suggests that about **$17 a month** from each household could take co-ops from
+Our model suggests that about **$16 a month** from each household could take co-ops from
 rare to common within 30 years. It also shows the gains would be modest at first, and that
 co-ops cannot fix everything. You can [check the working](docs/16-mathematical-model.md)
 and change any number you disagree with.
