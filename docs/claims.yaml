@@ -89,6 +89,8 @@ claims:
      claim: "A physician's retirement equity reaches $398,330 by year 10 with flat dues and no claims, or $486,171 if dues grow 3% a year"}
   - {id: C-57, verdict: conditional, check: posts_limit_scholars, where: [docs/24-scholar-capacity.md],
      claim: "Physician posts, not money, limit how many scholars a health co-op can take"}
+  - {id: C-58, verdict: untested, where: [docs/26-media-checklist.md],
+     claim: "The project video's figure of 0.86% and its slide 'Why Cash Transfers Fail' are supported by evidence"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (search summary)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

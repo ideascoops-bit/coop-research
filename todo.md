@@ -122,6 +122,15 @@ priority because they affect whether the concept is viable.
 - [x] **F-014:** Reconcile document 12 with the budget and member control, and delete
       its duplicate in `docs/schemas/`.
 
+## Phase 1c — Reaching people (added 2026-12-26)
+
+- [x] Build a website with an interactive model. (`site/`, checked by `verify.py`.)
+- [ ] Turn on GitHub Pages, then link the site from the README and the repository page.
+- [ ] Check the project's video and audio against `docs/26-media-checklist.md`.
+- [ ] Upload them to YouTube, then link them from `WHY.md` and the website.
+- [ ] After the upload, remove the large media files from the main download, keeping
+      copies on a GitHub release page.
+
 ## Phase 2 — Model and document consistency
 
 - [x] Create `docs/assumptions.md` with value, units, source, confidence, owner,

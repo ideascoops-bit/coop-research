@@ -29,9 +29,11 @@ import fund  # noqa: E402
 import tools_company  # noqa: E402
 import scholar_capacity  # noqa: E402
 import evidence  # noqa: E402
+import site_data  # noqa: E402
 
 TRAJECTORIES = ROOT / "economics" / "regional" / "trajectories.csv"
 MODEL_DOC = ROOT / "docs" / "16-mathematical-model.md"
+SITE_DATA = ROOT / "site" / "model-data.js"
 CLAIMS = ROOT / "docs" / "claims.yaml"
 LIBRARY_DOC = ROOT / "docs" / "17-blueprint-library.md"
 PITCH_DOC = ROOT / "docs" / "12-coop-accelerator-pitch-thesis.md"
@@ -202,8 +204,10 @@ def main():
     if args.write:
         TRAJECTORIES.write_bytes(trajectories)
         node_path.write_bytes(node)
+        SITE_DATA.write_text(site_data.script(data, m), encoding="utf-8")
     check("node model CSV matches code", node_path.read_bytes() == node, "run --write")
     check("regional CSV matches code", TRAJECTORIES.exists() and TRAJECTORIES.read_bytes() == trajectories, "run --write")
+    check("website figures match code", SITE_DATA.read_text(encoding="utf-8") == site_data.script(data, m), "run --write")
     generated(MODEL_DOC, "results", m.results_markdown(data), args.write)
     generated(LIBRARY_DOC, "network", net.results_markdown(data["network"]), args.write)
     generated(FUND_DOC, "fund", fund.results_markdown(data["fund"], m.central(data)), args.write)

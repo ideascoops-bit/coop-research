@@ -104,8 +104,9 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 21. **[`docs/23-securities-counsel-brief.md`](docs/23-securities-counsel-brief.md)**: Briefing pack for a North Carolina securities lawyer on member investment.
 22. **[`docs/24-scholar-capacity.md`](docs/24-scholar-capacity.md)**: How many scholars one health co-op can pay for and employ.
 23. **[`docs/25-what-is-built.md`](docs/25-what-is-built.md)**: What the software does today and what is only proposed.
-24. **[`docs/claims.yaml`](docs/claims.yaml)**: Each major claim and how well it is established.
-25. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
+24. **[`docs/26-media-checklist.md`](docs/26-media-checklist.md)**: What to check before publishing the project's video and audio.
+25. **[`docs/claims.yaml`](docs/claims.yaml)**: Each major claim and how well it is established.
+26. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
 
 ## Federation Schemas and Contribution
 

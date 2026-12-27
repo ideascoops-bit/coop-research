@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Guild: what could your town own?</title>
+<meta name="description" content="Open blueprints for communities that want to own more of what they depend on: homes, workplaces, clinics and food.">
+<meta property="og:title" content="What could your town own?">
+<meta property="og:description" content="Open blueprints for community-owned homes, workplaces, clinics and food. Free to use, question and test.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M1 8l7-6 7 6v7H1z' fill='%23234a7d'/><path d='M6 9h4v6H6z' fill='%23f3b72f'/></svg>">
+<style>
+:root{--ground:#f4f7fb;--ink:#14263d;--soft:#51637a;--line:#c5d0de;--roof:#234a7d;--unlit:#d6dfea;--lit:#f3b72f;--panel:#e6edf6;--link:#1d4f91}
+@media (prefers-color-scheme:dark){:root{--ground:#0f1a29;--ink:#e8eef6;--soft:#a5b4c7;--line:#2f4058;--roof:#6f97cb;--unlit:#26364c;--lit:#f7c24a;--panel:#17263a;--link:#9cc2f5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:1.0625rem/1.6 Seravek,"Gill Sans Nova",Ubuntu,Calibri,"DejaVu Sans",sans-serif}
+.wrap{max-width:66rem;margin:0 auto;padding:0 1.25rem}
+header .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;align-items:center;padding-top:1.1rem;padding-bottom:1.1rem}
+header strong{font-size:1.1rem}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+a{color:var(--link);text-underline-offset:.18em}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--lit);outline-offset:3px;border-radius:3px}
+h1,h2{font-family:Rockwell,"Rockwell Nova","Roboto Slab","DejaVu Serif","Sitka Small",serif;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.3rem,6.2vw,4.1rem);font-weight:700;max-width:14ch}
+h2{font-size:clamp(1.55rem,3.2vw,2.1rem);font-weight:700}
+h3{font-size:1.1rem;margin:0 0 .25rem}
+p{margin:0;max-width:62ch}
+.hero{padding-top:2.5rem;padding-bottom:2.25rem}
+.hero p{font-size:1.2rem;margin-top:1.1rem;color:var(--soft)}
+.town{background:var(--panel);padding:2.25rem 0}
+.streets{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 2.5rem;margin-top:1.5rem}
+.street svg{display:block;width:100%;height:auto}
+.street p{font-variant-numeric:tabular-nums}
+.street b{font-size:1.5rem}
+.b{fill:var(--unlit);transition:fill .35s}
+.b.on{fill:var(--lit)}
+.r{fill:var(--roof)}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2.5rem;margin-top:1.75rem}
+label{display:block;font-weight:600}
+output{font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:2rem;accent-color:var(--roof);margin:.2rem 0 0}
+.result{margin-top:1.25rem;font-size:1.15rem;min-height:3.4em}
+.note{font-size:.95rem;color:var(--soft);margin-top:.75rem}
+section{padding:3rem 0}
+.stories{display:grid;grid-template-columns:repeat(2,1fr);gap:1.75rem 2.5rem;margin-top:1.5rem}
+.stories>div{border-top:3px solid var(--roof);padding-top:.75rem}
+.limits{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+ul{padding-left:1.15rem;margin:1.1rem 0 0;max-width:64ch}
+li{margin:.45rem 0}
+table{border-collapse:collapse;width:100%;margin-top:1.4rem}
+td{padding:.8rem 1rem .8rem 0;border-top:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;width:34%}
+.go{display:inline-block;margin-top:1.6rem;background:var(--roof);color:var(--ground);padding:.7rem 1.2rem;border-radius:4px;text-decoration:none;font-weight:600}
+footer{background:var(--panel);padding:1.75rem 0;font-size:.95rem}
+footer p+p{margin-top:.6rem}
+@media(max-width:42rem){.streets,.controls,.stories{grid-template-columns:1fr}.hero{padding-top:1.25rem}td,td:first-child{display:block;width:auto;padding-right:0}td+td{border:0;padding-top:0}td:first-child{padding-bottom:.1rem}}
+@media(prefers-reduced-motion:reduce){.b{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><strong>Open Guild Framework</strong>
+<nav aria-label="Main"><a href="#town">See the town</a><a href="#before">Who has done it</a><a href="#help">Help</a><a href="https://github.com/ideascoops-bit/coop-research">GitHub</a></nav></div></header>
+<main>
+<div class="wrap hero">
+<h1>What could your town own?</h1>
+<p>Homes, workplaces, clinics and food can belong to the people who use them. We are writing the blueprints in the open, so the next town can start further ahead.</p>
+</div>
+
+<div class="town" id="town"><div class="wrap">
+<h2>Small amounts, many people</h2>
+<p style="margin-top:.6rem">Each lit window is one in a hundred that the community owns. Change what each household invests, and watch the years pass.</p>
+<div class="streets">
+<div class="street"><svg id="homes" viewBox="0 0 400 122" role="img" aria-label="100 rental homes"></svg><p><b id="hn"></b> of 100 rental homes</p></div>
+<div class="street"><svg id="work" viewBox="0 0 400 122" role="img" aria-label="100 workplaces"></svg><p><b id="wn"></b> of 100 workplaces</p></div>
+</div>
+<div class="controls">
+<div><label for="amt">Each household invests <output id="ao" for="amt"></output></label><input type="range" id="amt" min="0" max="4" value="2" step="1"></div>
+<div><label for="yr">After <output id="yo" for="yr"></output></label><input type="range" id="yr" min="1" max="30" value="30"></div>
+</div>
+<p class="result" id="res" aria-live="polite"></p>
+<p class="note">This is a model, not a forecast, and its results vary widely. Several key inputs are still assumptions, and it stops co-ops at half of each sector. <a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/16-mathematical-model.md">See the working</a> and change any number you doubt. Nothing here is an offer to invest: we are not raising or accepting money.</p>
+</div></div>
+
+<section id="before"><div class="wrap">
+<h2>People have done this before</h2>
+<div class="stories">
+<div><h3>Homes in Zurich</h3><p>Co-ops own <a href="https://www.comparis.ch/immobilien/wohnungssuche/genossenschaftswohnung">about a quarter of the city's rented flats</a>. Rents cover what the homes cost to run, finance and renew.</p></div>
+<div><h3>Village banks in Germany</h3><p>In the 19th century, villagers who struggled to get fair credit <a href="https://econpapers.repec.org/RePEc:cup:jechis:v:61:y:2001:i:02:p:366-389_02">pooled their savings and lent to each other</a>.</p></div>
+<div><h3>Workers in Mondragon</h3><p>When a large co-op in Spain collapsed in 2013, its sister co-ops <a href="https://cleo.rutgers.edu/articles/inter-cooperation-mechanisms-in-mondragon-managing-the-crisis-of-fagor-electrodomesticos">helped many of its workers into new jobs</a>.</p></div>
+<div><h3>Staying power in Quebec</h3><p><a href="https://resources.uwcc.wisc.edu//community%20development/2008_Quebec_Survival_Report.pdf">62% of co-ops</a> were still going after five years, well ahead of other new businesses.</p></div>
+</div></div></section>
+
+<section class="limits"><div class="wrap">
+<h2>What we do not know yet</h2>
+<p style="margin-top:.8rem">Hope lasts longer when it is honest.</p>
+<ul>
+<li>No co-op has run on these blueprints yet.</li>
+<li>Growth depends on whether ordinary households would invest. Nobody has tested that.</li>
+<li>In our model, the wealth gap narrows only a little, even after 30 years.</li>
+<li>Our health co-op design does not yet cover its costs.</li>
+</ul>
+<p style="margin-top:1.1rem"><a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/claims.yaml">Every major claim is listed</a>, including the ones that turned out to be wrong.</p>
+</div></section>
+
+<section id="help"><div class="wrap">
+<h2>There is a place for you</h2>
+<table>
+<tr><td>Nurse, builder, farmer, cook or teacher</td><td>Tell us where a <a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/17-blueprint-library.md">blueprint</a> would fail in real life.</td></tr>
+<tr><td>Accountant, lawyer or economist</td><td><a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/22-open-verification.md">Answer one open question</a>. Most need one good source.</td></tr>
+<tr><td>Co-op member or manager</td><td>Share what worked, and what you wish you had known.</td></tr>
+<tr><td>Someone who thinks we are wrong</td><td>Prove it. That helps more than agreement.</td></tr>
+</table>
+<a class="go" href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/22-open-verification.md">Pick a question</a>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>A research project, not legal, tax, medical or financial advice. The plans need professional review before anyone uses them.</p>
+<p><a href="https://github.com/ideascoops-bit/coop-research/blob/main/WHY.md">Why we are building this</a> · <a href="https://github.com/ideascoops-bit/coop-research/blob/main/LICENSE.md">Free to use under open licences</a></p>
+</div></footer>
+<script src="model-data.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+function street(svg, shape) {
+  let out = "";
+  for (let i = 0; i < 100; i++) {
+    const x = (i % 20) * 20 + 2, y = Math.floor(i / 20) * 24 + 2;
+    out += shape(x, y);
+  }
+  svg.innerHTML = out;
+}
+street($("homes"), (x, y) => `<path class="r" d="M${x} ${y + 8}l8-7 8 7z"/><rect class="b" x="${x + 2}" y="${y + 8}" width="12" height="10"/>`);
+street($("work"), (x, y) => `<path class="r" d="M${x + 1} ${y + 8}v-5l5 5v-5l5 5v-5l4 5z"/><rect class="b" x="${x + 1}" y="${y + 8}" width="14" height="10"/>`);
+// Light windows in a fixed scattered order, so the same ones stay lit.
+const order = [...Array(100).keys()].map(i => i * 37 % 100);
+function light(svg, n) {
+  const b = svg.querySelectorAll(".b");
+  order.forEach((at, rank) => b[at].classList.toggle("on", rank < n));
+}
+function draw() {
+  const m = MODEL[$("amt").value], y = +$("yr").value;
+  const h = Math.round(m.homes[y - 1]), w = Math.round(m.work[y - 1]), gain = m.gain[y - 1];
+  light($("homes"), h); light($("work"), w);
+  $("hn").textContent = h; $("wn").textContent = w;
+  $("ao").textContent = m.monthly ? `$${m.monthly} a month` : "nothing";
+  $("amt").setAttribute("aria-valuetext", $("ao").textContent);
+  $("yo").textContent = y === 1 ? "1 year" : `${y} years`;
+  $("yr").setAttribute("aria-valuetext", $("yo").textContent);
+  const g = gain < 0 ? `costs a household in the less wealthy half about $${-gain}` : `is worth about $${gain} to a household in the less wealthy half`;
+  $("res").textContent = `By then, community ownership ${g} each year` +
+    (m.yearly ? `. Each household is putting in $${m.yearly} a year, held as co-op shares that can lose value.` : `. Growing only from their own surplus, co-ops barely spread.`);
+}
+$("amt").addEventListener("input", draw); $("yr").addEventListener("input", draw); draw();
+</script>
+</body>
+</html>
