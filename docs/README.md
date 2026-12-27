@@ -83,6 +83,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 24. **[`docs/26-media-checklist.md`](26-media-checklist.md)**: What to check before publishing the project's video and audio.
 25. **[`docs/27-us-clinic-budget-options.md`](27-us-clinic-budget-options.md)**: Three budgets for the US clinic, and what it would take to balance.
 26. **[`docs/28-healthy-places-informed-members.md`](28-healthy-places-informed-members.md)**: How surroundings shape health, and how members can help run a clinic.
+27. **[`docs/29-opening-the-clinic.md`](29-opening-the-clinic.md)**: What it costs to open the US clinic, and a smaller, safer start.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution

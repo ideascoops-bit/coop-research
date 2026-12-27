@@ -113,6 +113,12 @@ claims:
      claim: "With ordinary malpractice insurance and smaller promises, the US clinic balances at $225 a month"}
   - {id: C-71, verdict: conditional, check: us_simpler_plan_needs_members, where: [docs/27-us-clinic-budget-options.md],
      claim: "Even the simpler US plan loses money if only 850 families join"}
+  - {id: C-77, verdict: conditional, check: us_opening_needs_over_a_million, where: [docs/29-opening-the-clinic.md],
+     claim: "Growing the US clinic to 1,000 families takes more than $1 million, even with 200 founding families"}
+  - {id: C-78, verdict: conditional, check: us_gradual_opening_needs_less, where: [docs/29-opening-the-clinic.md],
+     claim: "Adding doctors gradually, with founding families, cuts the money needed to open"}
+  - {id: C-79, verdict: conditional, check: us_small_clinic_covers_bills, where: [docs/29-opening-the-clinic.md],
+     claim: "A full one-doctor clinic covers its bills and needs less than half the money of a four-doctor one"}
   - {id: C-72, verdict: untested, where: [docs/open-health-coop/legal/05-when-care-goes-wrong.md],
      claim: "Telling members about mistakes early and offering quick help reduces lawsuits at a small co-op clinic"}
   - {id: C-73, verdict: sourced, source: "https://doi.org/10.1001/jamanetworkopen.2018.0298 and https://doi.org/10.1056/NEJMoa012512 (abstracts read 2026-12-26)",

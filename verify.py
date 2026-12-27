@@ -30,6 +30,7 @@ import fund  # noqa: E402
 import tools_company  # noqa: E402
 import french_budget  # noqa: E402
 import us_budget  # noqa: E402
+import us_opening  # noqa: E402
 import scholar_capacity  # noqa: E402
 import budget as workshop  # noqa: E402
 import evidence  # noqa: E402
@@ -47,6 +48,7 @@ KIT_DOC = ROOT / "kits" / "workshop" / "budget.md"
 FRENCH_DOC = ROOT / "docs" / "13-eu-fr-expat-health-coop-model.md"
 IMPACT_DOC = ROOT / "docs" / "15-scic-regional-economic-impact.md"
 US_DOC = ROOT / "docs" / "27-us-clinic-budget-options.md"
+OPENING_DOC = ROOT / "docs" / "29-opening-the-clinic.md"
 UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
 BLUEPRINTS = ROOT / "docs" / "blueprints.yaml"
 GATES = ("design", "budget", "law", "data", "pilot")
@@ -129,6 +131,9 @@ def claim_checks(data):
     invested = m.simulate(data, p, 0.0025)[-1]
     france = french_budget.load()
     us = us_budget.load()
+    opening = us_opening.load()
+    opened = [us_opening.summary(us_opening.run(opening, **o)) for _, o in us_opening.PLANS]
+    sizes = us_opening.by_size(opening)
     q = data["network"]
     linked = {(mode, n): net.measure(q, n, mode)["failure"]
               for mode, n in (("alone", 4), ("alone", 16), ("linked", 16), ("fund", 4), ("fund", 16))}
@@ -161,6 +166,9 @@ def claim_checks(data):
         "french_stipend_multiple": lambda: 65_000 / (1_200 * 12) > 4,
         "us_simpler_plan_balances": lambda: us_budget.budget(us, *us_budget.OPTIONS[2][1:])["left"] > 0,
         "us_simpler_plan_needs_members": lambda: us_budget.stressed(us, {"families": 850})["left"] < 0,
+        "us_opening_needs_over_a_million": lambda: all(x["need"] > 1_000_000 for x in opened),
+        "us_gradual_opening_needs_less": lambda: opened[2]["need"] < opened[1]["need"] < opened[0]["need"],
+        "us_small_clinic_covers_bills": lambda: sizes[0]["yearly"] > 0 and sizes[0]["need"] < 0.5 * opened[1]["need"],
         "french_plan_loses_money": lambda: french_budget.budget(france, "as_written")["left"] < 0,
         "french_survives_rising_costs": lambda: all(r["left_rising"] > 0 for r in french_budget.ten_years(france)),
         "french_right_sized_balances": lambda: french_budget.budget(france, "right_sized")["left"] > 0,
@@ -235,6 +243,7 @@ def main():
     for doc in (FRENCH_DOC, IMPACT_DOC):
         generated(doc, "french10", french_budget.ten_years_markdown(french_budget.load()), args.write)
     generated(US_DOC, "usbudget", us_budget.results_markdown(us_budget.load()), args.write)
+    generated(OPENING_DOC, "opening", us_opening.results_markdown(us_opening.load()), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
 
@@ -244,6 +253,7 @@ def main():
               ("network model tests", [sys.executable, "economics/regional/test_network.py"], ROOT),
               ("fund model tests", [sys.executable, "economics/regional/test_fund.py"], ROOT),
               ("US budget tests", [sys.executable, "economics/test_us_budget.py"], ROOT),
+              ("US opening tests", [sys.executable, "economics/test_us_opening.py"], ROOT),
               ("French budget tests", [sys.executable, "economics/test_french_budget.py"], ROOT),
               ("workshop budget tests", [sys.executable, "kits/workshop/test_budget.py"], ROOT),
               ("evidence rule tests", [sys.executable, "tools/test_evidence.py"], ROOT)]

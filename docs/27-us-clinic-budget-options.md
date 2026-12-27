@@ -96,5 +96,5 @@ surgery or births, not yet open.
    The same guide warns that ending some policies costs 150% to 300% of a year's premium.
 2. **Pay offers** that local doctors and nurses would accept.
 3. **Whether 1,000 families would join**, and how fast. At 850 families this plan loses money. The
-   cost of the build-up period is not included.
+   cost of the build-up period is in [document 29](29-opening-the-clinic.md).
 4. **People per family.** We assumed 2.5.

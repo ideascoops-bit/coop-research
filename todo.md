@@ -115,6 +115,9 @@ priority because they affect whether the concept is viable.
 - [ ] **F-003:** Choose dues that give the health node a surplus. Break-even is
       $225/month as documented and $294/month at the repository's pay benchmarks.
       A plan that balances at $225 is ready to choose or reject: `docs/27`.
+- [x] **F-003:** Cost the build-up period (`docs/29`).
+- [ ] **F-003:** Decide whether the first clinic starts with one doctor, and test it with
+      non-binding pledges from 200 to 300 families.
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay
