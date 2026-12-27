@@ -115,6 +115,14 @@ claims:
      claim: "Even the simpler US plan loses money if only 850 families join"}
   - {id: C-72, verdict: untested, where: [docs/open-health-coop/legal/05-when-care-goes-wrong.md],
      claim: "Telling members about mistakes early and offering quick help reduces lawsuits at a small co-op clinic"}
+  - {id: C-73, verdict: sourced, source: "https://doi.org/10.1001/jamanetworkopen.2018.0298 and https://doi.org/10.1056/NEJMoa012512 (abstracts read 2026-12-26)",
+     where: [docs/28-healthy-places-informed-members.md], claim: "Changing neighborhoods and daily habits can improve health"}
+  - {id: C-74, verdict: sourced, source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5590748/ (abstract read 2026-12-26; one observational study, 2002-2007)",
+     where: [docs/28-healthy-places-informed-members.md], claim: "Low-income patients on clinic boards go with lower margins only when they hold no leadership roles"}
+  - {id: C-75, verdict: untested, where: [docs/28-healthy-places-informed-members.md],
+     claim: "A co-op linking homes, food and care makes members healthier at lower cost"}
+  - {id: C-76, verdict: untested, where: [docs/28-healthy-places-informed-members.md, kits/clinic/know-your-clinic.md],
+     claim: "Teaching members how the clinic runs leads to better decisions and fewer disputes"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

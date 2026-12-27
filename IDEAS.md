@@ -20,6 +20,8 @@ An idea that is set aside can come back when someone finds something new.
 | Idea | What we know so far | What would help |
 |---|---|---|
 | Members share responsibility when care goes wrong | Blocking lawsuits is unlikely to be fair or lawful. [Early honesty, quick help and mediation](docs/open-health-coop/legal/05-when-care-goes-wrong.md) look better | A malpractice lawyer and an insurer |
+| Healthier places, not only better clinics | [Good trials support parts of it](docs/28-healthy-places-informed-members.md). Savings are not proven | A public health researcher |
+| Every member learns how the clinic works | Patient-led boards do better with [real leadership roles](docs/28-healthy-places-informed-members.md#do-members-run-clinics-well). We drafted [a session](kits/clinic/know-your-clinic.md) | A group to try it and tell us what was confusing |
 | One insurance policy for the whole clinic | Practices can buy group cover. [Separate limits for each doctor](docs/27-us-clinic-budget-options.md#insuring-the-clinic) look safest | A real quote |
 | Open the student fund to nurses and other clinics | One clinic has [too few jobs](docs/24-scholar-capacity.md) for the students it could fund | Nearby clinics that would hire them |
 | Free starter kits that others can copy | Early plywood co-ops [became a template](docs/19-historical-evidence.md#why-co-ops-and-communities-closed) for later ones | A group to try [the workshop kit](kits/workshop/README.md) |
