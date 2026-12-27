@@ -78,6 +78,45 @@ priority because they affect whether the concept is viable.
       Subchapter T sections labeled as proposed with source citations and
       review dates. Tax/plan counsel review still required before marking done.)
 
+## Phase 1b — Prove or disprove the thesis (added 2026-12-26)
+
+- [x] **F-010:** Model wealth, living costs, inflation and self-funded spread, with
+      ranges, tests and a claims register. (`docs/16-mathematical-model.md`,
+      `docs/claims.yaml`, `python3 verify.py`.)
+- [ ] **F-010:** Replace the assumed inputs that decide the result, in this order:
+      `worker_margin`, `worker_equity`, `worker_penalty`. Use accounts from real
+      worker-owned firms.
+- [ ] **F-010:** Test whether households would invest about $200 a year in co-op
+      shares. The result depends on this more than on any co-op rule.
+- [x] **F-010:** Map every blueprint with dependencies, build order and test status.
+      (`docs/blueprints.yaml`, `docs/17-blueprint-library.md`.)
+- [x] Write the member investment fund blueprint for North Carolina, with a tested model.
+      (`docs/20-member-investment-fund.md`, `economics/regional/fund.py`.)
+- [ ] Get a North Carolina securities lawyer's opinion on the fund (W-07). Take no money
+      before this.
+- [ ] Approach an existing co-op loan fund about hosting the pilot, and get real cost quotes.
+- [ ] Test demand with 200 non-binding pledges (W-04).
+- [x] Set up SETI-style open verification: work units, evidence format and checker.
+      (`docs/22-open-verification.md`, `docs/work-units.yaml`, `tools/evidence.py`.)
+- [ ] Recruit the first two independent contributors for W-01.
+- [ ] Rewrite document 12 to match the mission terms in `docs/21-startup-funding.md`
+      before approaching any accelerator (F-014).
+- [ ] Have counsel review the draft clauses in `docs/18-protective-charter.md`, then
+      merge the approved ones into the bylaws.
+- [ ] Decide the federation's aid rules: limit, conditions and minimum network size.
+- [ ] Confirm the sources in `docs/19-historical-evidence.md` against the originals and
+      fill its listed gaps.
+- [ ] **F-003:** Choose dues that give the health node a surplus. Break-even is
+      $225/month as documented and $294/month at the repository's pay benchmarks.
+- [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay
+      ristournes, then rewrite the 50/35/15 split in documents 13 to 15.
+- [ ] **F-012:** Build a French bottom-up budget with employer charges, rent and
+      specialist fees.
+- [ ] **F-013:** Reset the aggregate insurance limit each policy year, then update
+      the tests, CSV and malpractice brief before specialist review.
+- [ ] **F-014:** Reconcile document 12 with the budget and member control, and delete
+      its duplicate in `docs/schemas/`.
+
 ## Phase 2 — Model and document consistency
 
 - [x] Create `docs/assumptions.md` with value, units, source, confidence, owner,
@@ -152,6 +191,8 @@ priority because they affect whether the concept is viable.
       restitution examples are present; clawback, conservation, and pending
       claim coverage remain.)
 - [ ] Add CI for Elixir checks, model generation, and documented-number drift.
+      (`.github/workflows/verify.yml` added 2026-12-26; confirm its first run on
+      GitHub passes before closing.)
 - [x] Add `SECURITY.md` describing non-production status, patient-data limits,
       unauthenticated state-changing endpoints, and snapshot exposure.
 - [ ] Add authentication and CSRF protections before describing state-changing

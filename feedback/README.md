@@ -25,6 +25,8 @@ dated appendices rather than replacing the original review.
 - [2026-12-04 Repository Additions and Updates](2026-12-04-repo-additions-and-updates.md) -
   Follow-up review based on commit `d4b5ec6`, with quick fixes, additions,
   design changes, and housekeeping recommendations.
+- [2026-12-26 Thesis Model and French Overlay Review](2026-12-26-thesis-model-and-french-overlay-review.md) -
+  Review of the core economic thesis, documents 13 to 15, and model defects.
 
 ## Tracking
 

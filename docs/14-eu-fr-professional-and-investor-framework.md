@@ -1,5 +1,10 @@
 # European / French Professional & Investor Co-op Framework: Avocats, Experts-Comptables, and Non-Voting Capital Structures (EU-FR Overlay)
 
+> **Status: Draft, with known conflicts.** Some legal and financial claims below are
+> contradicted by this repository or by outside sources. See entries C-20 to C-29 in
+> [`claims.yaml`](claims.yaml) and the
+> [2026-12-26 review](../feedback/2026-12-26-thesis-model-and-french-overlay-review.md).
+
 The expansion of community-owned health cooperatives across France and the broader European Union requires a legal and financial framework that bridges grassroots community governance with professional expertise and private investment capital. Under traditional corporate structures, introducing external investors or professional management often leads to mission drift, fee extraction, or the eventual loss of member control. Conversely, purely grassroots organizations frequently struggle with regulatory compliance, complex tax optimization, and capital starvation.
 
 The French *Société Coopérative d'Intérêt Collectif* (SCIC), established under Law No. 2001-624 of 17 July 2001, provides a legal solution to this dilemma. By mandating a multi-stakeholder ownership structure, the SCIC framework allows legal counsel (*avocats*), chartered accountants (*experts-comptables*), impact investors, and local municipalities (*communes*) to become co-owners of the cooperative enterprise alongside patients and healthcare practitioners. This document outlines the legal, financial, and operational architecture for integrating professional advisors and capital partners into a French health cooperative without compromising member sovereignty or one-member, one-vote democratic control.

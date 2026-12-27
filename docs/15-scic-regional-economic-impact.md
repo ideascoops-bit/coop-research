@@ -1,5 +1,10 @@
 # Municipal Economic Revitalization via SCIC Multi-Stakeholder Cooperatives: Aligning Expat Capital, Local Healthcare, and Demographic Renewal
 
+> **Status: Draft, with known conflicts.** Some legal and financial claims below are
+> contradicted by this repository or by outside sources. See entries C-20 to C-29 in
+> [`claims.yaml`](claims.yaml) and the
+> [2026-12-26 review](../feedback/2026-12-26-thesis-model-and-french-overlay-review.md).
+
 Across regional France, municipal governments (*communes*) face two seemingly distinct economic challenges: the persistent contraction of rural healthcare access—manifested in expanding medical deserts (*déserts médicaux*)—and the systemic housing and financial precarity that forces young working families to delay homeownership and childbearing. Concurrently, regional France attracts significant numbers of foreign retirees and long-term expatriates who bring stable pension capital but struggle to navigate complex statutory health insurance rules, language barriers, and out-of-sector specialist billing surcharges.
 
 Conventional policy approaches treat these phenomena in isolation. State municipal subsidies try to entice doctors to rural areas with temporary tax breaks, while private commercial developers inflate local housing costs. The *Société Coopérative d'Intérêt Collectif* (SCIC) framework established under French Law No. 2001-624 of 17 July 2001 offers a structural alternative. By establishing a multi-stakeholder cooperative enterprise co-owned by expat retirees, local French residents, healthcare practitioners, legal and financial professionals, and municipal governments, regional communities can construct a closed-loop economic engine. This model converts foreign pension inflows into permanent public benefit: securing bilingual direct primary care for retirees, funding debt-free medical educations for local French youth, de-commodifying entry-level housing, and restoring the economic conditions necessary for local family formation.

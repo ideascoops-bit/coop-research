@@ -1,5 +1,10 @@
 # European / French Expat & Retiree Health Cooperative Architecture (`EU-FR` Overlay)
 
+> **Status: Draft, with known conflicts.** Some legal and financial claims below are
+> contradicted by this repository or by outside sources. See entries C-20 to C-29 in
+> [`claims.yaml`](claims.yaml) and the
+> [2026-12-26 review](../feedback/2026-12-26-thesis-model-and-french-overlay-review.md).
+
 The European and French Jurisdictional Overlay (`EU-FR`) defines the legal, actuarial, and operational specifications for establishing community-owned health cooperatives tailored for foreign retirees and long-term expatriates residing in France. Across regions such as Nouvelle-Aquitaine, Occitanie, Normandy, and Provence-Alpes-Côte d'Azur, an estimated 250,000 to 400,000 foreign retirees face systemic administrative friction, language barriers, and substantial out-of-pocket surcharges for specialized care.
 
 By deploying a multi-stakeholder cooperative entity that operates as a self-owned private billing network and supplemental health mutual, this model achieves a dual economic purpose: it completely eliminates administrative strain on France's statutory public health insurance system (*Assurance Maladie*) while providing foreign retirees with predictable, low-friction, high-quality healthcare delivery.
