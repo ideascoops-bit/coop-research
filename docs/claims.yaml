@@ -109,6 +109,10 @@ claims:
      claim: "A few acres designed as a whole can feed a family and cut its debts"}
   - {id: C-61, verdict: untested, where: [WHY.md],
      claim: "Small local factories let less experienced crews build homes for less"}
+  - {id: C-70, verdict: conditional, check: us_simpler_plan_balances, where: [docs/27-us-clinic-budget-options.md],
+     claim: "With ordinary malpractice insurance and smaller promises, the US clinic balances at $225 a month"}
+  - {id: C-71, verdict: conditional, check: us_simpler_plan_needs_members, where: [docs/27-us-clinic-budget-options.md],
+     claim: "Even the simpler US plan loses money if only 850 families join"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

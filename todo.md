@@ -114,6 +114,9 @@ priority because they affect whether the concept is viable.
 - [ ] Read the full papers behind `docs/19`, replace its Wikipedia links, and fill its gaps.
 - [ ] **F-003:** Choose dues that give the health node a surplus. Break-even is
       $225/month as documented and $294/month at the repository's pay benchmarks.
+      A plan that balances at $225 is ready to choose or reject: `docs/27`.
+- [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
+      also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay
       ristournes, then rewrite the 50/35/15 split in documents 13 to 15.
 - [x] **F-012:** Build a French bottom-up budget with employer charges, rent and

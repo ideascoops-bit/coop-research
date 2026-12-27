@@ -81,6 +81,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 22. **[`docs/24-scholar-capacity.md`](24-scholar-capacity.md)**: How many scholars one health co-op can pay for and employ.
 23. **[`docs/25-what-is-built.md`](25-what-is-built.md)**: What the software does today and what is only proposed.
 24. **[`docs/26-media-checklist.md`](26-media-checklist.md)**: What to check before publishing the project's video and audio.
+25. **[`docs/27-us-clinic-budget-options.md`](27-us-clinic-budget-options.md)**: Three budgets for the US clinic, and what it would take to balance.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution
