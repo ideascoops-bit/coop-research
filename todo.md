@@ -109,8 +109,9 @@ priority because they affect whether the concept is viable.
 - [ ] Have counsel review the draft clauses in `docs/18-protective-charter.md`, then
       merge the approved ones into the bylaws.
 - [ ] Decide the federation's aid rules: limit, conditions and minimum network size.
-- [ ] Confirm the sources in `docs/19-historical-evidence.md` against the originals and
-      fill its listed gaps.
+- [x] Check the sources in `docs/19-historical-evidence.md`. (Mostly abstracts; three
+      points are still listed there as not confirmed.)
+- [ ] Read the full papers behind `docs/19`, replace its Wikipedia links, and fill its gaps.
 - [ ] **F-003:** Choose dues that give the health node a surplus. Break-even is
       $225/month as documented and $294/month at the repository's pay benchmarks.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay

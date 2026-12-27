@@ -10,8 +10,8 @@ Nobody had to win an election first. Neighbours started it, and kept going.
 
 ## People have done this before
 
-**They built homes.** In the city of Zurich, co-ops own
-[about a quarter of rented flats](https://www.comparis.ch/immobilien/wohnungssuche/genossenschaftswohnung).
+**They built homes.** In the city of Zurich, co-ops and other non-profit owners hold
+[27% of rented homes](https://www.bwo.admin.ch/dam/fr/sd-web/FBGosrZF4iqG/programm-wohnen-2026.pdf).
 Rents cover what the homes cost to run, finance and renew.
 
 **They built banks.** In 19th-century Germany, villagers who struggled to get fair credit
@@ -19,8 +19,8 @@ Rents cover what the homes cost to run, finance and renew.
 They knew who could be trusted, because they were neighbours.
 
 **They looked after each other when it went wrong.** When a large Mondragon co-op in Spain
-collapsed in 2013, its sister co-ops
-[helped many of its workers into new jobs](https://cleo.rutgers.edu/articles/inter-cooperation-mechanisms-in-mondragon-managing-the-crisis-of-fagor-electrodomesticos).
+collapsed in 2013, it had 1,895 worker-members. Within about three years,
+[92% had a new job or early retirement](https://cleo.rutgers.edu/wp-content/uploads/2020/02/Inter-Cooperation-Mechanisms-in-Mondragon-Managing-the-Crisis-of-Fagor-ElectrodomEsticos.pdf), and more than half had moved to sister co-ops.
 
 **They last.** In Quebec,
 [62% of co-ops](https://resources.uwcc.wisc.edu//community%20development/2008_Quebec_Survival_Report.pdf)

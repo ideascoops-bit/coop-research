@@ -106,9 +106,9 @@ claims:
   - {id: C-61, verdict: untested, where: [WHY.md],
      claim: "Small local factories let less experienced crews build homes for less"}
   # --- history ------------------------------------------------------------------------------
-  - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (search summary)",
+  - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
-  - {id: C-41, verdict: sourced, source: "https://doaj.org/article/4d0e363695e147a98796da286efd6a0a (search summary)",
+  - {id: C-41, verdict: sourced, source: "https://doi.org/10.5751/ES-03704-150438 (abstract read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "Ostrom's design principles are well supported for shared natural resources"}
   - {id: C-42, verdict: untested, where: [docs/19-historical-evidence.md],
      claim: "Ostrom's principles work equally well for clinics, housing and factories"}
