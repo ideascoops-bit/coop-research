@@ -18,6 +18,10 @@ works best when members understand how their clinic runs and share in the decisi
 | [Help to move](https://doi.org/10.1056/NEJMsa1103216) from very poor areas to better-off ones | Less extreme obesity and diabetes more than ten years later | Random trial, 4,498 women |
 | [Income and place](https://doi.org/10.1001/jama.2016.4226) across the US | The richest 1% of men lived 14.6 years longer than the poorest 1%. Among poor people, lifespan differed by about 4.5 years between places | Patterns, not proof of cause |
 
+**One finding cuts both ways.** In the income and place study, the gaps between places for poor people
+went with habits such as smoking. They did not clearly go with access to medical care, **or with the
+physical environment**. So "how we live" has stronger support there than "where we live".
+
 **Be careful with one popular claim.** It is often said that medical care explains only 10% to 20%
 of our health. The numbers behind that are rough, and
 [a leading critic](https://pmc.ncbi.nlm.nih.gov/articles/PMC5343713/) argues that causes of health cannot be
