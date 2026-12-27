@@ -28,6 +28,10 @@ We actively seek contributions across four main domains:
 - Editing research papers for clarity, academic rigor, and peer review.
 - Adding real-world case studies of successful multi-stakeholder co-ops, Community Land Trusts (CLTs), and mutual aid organizations.
 
+### E. Answer an Open Question
+- Pick a work unit from [`docs/22-open-verification.md`](docs/22-open-verification.md) and
+  submit evidence. AI tools are welcome, but a person must open and quote every source.
+
 ---
 
 ## 2. Submission Process (Pull Requests)
@@ -39,6 +43,11 @@ We actively seek contributions across four main domains:
    ```bash
    cd coop_network
    mix test
+   ```
+   For anything else, run the full check, which must pass:
+   ```bash
+   pip install -r requirements.txt
+   python3 verify.py
    ```
 5. **Open a Pull Request**: Submit your PR against the `main` branch. Provide a detailed description of what your PR adds, modifies, or fixes.
 

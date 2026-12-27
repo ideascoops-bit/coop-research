@@ -10,6 +10,21 @@ The **Open Guild Framework** is a modular, rule-based architecture designed to r
 
 This repository is a **research and design framework** drawing on **Elinor Ostrom’s commons governance** and exploring cooperative economics, legal structures, and software. It is not a complete or launch-ready legal, financial, or technical package. The models and templates require validation, and several core questions remain open in [the feedback tracker](feedback/findings.md).
 
+### Verify it yourself
+
+```bash
+pip install -r requirements.txt
+python3 verify.py
+```
+
+This re-runs the models and tests, checks that published tables match the code, and
+re-tests each checkable claim in [`docs/claims.yaml`](docs/claims.yaml). Start with
+[the blueprint library](docs/17-blueprint-library.md) for the map of the project, then
+[the mathematical model](docs/16-mathematical-model.md) for what the thesis can and
+cannot support today.
+
+**Want to help?** Pick a question from [open verification](docs/22-open-verification.md).
+
 ### Status legend
 
 - **Spec** — proposed architecture or behavior.
@@ -69,7 +84,16 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 10. **`docs/10-culinary-and-artisan-guild-mso.md`**: Draft culinary and artisan guild MSO architecture covering shared kitchen operations, local supply chains, financial flows, and a sample service agreement.
 11. **`docs/11-hsa-hdhp-coop-framework.md`**: Draft framework for pairing HSA-qualified HDHPs with cooperative DPC operations, HSA spending, and insurer superbill submissions; eligibility and deductible treatment require tax and payer validation.
 12. **`docs/decisions/0002-subchapter-t-and-patronage.md`**: Draft cooperative-tax accounting decision record for patronage eligibility, per-patron records, notices, and scholar-debt treatment.
-13. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
+13. **`docs/13` to `docs/15`**: Draft French overlay covering expat health, professional and investor members, and regional impact; contains known legal and financial conflicts.
+14. **[`docs/16-mathematical-model.md`](docs/16-mathematical-model.md)**: Model of whether co-ops can spread, lower living costs and shift wealth.
+15. **[`docs/17-blueprint-library.md`](docs/17-blueprint-library.md)**: The map: every blueprint, its dependencies, build order and test status.
+16. **[`docs/18-protective-charter.md`](docs/18-protective-charter.md)**: Draft clauses that turn past failures into binding rules.
+17. **[`docs/19-historical-evidence.md`](docs/19-historical-evidence.md)**: What worked, what failed and what transfers, from Athens to Mondragon.
+18. **[`docs/20-member-investment-fund.md`](docs/20-member-investment-fund.md)**: Draft fund that lets members finance housing and worker-owned firms, North Carolina first.
+19. **[`docs/21-startup-funding.md`](docs/21-startup-funding.md)**: Who could provide startup money, including accelerators, and terms that protect the mission.
+20. **[`docs/22-open-verification.md`](docs/22-open-verification.md)**: How people with specialist knowledge, helped by AI, can answer and check open questions.
+21. **[`docs/claims.yaml`](docs/claims.yaml)**: Each major claim and how well it is established.
+22. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
 
 ## Federation Schemas and Contribution
 
