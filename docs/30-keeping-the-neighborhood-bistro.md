@@ -34,6 +34,24 @@ now be a fraction of the market rate.
 We have not found a city neighborhood where residents own the walls of a restaurant. If you know one, please
 [tell us](https://github.com/ideascoops-bit/coop-research/issues/new?template=idea.md).
 
+## A different way to invest
+
+A bistro owner usually needs a bank, a landlord or a wealthy backer to say yes. Here, many neighbors
+each put in a little, and what they get back is partly money and partly a street worth living in.
+
+| Usual barrier | What changes | What does not |
+|---|---|---|
+| The bank says no | Shares pay part of the price. In British community pubs that started in 2019, they covered about 57% of the money needed | In our example a lender still provides 70% |
+| Investors want fast, high returns | Neighbors may accept a small return for a place they use | They must be told it may be small, or nothing |
+| You need to be wealthy to invest | In British community pubs, the average is put at [£1,000 or more a person](https://www.powertochange.org.uk/wp-content/uploads/2020/10/Plunkett_BB-2020_Pubs_final.pdf); in Portland people start at $10 a month | Some neighbors cannot spare even that, and should still have a voice |
+| Backers want control | One member, one vote | The lender still sets conditions |
+
+**It does not go around the law.** Selling shares to the public has rules nearly everywhere, and they
+protect neighbors. See [the member investment fund](20-member-investment-fund.md).
+
+**Neighbors can lose money.** Shares are hard to sell quickly, and one building is a single bet. Nobody should put in
+money they may need soon.
+
 ## The numbers
 
 An average French restaurant sells about €547,000 a year and keeps €25,000. The middle one keeps
