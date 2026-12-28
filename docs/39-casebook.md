@@ -5,7 +5,7 @@
 **Please do not read this as a success rate.** Working projects write reports, and failed ones often leave no trace. We also went looking for good examples. So the closures below matter more than their number suggests.
 
 <!-- cases:start -->
-**31 cases:** 21 working, 4 too soon to say, 3 in trouble, 3 closed.
+**46 cases:** 30 working, 4 too soon to say, 4 in trouble, 8 closed.
 
 ### Shops
 
@@ -21,6 +21,8 @@
 | **Powell Mercantile**, Wyoming, US | 429 residents bought $500 shares to replace a closed department store | Inspired other towns, then reportedly closed in 2016 after about 14 years | Closed | [News report](https://www.adirondackdailyenterprise.com/news/local-news/2026/01/village-mercantile-at-a-critical-point) |
 | **The Village Mercantile**, Saranac Lake, New York, US | Residents opened a department store so the town would not need a chain | Open since 2011, but it never made a profit. The board discussed closing it in 2026 | In trouble | [News report](https://www.adirondackdailyenterprise.com/news/local-news/2026/03/mercantile-makeover-proposed) |
 | **Renaissance Community Cooperative**, Greensboro, North Carolina, US | 1,300 members opened a grocery store where a chain had left | Closed after just over two years. Sales never came near the forecast, and one funder had put in over $1.5 million | Closed | [Its own figures](https://nonprofitquarterly.org/the-ballad-of-the-rcc-or-nice-try-now-try-again/) |
+| **The Black Lion**, Skelton-on-Ure, England | Villagers bought their closed pub for £240,000, did it up with volunteers and rented it to a couple | The pub closed after six months, in May 2026. The group hopes to find another use for the building | Closed | [News report](https://www.bbc.com/news/articles/ce8pq1qmm73o) |
+| **The Globe Inn bid**, Milverton, England | Villagers tried to raise £580,000 to buy their pub | They never bought it. A £300,000 grant bid failed, and people who had bought shares were being refunded in 2025 | Closed | [News report](https://www.wellington-today.co.uk/news/community-society-admits-defeat-in-effort-to-save-milvertons-globe-inn-pub-765075) |
 
 ### Homes
 
@@ -33,6 +35,12 @@
 | **Zurich's non-profit homes**, Switzerland | Co-ops and other non-profit owners rent at cost | 27% of the city's rented homes | Working | [Study or official](https://www.bwo.admin.ch/dam/fr/sd-web/FBGosrZF4iqG/programm-wohnen-2026.pdf) |
 | **Baan Mankong**, Thailand | Communities in informal settlements save together, then plan and upgrade their own homes with public loans and grants | Over 96,000 households in 1,800 communities by 2014 | Working | [Study or official](https://cdn.odi.org/media/documents/9669.pdf) |
 | **Alfa-Mwanda homes**, Nakuru, Kenya | Two housing co-ops built homes for members leaving informal settlements | 33 homes finished | Working | [Its own figures](https://reall.net/data-dashboard/kenya/alfa-mwanda-housing/) |
+| **FUCVAM housing co-ops**, Uruguay | Families help build their own homes and hold a right to live in them, instead of owning them one by one | 35,000 families in 760 co-ops, reported in 2026 | Working | [News report](https://www.elsaltodiario.com/vivienda/enrique-cal-fucav-queremos-transformar-sociedad-desaparicion-cualquier-forma-explotacion) |
+| **Mietshäuser Syndikat**, Germany | Residents' groups buy their buildings, each through a company that the network part-owns | 166 projects on its own list in 2026 | Working | [Its own figures](https://www.syndikat.org/bestand/) |
+| **Eilhardshof**, Neustadt, Germany | A house project in the same network, paid for partly with small loans from supporters | Building costs soared and it went bankrupt in 2010. Supporters had lent €400,000 and got nothing from the sale. Donations later gave them back €121,250 | Closed | [Its own figures](https://www.syndikat.org/wenn-ein-projekt-scheitert/) |
+| **Caño Martín Peña land trust**, San Juan, Puerto Rico | Residents of informal neighborhoods hold their land together so they cannot be priced out | 272 acres and about 1,500 households, but only 110 had signed deeds when this was written, around 2020 | Working | [Study or official](https://cltweb.org/wp-content/uploads/2024/11/CH11.pdf) |
+| **Parade Park Homes**, Kansas City, US | 510 homes in one of the country's oldest Black-owned housing co-ops, opened in the 1960s | Decades of put-off repairs and board fights led to foreclosure in 2023. Demolition began in 2026 | Closed | [News report](https://www.kcur.org/housing-development-section/2026-02-09/kansas-city-parade-park-demolition) |
+| **New York's low-income co-ops**, New York, US | The city handed many abandoned buildings to the people living in them | About 1,200 co-ops in 2019. About a tenth needed serious help, and many others had been lost to foreclosure | Working | [News report](https://nextcity.org/urbanist-news/a-lifeline-for-preserving-limited-equity-co-ops-in-new-york) |
 
 ### Money
 
@@ -40,12 +48,15 @@
 |---|---|---|---|---|
 | **Community shares**, UK | People buy small stakes in local pubs, shops and energy projects | Over £155 million raised, and 92% of the businesses still trading in 2020 | Working | [Its own figures](https://www.powertochange.org.uk/wp-content/uploads/2020/10/community-shares-report-2020-FINAL-2.pdf) |
 | **Kuscco savings union**, Kenya | Savings co-ops put their money in one shared body | A later audit alleged a Sh13.3 billion theft, with accounts signed in a dead man's name | In trouble | [News report](https://www.businessdailyafrica.com/bd/corporate/companies/how-dead-man-signed-off-kuscco-accounts-in-sh13-3bn-heist-4920348) |
+| **Sangudo Opportunity Development Co-op**, Alberta, Canada | Rural residents pool savings and invest them in local buildings and businesses | Three investments, with returns of 5% to 7% for members, according to a University of Alberta center | Working | [Study or official](https://www.ualberta.ca/en/alberta-centre-sustainable-rural-communities/projects/news/co-op/sangudo-opportunity-development-co-op-the-model-for-co-operative-investment-in-rural-enterprise.html) |
 
 ### Buying together
 
 | Who and where | What they did | What happened | State | Source |
 |---|---|---|---|---|
 | **Walsh County grocers**, North Dakota, US | Three small-town grocers order together through a co-op | Its president says it helped all three survive | Working | [News report](https://news.prairiepublic.org/local-news/2025-08-12/walsh-county-food-distribution-co-op-has-seen-success) |
+| **Konsum Austria**, Austria | 16 consumer co-ops with 717,000 members merged into one national chain in 1978 | Insolvent in 1995. It had 17,208 employees in 1993 | Closed | [Study or official](https://austria-forum.org/af/AEIOU/Konsumgenossenschaften/Konsumgenossenschaften_english?skin=raw) |
+| **Seikatsu Club**, Japan | Households buy food and daily goods together through 33 linked co-ops | About 420,000 member households in 2025. It also invests in nearly 30 renewable energy sites | Working | [Its own figures](https://icaap.coop/wp-content/uploads/2025/09/2025-Japan-Snapshot.pdf) |
 
 ### Land
 
@@ -59,6 +70,9 @@
 |---|---|---|---|---|
 | **Rural electric co-ops**, US | Members own the company that brings their electricity | Serve 42 million people and return over $1.3 billion a year to members | Working | [Its own figures](https://www.electric.coop/electric-cooperative-fact-sheet) |
 | **B4RN**, Rural England | A community society built its own fast fiber network | 15,700 customers by June 2026. It cannot be bought by a commercial company | Working | [News report](https://www.ispreview.co.uk/index.php/2026/06/b4rn-connect-15700-customers-to-rural-10gbps-broadband-network.html) |
+| **Energy co-ops**, Germany | People own local wind, solar and heat projects together | 951 co-ops with 220,000 members, in the 2024 report of their national association | Working | [Its own figures](https://www.dgrv.de/wp-content/uploads/2025/04/geschaeftsbericht-2024.pdf) |
+| **Middelgrunden wind farm**, Copenhagen, Denmark | Thousands of small shares paid for ten turbines at sea | Allowed to run until 2050, but it lost 2.5 million kroner in 2025 and paid owners nothing. Part of the reason is saving up to remove the turbines one day | In trouble | [Its own figures](https://www.middelgrunden.dk/wp-content/uploads/2026/04/Praesentation-fra-IS-moede-2026.pdf) |
+| **Prokon**, Germany | A wind company that was not a co-op collapsed owing small investors €1.44 billion. They voted to turn it into one | The 2015 plan expected them to recover about 59% of their claims. The co-op is still trading | Working | [News report](https://www.test.de/Prokon-Windkraft-Firma-wird-Genossenschaft-4861118-0/) |
 
 ### Work
 
@@ -69,6 +83,7 @@
 | **Worker buyouts**, Italy | A law helps workers buy a firm that is failing or closing | 257 firms, and 9,300 jobs saved or created in about 30 years | Working | [Study or official](https://ica.coop/en/node/11907) |
 | **Recovered factories**, Argentina | Workers reopen closed factories as co-ops | 398 in 2025, down from 430 in 2021. More have closed than opened in the last five years | In trouble | [Study or official](https://www.lacapital.com.ar/economia/la-crisis-golpea-las-empresas-recuperadas-los-trabajadores-n10225493.html) |
 | **Fagor and Mondragon**, Spain | A large worker co-op making home appliances collapsed in 2013 | The firm was lost, but 92% of its worker-members had a new job or early retirement within about three years, helped by sister co-ops | Closed | [Study or official](https://cleo.rutgers.edu/wp-content/uploads/2020/02/Inter-Cooperation-Mechanisms-in-Mondragon-Managing-the-Crisis-of-Fagor-ElectrodomEsticos.pdf) |
+| **SEWA co-op federation**, Gujarat, India | Informal women workers run their own co-ops, including a bank | 300,000 women in 106 co-ops in 2017. The federation itself did not yet cover its own costs | Working | [Its own figures](https://www.ilo.org/resource/article/sewa-cooperative-federation-india-towards-self-reliance) |
 
 ### Care
 
@@ -86,11 +101,14 @@
 
 ## What the cases suggest
 
-- **Buying the building is different from running the shop.** In Minneapolis and Portland, neighbors own the walls and others run the businesses. In Powell, Saranac Lake and Greensboro, residents had to
-  make the shop itself pay, and that was much harder.
+- **Owning the building is not the same as running the shop.** In Powell, Saranac Lake and Greensboro, residents had to make the shop itself pay, and that was very hard. In Minneapolis and Portland, neighbors own the walls and others run the businesses.
+- **But owning the building is not enough.** Villagers in Skelton-on-Ure owned the pub, and their tenants still closed after six months. A tenant's bad year is the owner's problem too.
+- **Repairs can sink a co-op as surely as rent.** Building costs bankrupted Eilhardshof before it could settle in. Parade Park put off repairs for decades and lost 510 homes.
+- **Small lenders can lose everything.** Eilhardshof's supporters got nothing from the sale. In Portland, a bank guarantee protects residents' money, but somebody has to pay for it.
+- **Big and old does not mean safe.** Konsum Austria had 717,000 members when it was formed, and failed 17 years later.
+- **Being allowed to carry on is not the same as earning money.** Copenhagen's wind farm can run until 2050, but paid its owners nothing in 2025.
 - **Love for a place does not replace sales.** Greensboro had 1,300 members and strong support, but far too few shoppers.
-- **Outside help is common.** Most early projects had a cheap loan, a grant or an experienced partner.
-- **Protecting small investors is possible.** In Portland, a bank guarantee covers residents' money. Somebody has to pay for that guarantee.
+- **Outside help is common.** Most early projects had a cheap loan, a grant or an experienced partner. In Milverton, the grant did not come and the plan ended.
 - **One shared pot needs strong checks.** Kenya's Kuscco is the warning.
 
 These are patterns in a hand-picked list, not proof.
@@ -99,5 +117,4 @@ These are patterns in a hand-picked list, not proof.
 
 [Send us one](https://github.com/ideascoops-bit/coop-research/issues/new?template=case.md), above all if it failed. We need a public source, what happened, and the year.
 
-**Places we still want to cover:** Uruguay's mutual-aid housing co-ops, Denmark's shared wind farms, Germany's Mietshäuser Syndikat and energy co-ops, Japan's consumer co-ops, Canada's Sangudo, and more of Africa and
-Latin America. We found leads for several of these, but the figures disagreed or we could not open a good source.
+**Places we still want to cover:** more of Africa (we found studies of coffee co-ops in Rwanda and Ethiopia, but no clear result to quote), Mexico's Tosepan co-ops, Brazil, Eastern Europe, the Middle East, Indigenous-owned businesses, and buildings bought by immigrant communities.

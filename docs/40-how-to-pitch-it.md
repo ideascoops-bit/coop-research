@@ -56,7 +56,7 @@ It will happen. It happened in Minneapolis. The answer is small loans, cash in r
 It is slow, it relies on volunteers, share rules are complicated, and big buyers move faster. The Minneapolis group has not found a third building since 2016. Patient money and shared legal work could help. That is untested.
 
 **"Who has failed?"**
-A co-op grocery in Greensboro closed after just over two years. A community department store in New York never made a profit. Both had to run the shop, not just own the building. [The casebook](39-casebook.md) lists more.
+A co-op grocery in Greensboro closed after just over two years. A community department store in New York never made a profit. Both had to run the shop, not just own the building. Owning is not enough either: villagers in Skelton-on-Ure, England, bought their pub, and it closed after six months with tenants in charge. [The casebook](39-casebook.md) lists more.
 
 **"Will this make neighbors rich?"**
 No. In Minneapolis, a $1,000 share is worth about $1,320 on paper after about eleven years, close to the rise in prices.
