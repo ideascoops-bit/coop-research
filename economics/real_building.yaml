@@ -1,0 +1,35 @@
+# Three real buildings for sale in downtown Winston-Salem, seen 2026-12-27. Format: name: [value, where it comes from]
+# Asking prices are not sale prices. Nobody has inspected these buildings for this project.
+buildings:
+  "409 N. Trade Street":
+    price:      [725000, "asking price, https://www.downtownws.com/properties/409-nw-trade-street/"]
+    shop_feet:  [2160, "half of the 4,320 square feet listed"]
+    upper_feet: [2160, "the other half: one two-bedroom apartment today"]
+    homes:      [1, "listed"]
+    convert:    [false, "already an apartment"]
+  "415 N. Trade Street":
+    price:      [699999, "asking price, https://www.capcenter.com/homes/real-estate/415-n-trade-street-nw-winston-salem-nc-27101"]
+    shop_feet:  [2160, "county records quoted in the listing: two floors of 2,160"]
+    upper_feet: [2160, "same. Slightly less in use, because the front lobby is open to the floor above"]
+    homes:      [2, "assumed after conversion; the listing shows no apartments"]
+    convert:    [true, "assumed"]
+  "705 N. Main Street":
+    price:      [550000, "asking price, https://www.downtownws.com/properties/705-n-main-street/"]
+    shop_feet:  [2822, "assumed; half of 5,644, which is the price divided by the listed 97.45 USD per square foot"]
+    upper_feet: [2822, "assumed; the other half. The listing's 7,440 square feet seems to include some basement"]
+    homes:      [3, "assumed after conversion; the building is empty"]
+    convert:    [true, "assumed"]
+shared:
+  home_rent:    [1332, "USD a month, utilities included, from economics/housing.yaml"]
+  utilities:    [120, "assumed, from economics/housing.yaml"]
+  shop_rent:    [12.71, "USD per square foot a year, from economics/mixed.yaml"]
+  shop_empty:   [0.10, "from economics/mixed.yaml"]
+  home_empty:   [0.07, "from economics/housing.yaml"]
+  landlord:     [0.10, "assumed, from economics/mixed.yaml; share of full shop rent"]
+  home_running: [4750, "USD per home a year, running costs and repairs, from economics/housing.yaml"]
+  tax:          [0.01233, "2026 rate in the Winston-Salem business improvement district, https://www.co.forsyth.nc.us/Tax/taxrates.aspx. Applied to the asking price; the taxable value may differ. Shop tenants pay their share"]
+  repair:       [20, "assumed; USD per square foot for first repairs"]
+  conversion:   [150, "assumed; USD per square foot to turn an upper floor into homes"]
+  loan_rate:    [0.075, "assumed; small buildings do not fit the federal loans in economics/housing.yaml, which are for five or more homes"]
+  loan_years:   [25, "assumed"]
+  loan_part:    [0.75, "assumed; the rest comes from members and funders, who get no return here"]

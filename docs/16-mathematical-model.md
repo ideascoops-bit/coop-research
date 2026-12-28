@@ -219,7 +219,7 @@ change the plan.
 |---|---|---|
 | Worker-owned firms earn more than they lose to extra costs | Accounts from 20 or more existing firms | \(\mathcal{R}<1\) using measured values |
 | Members will invest about $200 a year | Signed pledges in one town | Average pledges fall well short |
-| Cost-rent homes can be bought or built near market rent. [A first example](32-co-op-housing-budget.md) suggests about 30% for older buildings and 120% for new ones | Three real project budgets | Entry premium is above 40% |
+| Cost-rent homes can be bought or built near market rent. [A first example](32-co-op-housing-budget.md) suggests about 30% for older apartment buildings and 120% for new ones; [office conversions](34-three-real-buildings.md) may be near 100% | Three real project budgets | Entry premium is above 40% |
 | Members stay through the dearer first years | Tenancy records from young co-ops | Members leave before about year 4 |
 | The health node can earn a surplus | 12 months of real accounts | Costs exceed dues less commitments |
 | Failure rates match Quebec's | Local co-op registry | Failure is above 9% a year |

@@ -156,6 +156,10 @@ claims:
      claim: "If all the shops stay empty, each home in this example pays at least $240 more a month"}
   - {id: C-91, verdict: conditional, check: paid_off_shops_can_charge_far_less, where: [docs/33-shops-below-homes-above.md, docs/30-keeping-the-neighborhood-bistro.md],
      claim: "Once the loan is repaid, the co-op can cover its shop costs at less than 30% of market shop rent"}
+  - {id: C-92, verdict: conditional, check: real_buildings_lose_money_at_asking_price, where: [docs/34-three-real-buildings.md],
+     claim: "Three small downtown Winston-Salem buildings would lose money each year at their December 2026 asking prices, with an ordinary loan"}
+  - {id: C-93, verdict: conditional, check: conversions_fail_the_40_percent_test, where: [docs/34-three-real-buildings.md, docs/32-co-op-housing-budget.md],
+     claim: "At the reported cost of a High Point office conversion, older buildings also fail the main model's 40% test"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

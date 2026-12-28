@@ -120,6 +120,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 29. **[`docs/31-for-funders.md`](docs/31-for-funders.md)**: What a funder's money could do, tested in good and bad economies.
 30. **[`docs/32-co-op-housing-budget.md`](docs/32-co-op-housing-budget.md)**: Why co-op homes cost more at first, and what would change that.
 31. **[`docs/33-shops-below-homes-above.md`](docs/33-shops-below-homes-above.md)**: Whether shop rent can make the homes above cheaper.
+32. **[`docs/34-three-real-buildings.md`](docs/34-three-real-buildings.md)**: Real asking prices, and a quick test for any building.
 25. **[`docs/claims.yaml`](docs/claims.yaml)**: Each major claim and how well it is established.
 26. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
 

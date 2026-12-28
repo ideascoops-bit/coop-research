@@ -66,6 +66,9 @@ rent. This budget suggests:
 | New, with help | about 60% |
 | New, ordinary loan | about 120% |
 
+**Update:** the older-building figures assume it already has homes in it. A
+[High Point office conversion](34-three-real-buildings.md) is reported at about $231,000 a home. At that cost, older buildings fail the test below too.
+
 The main model lists **more than 40%** as a sign that its housing idea fails. **New buildings in this example fail that
 test. Older ones pass it, but not comfortably.** With 27% instead of 10%, the model's yearly gain for a household in the poorer
 half falls from about $490 to $410.
@@ -99,7 +102,8 @@ one: it has no real building or quote behind it.
   summaries and could not open the articles.
 - **Older building, $150,000 a home:** our assumption. One local building
   [sold for $121,000 a home](https://journalnow.com/news/local/winston-summit-apartment-complex-sold-for-12-1-million/article_88082436-9486-11ee-95d0-bf65d13d0288.html) in 2023.
-- **Property tax, utilities and share returns:** our assumptions.
+- **Property tax, utilities and share returns:** our assumptions. The real 2026 tax rate in Winston-Salem is
+  [1.143%](https://www.co.forsyth.nc.us/Tax/taxrates.aspx), not our 1%, which would add about $20 to $35 a month per home.
 
 **Most useful to check:** a real price and repair estimate for one older building, and one loan quote. Change the numbers in
 [`housing.yaml`](../economics/housing.yaml) and run `python3 economics/housing.py`.

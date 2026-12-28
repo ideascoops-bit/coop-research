@@ -95,5 +95,5 @@ than a lender would accept.**
 - **Left out:** fitting out a restaurant kitchen, which can be expensive, plus letting fees, and any extra fire, noise or
   smell protection for the homes above.
 
-**Most useful to check:** one real older building with shops at street level, its price, repairs and current rents. Change the numbers in
+**Next:** we tried [three real buildings](34-three-real-buildings.md) at their asking prices. **Most useful to check:** real repair costs and current rents for one of them. Change the numbers in
 [`mixed.yaml`](../economics/mixed.yaml) and run `python3 economics/mixed.py`.

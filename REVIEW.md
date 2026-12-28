@@ -38,6 +38,7 @@ Each model is a short Python file. Its inputs are in a separate file with their 
 | What could a funder's money do? | `python3 economics/funder.py` | [`funder.yaml`](economics/funder.yaml) | [31](docs/31-for-funders.md) |
 | Are co-op homes cheaper than renting? | `python3 economics/housing.py` | [`housing.yaml`](economics/housing.yaml) | [32](docs/32-co-op-housing-budget.md) |
 | Can shops make the homes above cheaper? | `python3 economics/mixed.py` | [`mixed.yaml`](economics/mixed.yaml) | [33](docs/33-shops-below-homes-above.md) |
+| Would three real buildings work? | `python3 economics/real_building.py` | [`real_building.yaml`](economics/real_building.yaml) | [34](docs/34-three-real-buildings.md) |
 | Can a worker-owned workshop pay its way? | `python3 kits/workshop/budget.py` | [`budget.yaml`](kits/workshop/budget.yaml) | [Kit](kits/workshop/budget.md) |
 
 First run `pip install -r requirements.txt`. To check everything at once, run `python3 verify.py`.

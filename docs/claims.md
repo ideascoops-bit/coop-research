@@ -19,7 +19,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-02 | Co-ops lower the level of living costs once; they do not lower the lasting rate of inflation | Rerun by `verify.py` | [16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-02) |
 | C-33 | The template bylaws have no dissolution, independent audit, conflict-of-interest or quorum clause | Rerun by `verify.py` | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-33) |
 
-## Conditional (35)
+## Conditional (37)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -58,6 +58,8 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-89 | At Winston-Salem shop rents, shops below co-op homes cut the homes' monthly cost by less than 2% of market rent at first, or raise it | Rerun by `verify.py` | [33-shops-below-homes-above](33-shops-below-homes-above.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-89) |
 | C-90 | If all the shops stay empty, each home in this example pays at least $240 more a month | Rerun by `verify.py` | [33-shops-below-homes-above](33-shops-below-homes-above.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-90) |
 | C-91 | Once the loan is repaid, the co-op can cover its shop costs at less than 30% of market shop rent | Rerun by `verify.py` | [33-shops-below-homes-above](33-shops-below-homes-above.md)<br>[30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-91) |
+| C-92 | Three small downtown Winston-Salem buildings would lose money each year at their December 2026 asking prices, with an ordinary loan | Rerun by `verify.py` | [34-three-real-buildings](34-three-real-buildings.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-92) |
+| C-93 | At the reported cost of a High Point office conversion, older buildings also fail the main model's 40% test | Rerun by `verify.py` | [34-three-real-buildings](34-three-real-buildings.md)<br>[32-co-op-housing-budget](32-co-op-housing-budget.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-93) |
 
 ## Sourced (7)
 

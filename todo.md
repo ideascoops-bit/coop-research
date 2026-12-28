@@ -127,7 +127,9 @@ priority because they affect whether the concept is viable.
       budgets, to settle the 40% test in `docs/16`.
 - [x] Model a building with shops below and homes above (`docs/33`). Result: little help at first,
       a lot once the loan is repaid.
-- [ ] Find one real older building with street-level shops: price, repairs and current rents.
+- [x] Test real older buildings with street-level shops (`docs/34`). Result: three lose money at asking price.
+- [ ] Get current rents and a builder's estimate for one of them, or find a building that already has five or
+      more homes above its shops.
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay
