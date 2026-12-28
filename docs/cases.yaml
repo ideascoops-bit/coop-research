@@ -1,4 +1,4 @@
-# Real cases of people owning things together. Every source was opened and read, not just found in a search.
+# Real cases of people owning things together. Every source was opened and the facts used were checked in it, not just found in a search.
 # state: working, early (open or bought, too soon to judge), struggling (in trouble when we looked), closed. whose: self = the group's own figures; press; study.
 cases:
   - {name: Northeast Investment Cooperative, place: "Minneapolis, US", kind: Shops, state: working, whose: self, what: "Neighbors bought a vacant building and rented it to a brewery and a bakery", result: "Debt-free by 2025 with $187,000 in cash, although its main tenant closed that December", url: "https://www.neic.coop/membership"}

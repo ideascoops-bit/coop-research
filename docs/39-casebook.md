@@ -1,6 +1,6 @@
 # 39. Casebook: People Who Own Things Together
 
-> **Status: A growing list.** We opened and read every source here. A search result alone is not enough to get in.
+> **Status: A growing list.** We opened every source here and checked the passages we use, but did not read every long report in full. A search result alone is not enough to get in.
 
 **Please do not read this as a success rate.** Working projects write reports, and failed ones often leave no trace. We also went looking for good examples. So the closures below matter more than their number suggests.
 
