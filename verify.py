@@ -36,6 +36,7 @@ import funder  # noqa: E402
 import housing  # noqa: E402
 import mixed  # noqa: E402
 import real_building  # noqa: E402
+import tarboro  # noqa: E402
 import scholar_capacity  # noqa: E402
 import budget as workshop  # noqa: E402
 import evidence  # noqa: E402
@@ -59,6 +60,7 @@ FUNDER_DOC = ROOT / "docs" / "31-for-funders.md"
 HOUSING_DOC = ROOT / "docs" / "32-co-op-housing-budget.md"
 MIXED_DOC = ROOT / "docs" / "33-shops-below-homes-above.md"
 REAL_DOC = ROOT / "docs" / "34-three-real-buildings.md"
+TARBORO_DOC = ROOT / "docs" / "35-a-building-that-could-work.md"
 CLAIMS_DOC = ROOT / "docs" / "claims.md"
 REVIEWS = {"holds up", "is wrong", "depends"}
 UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
@@ -167,6 +169,7 @@ def claim_checks(data):
     homes = housing.load()
     both = mixed.load()
     real = real_building.load().values()
+    town = tarboro.load()
     premium = [housing.home(homes, *o)["gap"] / (1 - p["housing_opex"]) for _, *o in housing.OPTIONS]
     seasons = [funder.hard_times(gift, *s) for s in gift["seasons"].values()]
     rents = [premises.restaurant(bistro, rent) for _, rent in premises.options(bistro)]
@@ -220,6 +223,8 @@ def claim_checks(data):
         "paid_off_shops_can_charge_far_less": lambda: all(mixed.shops(both, *o, year=41)["cost_rent"] < 0.3 * both["shop_rent"] * (1 + both["rent_growth"]) ** 40 for _, *o in housing.OPTIONS),
         "real_buildings_lose_money_at_asking_price": lambda: all(real_building.result(b)["yearly"] < 0 for b in real),
         "conversions_fail_the_40_percent_test": lambda: min(real_building.high_point_check()[1]) / (1 - p["housing_opex"]) > 0.40,
+        "tarboro_fails_with_an_ordinary_loan": lambda: tarboro.result(town)["yearly"] < 0,
+        "tarboro_works_with_both_kinds_of_help": lambda: 0 < tarboro.result(town, True, 0.5)["yearly"] < 10_000,
         "french_plan_loses_money": lambda: french_budget.budget(france, "as_written")["left"] < 0,
         "french_survives_rising_costs": lambda: all(r["left_rising"] > 0 for r in french_budget.ten_years(france)),
         "french_right_sized_balances": lambda: french_budget.budget(france, "right_sized")["left"] > 0,
@@ -301,6 +306,7 @@ def main():
     generated(HOUSING_DOC, "housing", housing.results_markdown(housing.load()), args.write)
     generated(MIXED_DOC, "mixed", mixed.results_markdown(mixed.load()), args.write)
     generated(REAL_DOC, "real", real_building.results_markdown(real_building.load()), args.write)
+    generated(TARBORO_DOC, "tarboro", tarboro.results_markdown(tarboro.load()), args.write)
     generated(CLAIMS_DOC, "claims", claims_table(), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
@@ -316,6 +322,7 @@ def main():
               ("funder tests", [sys.executable, "economics/test_funder.py"], ROOT),
               ("shops and homes tests", [sys.executable, "economics/test_mixed.py"], ROOT),
               ("real building tests", [sys.executable, "economics/test_real_building.py"], ROOT),
+              ("Tarboro tests", [sys.executable, "economics/test_tarboro.py"], ROOT),
               ("housing tests", [sys.executable, "economics/test_housing.py"], ROOT),
               ("French budget tests", [sys.executable, "economics/test_french_budget.py"], ROOT),
               ("workshop budget tests", [sys.executable, "kits/workshop/test_budget.py"], ROOT),

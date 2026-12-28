@@ -105,5 +105,7 @@ one: it has no real building or quote behind it.
 - **Property tax, utilities and share returns:** our assumptions. The real 2026 tax rate in Winston-Salem is
   [1.143%](https://www.co.forsyth.nc.us/Tax/taxrates.aspx), not our 1%, which would add about $20 to $35 a month per home.
 
+**A real check:** [one building for sale](35-a-building-that-could-work.md) costs about $118,000 a home, but has higher running costs than we assumed.
+
 **Most useful to check:** a real price and repair estimate for one older building, and one loan quote. Change the numbers in
 [`housing.yaml`](../economics/housing.yaml) and run `python3 economics/housing.py`.

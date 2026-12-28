@@ -128,8 +128,10 @@ priority because they affect whether the concept is viable.
 - [x] Model a building with shops below and homes above (`docs/33`). Result: little help at first,
       a lot once the loan is repaid.
 - [x] Test real older buildings with street-level shops (`docs/34`). Result: three lose money at asking price.
-- [ ] Get current rents and a builder's estimate for one of them, or find a building that already has five or
-      more homes above its shops.
+- [x] Find a building that already has five or more homes above its shops (`docs/35`, Tarboro). It narrowly
+      works with a 0% loan and members sharing the managing.
+- [ ] Get a survey, flood insurance quote and loan quote for a building like the one in `docs/35`.
+- [ ] Recheck running costs in `docs/32` against real buildings. The Tarboro bill is higher than assumed.
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay

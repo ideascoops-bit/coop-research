@@ -69,6 +69,8 @@ Ask a tax adviser first:
 - Is the building officially historic, and is the planned work large enough to count?
 - Can a co-op use the credits if its own members live there, or if it pays little tax?
 
+**A better example:** [a building with 11 homes above shops](35-a-building-that-could-work.md) comes much closer to working.
+
 ## A quick test for any building
 
 1. Add up a year's realistic rent, and take off 7% to 10% for empty space.

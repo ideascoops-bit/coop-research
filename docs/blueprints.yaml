@@ -30,7 +30,7 @@ blueprints:
     next: Securities counsel opinion and a host loan fund in North Carolina
   - id: housing
     name: Cost-rent and limited-equity housing
-    docs: [docs/05-sector-legal-overlays.md, docs/08-cooperative-family-infrastructure.md, docs/32-co-op-housing-budget.md, docs/33-shops-below-homes-above.md, docs/34-three-real-buildings.md]
+    docs: [docs/05-sector-legal-overlays.md, docs/08-cooperative-family-infrastructure.md, docs/32-co-op-housing-budget.md, docs/33-shops-below-homes-above.md, docs/34-three-real-buildings.md, docs/35-a-building-that-could-work.md]
     needs: [charter, ledger, member-capital]
     helps: [childcare, education]
     gates: {design: partial, budget: partial, law: open, data: partial, pilot: open}

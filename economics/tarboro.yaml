@@ -1,0 +1,20 @@
+# The Bridgers Building, Tarboro, North Carolina: 11 homes above shops, for sale. Seen 2026-12-27.
+# Format: name: [value, where it comes from]. "Seller" means papers published at https://bridgersbuilding.com/financial-information
+# Only totals are kept here. No tenant or manager is named.
+price:         [1300000, "asking price, https://bridgersbuilding.com/ and https://www.presnc.org/properties/bridgers-building-church-street-apartments/"]
+homes:         [11, "seller's rent roll, dated 2026-08-10"]
+home_rents:    [10525, "USD a month, all 11 homes, seller's rent roll"]
+shop_rents:    [3750, "USD a month, all shops, seller's rent roll. Includes 1,000 for a shop marked vacant since January 2026"]
+vacant_shop:   [1000, "USD a month, same source"]
+home_feet:     [11534, "square feet, added up from the rent roll"]
+shop_feet:     [6947, "square feet, added up from the rent roll, including the building's office"]
+costs:         [95445, "USD a year, seller's 2026 expense list, before the loan and equipment replacement"]
+management:    [31200, "USD a year, included in costs, same source"]
+reserve:       [6300, "assumed; USD a year for big repairs, 350 for each of 18 spaces. The seller's list has none"]
+home_empty:    [0.07, "from economics/housing.yaml"]
+shop_empty:    [0.10, "from economics/mixed.yaml"]
+loan_part:     [0.75, "assumed, as in economics/real_building.yaml"]
+loan_rate:     [0.075, "assumed, same"]
+loan_years:    [25, "assumed, same"]
+soft_part:     [0.35, "share of the price lent by a funder at 0%, as in economics/housing.py"]
+market_rent:   [1167, "USD a month, two bedrooms with utilities, HUD Fair Market Rent for the Rocky Mount area, fiscal 2027"]

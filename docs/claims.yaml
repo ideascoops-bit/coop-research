@@ -160,6 +160,10 @@ claims:
      claim: "Three small downtown Winston-Salem buildings would lose money each year at their December 2026 asking prices, with an ordinary loan"}
   - {id: C-93, verdict: conditional, check: conversions_fail_the_40_percent_test, where: [docs/34-three-real-buildings.md, docs/32-co-op-housing-budget.md],
      claim: "At the reported cost of a High Point office conversion, older buildings also fail the main model's 40% test"}
+  - {id: C-94, verdict: conditional, check: tarboro_fails_with_an_ordinary_loan, where: [docs/35-a-building-that-could-work.md],
+     claim: "An 11-home building above shops in Tarboro would lose money at its asking price and today's rents, with an ordinary loan"}
+  - {id: C-95, verdict: conditional, check: tarboro_works_with_both_kinds_of_help, where: [docs/35-a-building-that-could-work.md],
+     claim: "The Tarboro building would narrowly pay its way if a funder lent 35% at 0% and members did half the managing"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
