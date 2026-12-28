@@ -144,6 +144,12 @@ claims:
      claim: "A gift that is repaid and lent again buys more than twice as many premises in 30 years as one used once"}
   - {id: C-85, verdict: conditional, check: ownership_helps_in_every_season, where: [docs/31-for-funders.md],
      claim: "After ten years, neighbor ownership with a 0% funder loan leaves an average restaurant better off in all four kinds of economy"}
+  - {id: C-86, verdict: conditional, check: coop_homes_dearer_at_first, where: [docs/32-co-op-housing-budget.md],
+     claim: "At December 2026 loan rates, co-op homes in Winston-Salem would cost more than market rent at first, even with a 35% loan at 0%"}
+  - {id: C-87, verdict: conditional, check: new_homes_fail_the_40_percent_test, where: [docs/32-co-op-housing-budget.md, docs/16-mathematical-model.md],
+     claim: "In this example new co-op buildings fail the main model's 40% test; older ones pass"}
+  - {id: C-88, verdict: conditional, check: paid_off_homes_are_cheaper, where: [docs/32-co-op-housing-budget.md],
+     claim: "Once the loan is repaid, co-op homes cost at least 10% less than market rent"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

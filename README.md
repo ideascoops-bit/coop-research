@@ -60,7 +60,7 @@ For example, the health co-op does not yet earn a surplus at $225 a month. See t
 | **Health Co-op** | Direct Primary Care & Proactive Health | $225/mo per family retainer; 8% allocated to self-insured indemnity escrow. | Eliminates 30% insurance billing bloat; unspent risk capital converts to physician retirement equity. |
 | **Agrarian Commons** | Organic Farming & Regional Food | $180/mo farm share retainer; 18% equipment/cold-storage reserve. | Insulates farmers from commodity market crashes; delivers affordable organic food directly to members. |
 | **Industrial Guild** | Precision Machining & Skilled Trades | $15k/mo shop retainer across 150 worker-owners; 20% CNC tooling reserve. | Provides solo artisans and fabricators with corporate-scale purchasing power while preserving 100% worker autonomy. |
-| **Housing Commons** | Community Land Trusts (CLT) & LEHCs | $650/mo occupancy dues; 30% green energy & structural maintenance reserve. | Permanently removes land from speculative real estate markets, locking in generational housing affordability. |
+| **Housing Commons** | Community Land Trusts (CLT) & LEHCs | $650/mo occupancy dues (an early figure; [our first budget](docs/32-co-op-housing-budget.md) finds about $1,450 or more in North Carolina); 30% green energy & structural maintenance reserve. | Permanently removes land from speculative real estate markets, locking in generational housing affordability. |
 
 ---
 
@@ -118,6 +118,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 27. **[`docs/29-opening-the-clinic.md`](docs/29-opening-the-clinic.md)**: What it costs to open the US clinic, and a smaller, safer start.
 28. **[`docs/30-keeping-the-neighborhood-bistro.md`](docs/30-keeping-the-neighborhood-bistro.md)**: How neighbors could own the premises of local restaurants and shops, and when it helps.
 29. **[`docs/31-for-funders.md`](docs/31-for-funders.md)**: What a funder's money could do, tested in good and bad economies.
+30. **[`docs/32-co-op-housing-budget.md`](docs/32-co-op-housing-budget.md)**: Why co-op homes cost more at first, and what would change that.
 25. **[`docs/claims.yaml`](docs/claims.yaml)**: Each major claim and how well it is established.
 26. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
 

@@ -19,7 +19,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-02 | Co-ops lower the level of living costs once; they do not lower the lasting rate of inflation | Rerun by `verify.py` | [16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-02) |
 | C-33 | The template bylaws have no dissolution, independent audit, conflict-of-interest or quorum clause | Rerun by `verify.py` | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-33) |
 
-## Conditional (29)
+## Conditional (32)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -52,6 +52,9 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-82 | Free rent alone would not carry an average restaurant through a year like 2020 | Rerun by `verify.py` | [30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-82) |
 | C-84 | A gift that is repaid and lent again buys more than twice as many premises in 30 years as one used once | Rerun by `verify.py` | [31-for-funders](31-for-funders.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-84) |
 | C-85 | After ten years, neighbor ownership with a 0% funder loan leaves an average restaurant better off in all four kinds of economy | Rerun by `verify.py` | [31-for-funders](31-for-funders.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-85) |
+| C-86 | At December 2026 loan rates, co-op homes in Winston-Salem would cost more than market rent at first, even with a 35% loan at 0% | Rerun by `verify.py` | [32-co-op-housing-budget](32-co-op-housing-budget.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-86) |
+| C-87 | In this example new co-op buildings fail the main model's 40% test; older ones pass | Rerun by `verify.py` | [32-co-op-housing-budget](32-co-op-housing-budget.md)<br>[16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-87) |
+| C-88 | Once the loan is repaid, co-op homes cost at least 10% less than market rent | Rerun by `verify.py` | [32-co-op-housing-budget](32-co-op-housing-budget.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-88) |
 
 ## Sourced (7)
 

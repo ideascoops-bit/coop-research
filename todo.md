@@ -122,8 +122,10 @@ priority because they affect whether the concept is viable.
 - [ ] Make and check the bistro video from `docs/videos/bistro.md`, then write the next source page.
 - [ ] Get real rent, price and loan figures for one restaurant (`docs/30`), and look for a city
       neighborhood where residents already own a restaurant's premises.
-- [ ] Build the housing budget: North Carolina rules, federal co-op loans (90% of cost, up to 40
-      years) and local building costs of about $258,000 to $304,000 a home are found; still need rents and a dated rate.
+- [x] Build the first housing budget (`docs/32`). Result: dearer than renting at first.
+- [ ] Get a price, repair estimate and loan quote for one older building, then two more real
+      budgets, to settle the 40% test in `docs/16`.
+- [ ] Model a building with shops below and homes above.
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay
