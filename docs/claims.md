@@ -19,7 +19,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-02 | Co-ops lower the level of living costs once; they do not lower the lasting rate of inflation | Rerun by `verify.py` | [16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-02) |
 | C-33 | The template bylaws have no dissolution, independent audit, conflict-of-interest or quorum clause | Rerun by `verify.py` | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-33) |
 
-## Conditional (27)
+## Conditional (29)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -50,6 +50,8 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-80 | Neighbors who buy restaurant premises at today's price cannot charge much less rent at first | Rerun by `verify.py` | [30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-80) |
 | C-81 | Once neighbors have repaid the loan, a restaurant can survive more than twice the fall in customers | Rerun by `verify.py` | [30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-81) |
 | C-82 | Free rent alone would not carry an average restaurant through a year like 2020 | Rerun by `verify.py` | [30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-82) |
+| C-84 | A gift that is repaid and lent again buys more than twice as many premises in 30 years as one used once | Rerun by `verify.py` | [31-for-funders](31-for-funders.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-84) |
+| C-85 | After ten years, neighbor ownership with a 0% funder loan leaves an average restaurant better off in all four kinds of economy | Rerun by `verify.py` | [31-for-funders](31-for-funders.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-85) |
 
 ## Sourced (7)
 

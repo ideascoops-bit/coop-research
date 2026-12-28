@@ -22,8 +22,10 @@ company plus a further stake set at the next funding round. That assumes a compa
 shares can be sold at a large profit. A co-op with one vote per member and locked reserves
 is built to prevent exactly that.
 
-I did not find a statement on whether it accepts co-ops or nonprofits. Ask before
-investing time in an application.
+**There is a nonprofit route.** Y Combinator says it takes
+[two to four nonprofits in each group](https://www.ycombinator.com/nonprofits) and prefers those that cover their running
+costs by charging for something useful. The page is undated, so check before applying. A nonprofit that runs the shared tools
+and research could fit. I found nothing about co-ops.
 
 **What an accelerator would want to see:** a product people use, fast growth and a large
 market. The strongest version is "accounting and governance software for co-ops, tested in
@@ -38,6 +40,11 @@ public". Today the project has a prototype and no customers, so a pilot comes fi
 5. **A path to ownership.** Co-ops can buy the company, or a stake, at an agreed formula.
 
 The [draft pitch](12-coop-accelerator-pitch-thesis.md) follows these terms.
+
+## Philanthropists
+
+The strongest match for owning buildings and shops together is patient, low-cost money that gets repaid and used
+again. The case is in [document 31](31-for-funders.md).
 
 ## Other sources to approach
 

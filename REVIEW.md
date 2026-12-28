@@ -35,6 +35,7 @@ Each model is a short Python file. Its inputs are in a separate file with their 
 | What does it cost to open one? | `python3 economics/us_opening.py` | [`us_opening.yaml`](economics/us_opening.yaml) | [29](docs/29-opening-the-clinic.md) |
 | Does a French clinic's budget balance? | `python3 economics/french_budget.py` | [`french_budget.yaml`](economics/french_budget.yaml) | [13](docs/13-eu-fr-expat-health-coop-model.md) |
 | Can neighbors save a restaurant by owning its premises? | `python3 economics/premises.py` | [`premises.yaml`](economics/premises.yaml) | [30](docs/30-keeping-the-neighborhood-bistro.md) |
+| What could a funder's money do? | `python3 economics/funder.py` | [`funder.yaml`](economics/funder.yaml) | [31](docs/31-for-funders.md) |
 | Can a worker-owned workshop pay its way? | `python3 kits/workshop/budget.py` | [`budget.yaml`](kits/workshop/budget.yaml) | [Kit](kits/workshop/budget.md) |
 
 First run `pip install -r requirements.txt`. To check everything at once, run `python3 verify.py`.

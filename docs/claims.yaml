@@ -140,6 +140,10 @@ claims:
      claim: "Free rent alone would not carry an average restaurant through a year like 2020"}
   - {id: C-83, verdict: sourced, source: "https://cdn.paris.fr/paris/2025/10/30/2025-dae-170-gqiN.pdf (city council paper read 2026-12-27; not an independent evaluation)", where: [docs/30-keeping-the-neighborhood-bistro.md],
      claim: "A Paris city company bought 215 shop premises to keep local shops, and most of the city's money came back"}
+  - {id: C-84, verdict: conditional, check: recycled_gift_goes_further, where: [docs/31-for-funders.md],
+     claim: "A gift that is repaid and lent again buys more than twice as many premises in 30 years as one used once"}
+  - {id: C-85, verdict: conditional, check: ownership_helps_in_every_season, where: [docs/31-for-funders.md],
+     claim: "After ten years, neighbor ownership with a 0% funder loan leaves an average restaurant better off in all four kinds of economy"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

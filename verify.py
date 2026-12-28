@@ -32,6 +32,7 @@ import french_budget  # noqa: E402
 import us_budget  # noqa: E402
 import us_opening  # noqa: E402
 import premises  # noqa: E402
+import funder  # noqa: E402
 import scholar_capacity  # noqa: E402
 import budget as workshop  # noqa: E402
 import evidence  # noqa: E402
@@ -51,6 +52,7 @@ IMPACT_DOC = ROOT / "docs" / "15-scic-regional-economic-impact.md"
 US_DOC = ROOT / "docs" / "27-us-clinic-budget-options.md"
 OPENING_DOC = ROOT / "docs" / "29-opening-the-clinic.md"
 PREMISES_DOC = ROOT / "docs" / "30-keeping-the-neighborhood-bistro.md"
+FUNDER_DOC = ROOT / "docs" / "31-for-funders.md"
 CLAIMS_DOC = ROOT / "docs" / "claims.md"
 REVIEWS = {"holds up", "is wrong", "depends"}
 UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
@@ -155,6 +157,8 @@ def claim_checks(data):
     us = us_budget.load()
     opening = us_opening.load()
     bistro = premises.load()
+    gift = funder.load()
+    seasons = [funder.hard_times(gift, *s) for s in gift["seasons"].values()]
     rents = [premises.restaurant(bistro, rent) for _, rent in premises.options(bistro)]
     opened = [us_opening.summary(us_opening.run(opening, **o)) for _, o in us_opening.PLANS]
     sizes = us_opening.by_size(opening)
@@ -196,6 +200,8 @@ def claim_checks(data):
         "premises_no_saving_at_first": lambda: premises.owners(bistro)["saving"] < 0.05,
         "premises_paid_off_doubles_safety": lambda: rents[2]["fall_survived"] > 2 * rents[0]["fall_survived"],
         "premises_not_enough_alone": lambda: rents[3]["fall_survived"] < bistro["shock"],
+        "recycled_gift_goes_further": lambda: funder.places(gift)["places"] > 2 * funder.places(gift, False)["places"],
+        "ownership_helps_in_every_season": lambda: all(own > private for private, own in seasons),
         "french_plan_loses_money": lambda: french_budget.budget(france, "as_written")["left"] < 0,
         "french_survives_rising_costs": lambda: all(r["left_rising"] > 0 for r in french_budget.ten_years(france)),
         "french_right_sized_balances": lambda: french_budget.budget(france, "right_sized")["left"] > 0,
@@ -273,6 +279,7 @@ def main():
     generated(US_DOC, "usbudget", us_budget.results_markdown(us_budget.load()), args.write)
     generated(OPENING_DOC, "opening", us_opening.results_markdown(us_opening.load()), args.write)
     generated(PREMISES_DOC, "premises", premises.results_markdown(premises.load()), args.write)
+    generated(FUNDER_DOC, "funder", funder.results_markdown(funder.load()), args.write)
     generated(CLAIMS_DOC, "claims", claims_table(), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
@@ -285,6 +292,7 @@ def main():
               ("US budget tests", [sys.executable, "economics/test_us_budget.py"], ROOT),
               ("US opening tests", [sys.executable, "economics/test_us_opening.py"], ROOT),
               ("premises tests", [sys.executable, "economics/test_premises.py"], ROOT),
+              ("funder tests", [sys.executable, "economics/test_funder.py"], ROOT),
               ("French budget tests", [sys.executable, "economics/test_french_budget.py"], ROOT),
               ("workshop budget tests", [sys.executable, "kits/workshop/test_budget.py"], ROOT),
               ("evidence rule tests", [sys.executable, "tools/test_evidence.py"], ROOT)]

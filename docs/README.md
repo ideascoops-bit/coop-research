@@ -85,6 +85,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 26. **[`docs/28-healthy-places-informed-members.md`](28-healthy-places-informed-members.md)**: How surroundings shape health, and how members can help run a clinic.
 27. **[`docs/29-opening-the-clinic.md`](29-opening-the-clinic.md)**: What it costs to open the US clinic, and a smaller, safer start.
 28. **[`docs/30-keeping-the-neighborhood-bistro.md`](30-keeping-the-neighborhood-bistro.md)**: How neighbors could own the premises of local restaurants and shops, and when it helps.
+29. **[`docs/31-for-funders.md`](31-for-funders.md)**: What a funder's money could do, tested in good and bad economies.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution

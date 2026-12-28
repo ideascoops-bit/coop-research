@@ -1,5 +1,7 @@
 # 26. Checklist Before Publishing Our Video and Audio
 
+Making a new video? Start from a [checked source page](videos/README.md).
+
 | File in `docs/assets/` | Length | Suggested use |
 |---|---:|---|
 | `The_Third_Way.mp4` | 8 min 30 s | Main introduction, once corrected |

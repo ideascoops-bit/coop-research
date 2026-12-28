@@ -20,6 +20,7 @@ and tell us what holds up and what does not.
 | Share an idea | [Ideas we are exploring, and what we learned](IDEAS.md) |
 | Save a local restaurant or shop | [Neighbors own the walls](docs/30-keeping-the-neighborhood-bistro.md) |
 | Start something | [Kit: a worker-owned workshop](kits/workshop/README.md) (first draft) |
+| Fund something that lasts | [What your money could do](docs/31-for-funders.md) |
 | Check our work, or prove us wrong | [How to review a claim or a model](REVIEW.md) |
 | Help | [Pick an open question](docs/22-open-verification.md) |
 
@@ -116,6 +117,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 26. **[`docs/28-healthy-places-informed-members.md`](docs/28-healthy-places-informed-members.md)**: How surroundings shape health, and how members can help run a clinic.
 27. **[`docs/29-opening-the-clinic.md`](docs/29-opening-the-clinic.md)**: What it costs to open the US clinic, and a smaller, safer start.
 28. **[`docs/30-keeping-the-neighborhood-bistro.md`](docs/30-keeping-the-neighborhood-bistro.md)**: How neighbors could own the premises of local restaurants and shops, and when it helps.
+29. **[`docs/31-for-funders.md`](docs/31-for-funders.md)**: What a funder's money could do, tested in good and bad economies.
 25. **[`docs/claims.yaml`](docs/claims.yaml)**: Each major claim and how well it is established.
 26. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
 
