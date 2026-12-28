@@ -142,6 +142,8 @@ priority because they affect whether the concept is viable.
 - [ ] Keep growing the casebook (`docs/cases.yaml`): more countries, and more failures. Leads are listed in `docs/39-casebook.md`.
 - [x] Redesign the website around a true story, with a building calculator, the casebook and a pitch page. (`site/`)
 - [x] Turn the failures into a checklist to use before buying. (`docs/41`, `site/checklist.html`)
+- [x] Show the whole system, not one building: co-ops that feed each other. (`docs/42`, `site/index.html`)
+- [ ] Find real examples for the links still marked "our idea" in `docs/ecosystem.yaml`.
 - [ ] Have a real group try the checklist and tell us what is missing.
 - [ ] Ask the Minneapolis co-op to check our page about it.
 - [ ] Recheck early and struggling cases each year.

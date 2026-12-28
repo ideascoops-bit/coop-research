@@ -18,6 +18,7 @@ and tell us what holds up and what does not.
 | Know if it could work | [The mathematical model](docs/16-mathematical-model.md) |
 | Learn from history | [Historical evidence](docs/19-historical-evidence.md) |
 | Share an idea | [Ideas we are exploring, and what we learned](IDEAS.md) |
+| See the whole idea | [A town like a food forest](docs/42-a-town-like-a-food-forest.md) |
 | Meet people who have done it | [Neighbors in Minneapolis](docs/38-neighbors-who-did-it.md), and [the casebook](docs/39-casebook.md) |
 | Check a plan before you buy | [What usually goes wrong](docs/41-what-usually-goes-wrong.md) |
 | Pitch it to a funder | [How to pitch it](docs/40-how-to-pitch-it.md) |

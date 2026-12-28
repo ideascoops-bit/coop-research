@@ -96,6 +96,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 37. **[`docs/39-casebook.md`](39-casebook.md)**: Real cases from around the world, including failures.
 38. **[`docs/40-how-to-pitch-it.md`](40-how-to-pitch-it.md)**: A two-minute pitch, hard questions and honest answers.
 39. **[`docs/41-what-usually-goes-wrong.md`](41-what-usually-goes-wrong.md)**: Ten checks before buying, each from a real failure or close call.
+40. **[`docs/42-a-town-like-a-food-forest.md`](42-a-town-like-a-food-forest.md)**: The whole idea: how co-ops could feed each other like plants in a forest.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution

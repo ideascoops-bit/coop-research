@@ -11,6 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 sys.path.insert(0, str(ROOT / "economics"))
+sys.path.insert(0, str(ROOT / "tools"))
+import ecosystem  # noqa: E402
 import funder  # noqa: E402
 import neic  # noqa: E402
 import tarboro  # noqa: E402
@@ -36,13 +38,23 @@ class SiteTest(unittest.TestCase):
     def test_figures_in_the_text_match_the_data(self):
         d = neic.load()
         f = neic.facts(d)
-        for page in (PAGES["index.html"], PAGES["pitch.html"]):
+        for page in (PAGES["index.html"], PAGES["street.html"], PAGES["pitch.html"]):
             self.assertIn(f"${round(d['cash_2025'], -3):,}", page)
             self.assertIn(f"${f['cost']:,}", page)
-        self.assertIn(f"${round(f['share_value'], -1):,.0f}", PAGES["index.html"])
+        self.assertIn(f"${round(f['share_value'], -1):,.0f}", PAGES["street.html"])
         self.assertIn(f"{len(d['income']) - len(f['losses'])} of {len(d['income'])}", PAGES["pitch.html"])
         text = funder.results_markdown(funder.load())
         self.assertTrue(re.search(r"Used once.*\| 14 \|", text) and re.search(r"lent again \| 32 \|", text) and re.search(r"higher \| 24 \|", text))
+
+    def test_the_valley_matches_its_data(self):
+        town = ecosystem.load()
+        art = (SITE / "town.js").read_text(encoding="utf-8")
+        for n in town["nodes"]:
+            self.assertEqual(len(re.findall(rf"\b{n['id']}: \[", art)), 2, f"{n['id']} needs a place in both layouts")
+            self.assertRegex(art, rf"\n  {n['id']}: \(\) =>")
+        words = {10: "Ten", 17: "seventeen"}
+        ideas = sum(not l["seen"] for l in town["links"])
+        self.assertIn(f"{words[ideas]} of the {words[len(town['links'])]} links", PAGES["index.html"])
 
     @unittest.skipUnless(shutil.which("node"), "needs Node.js")
     def test_calculator_agrees_with_the_building_model(self):

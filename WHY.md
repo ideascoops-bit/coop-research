@@ -51,7 +51,7 @@ start further ahead, with open blueprints that anyone can use, question and impr
 - **Food and childcare** organised by the people who rely on them
 - **A shared fund** that helps the next group begin
 
-Each one can stand alone. Connected well, they can protect each other.
+Each one can stand alone. Connected well, they can protect each other, [like plants in a food forest](docs/42-a-town-like-a-food-forest.md).
 
 ## Small amounts, many people
 

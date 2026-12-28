@@ -182,6 +182,10 @@ claims:
      claim: "Neighbors do better owning a building than running the shop inside it"}
   - {id: C-104, verdict: untested, where: [docs/41-what-usually-goes-wrong.md],
      claim: "Groups that use the ten-question checklist before buying fail less often"}
+  - {id: C-105, verdict: sourced, source: "https://rightlivelihood.org/2022-announcement/l3/ (read 2026-12-27; the prize-giver's account, not an audit)", where: [docs/42-a-town-like-a-food-forest.md],
+     claim: "Cecosesola, a Venezuelan co-op network, links food markets, savings, funerals and a hospital for more than 100,000 families"}
+  - {id: C-106, verdict: untested, where: [docs/42-a-town-like-a-food-forest.md],
+     claim: "Several kinds of co-op linked in one town do more for its people than the same co-ops working alone"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

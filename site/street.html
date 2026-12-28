@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One empty building</title>
+<meta name="description" content="How neighbors in Minneapolis bought an empty building, and a calculator to test one near you.">
+<meta property="og:title" content="One empty building">
+<meta property="og:description" content="How neighbors in Minneapolis bought an empty building, and a calculator to test one near you.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23ffc83d'/><path d='M3 7h10v7H3z' fill='%23cc4630'/><path d='M2 4h12l1 3H1z' fill='%230b7672'/><path d='M6.5 9h3v5h-3z' fill='%233a1746'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="in"><a class="home" href="./">Open Guild</a>
+<nav aria-label="Main"><a href="./">The living town</a><a href="street.html" aria-current="page">One street</a><a href="cases.html">Real cases</a><a href="checklist.html">Checklist</a><a href="pitch.html">The pitch</a></nav></div></header>
+<main>
+<div class="sky">
+<div class="band" style="padding-bottom:0"><div class="in">
+<h1>One empty building</h1>
+<p class="lead">In 2011, some neighbors in Minneapolis got tired of walking past an empty building. So they bought it. Move through the years and see what happened.</p>
+</div></div>
+<svg class="scene" id="scene" viewBox="0 0 1200 430" role="img" aria-label="An illustrated main street that changes with the year you choose"></svg>
+</div>
+<div class="time"><div class="in">
+<div><label for="year">Year</label><output id="yo" for="year">2014</output>
+<input type="range" id="year" min="0" max="9" value="3" step="1">
+<div class="row"><button id="play" type="button">Play the story</button></div></div>
+<p id="say" aria-live="polite"></p>
+</div></div>
+
+<section class="band" id="how"><div class="in">
+<h2>Rent often leaves town. It could stay.</h2>
+<p class="lead">When a good shop is struggling, the rent can be the last straw, and nobody nearby has a say in it. Owning the building changes who decides.</p>
+<div class="grid three">
+<div><span class="big">1. Join</span><p>Many neighbors each put in a small amount. Everyone gets one vote, however much they put in.</p></div>
+<div><span class="big">2. Buy</span><p>Patient lenders cover the rest. The rent pays them back, as it would with a mortgage.</p></div>
+<div><span class="big">3. Keep</span><p>When the loan is gone, the street has a building that can survive bad years.</p></div>
+</div>
+</div></section>
+
+<section class="band tint"><div class="in">
+<h2>The first building cost $460,000. Neighbors paid most of it.</h2>
+<div class="bar" id="bar" role="img" aria-label="Neighbors and the co-op 271,000 dollars, local bank 95,000, city loan 75,000, neighborhood group 19,000"></div>
+<div class="key" id="key"></div>
+<div class="grid three">
+<div><span class="big">25+ jobs</span><p>came with three local businesses when the doors opened in 2014.</p></div>
+<div><span class="big">$187,000</span><p>was in the bank at the end of 2025, with no debt, just after the main tenant closed.</p></div>
+<div><span class="big">$1,320</span><p>is what a $1,000 share is worth on paper, on average. Prices rose about as much. It saved a street, but made nobody rich.</p></div>
+</div>
+<p class="note">From the co-op's own unaudited reports. <a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/38-neighbors-who-did-it.md">Read the whole story, with sources</a>.</p>
+</div></section>
+
+<section class="band" id="try"><div class="in">
+<h2>Try it on a building near you</h2>
+<p class="lead">It starts close to the Minneapolis building in 2015, but with today's higher interest. Lower the neighbors' share and watch what happens.</p>
+<div class="grid two">
+<form id="form" onsubmit="return false">
+<label for="price">Price plus repairs ($)</label><input type="number" id="price" min="0" step="1000" value="460000">
+<div class="grid two" style="gap:1rem;margin:1rem 0">
+<div><label for="rent">Rent in a full year ($)</label><input type="number" id="rent" min="0" step="500" value="62000"></div>
+<div><label for="costs">Running costs a year ($)</label><input type="number" id="costs" min="0" step="500" value="27500"></div></div>
+<label for="own">Neighbors put in <output id="owno" for="own"></output></label><input type="range" id="own" min="0" max="100" value="59">
+<label for="soft">A funder lends at 0% <output id="softo" for="soft"></output></label><input type="range" id="soft" min="0" max="100" value="0">
+</form>
+<div class="answer" id="answer" aria-live="polite"></div>
+</div>
+<p class="note">A first check only. It takes 10% off the rent for empty months, and assumes 25-year loans at 7.5%. Put big repairs, insurance and property tax in the costs. <a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/34-three-real-buildings.md#a-quick-test-for-any-building">See how the test works</a>. Real buildings often fail it. <a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/34-three-real-buildings.md">Three of ours did</a>.</p>
+</div></section>
+
+<section class="band tint"><div class="in">
+<h2>One plot in a bigger garden</h2>
+<p class="lead">This street did one thing well. Imagine it linked to homes, a clinic, growers and a workshop that help each other.</p>
+<div class="row"><a class="go" href="./">See the living town</a><a href="checklist.html">Check your own plan first</a></div>
+</div></section>
+</main>
+<footer><div class="in">
+<p>A research project. Not legal, tax or financial advice, and not an offer to invest. We are not raising or accepting money.</p>
+<p>The street is an illustration, not a picture of the real buildings. The Minneapolis co-op has not reviewed this page.</p>
+<p><a href="https://github.com/ideascoops-bit/coop-research/blob/main/WHY.md">Why we are building this</a> · <a href="https://github.com/ideascoops-bit/coop-research">Everything on GitHub</a> · <a href="https://github.com/ideascoops-bit/coop-research/blob/main/LICENSE.md">Free to use under open licences</a></p>
+</div></footer>
+<script src="story-data.js"></script><script src="common.js"></script><script src="calc.js"></script><script src="street.js"></script>
+</body>
+</html>

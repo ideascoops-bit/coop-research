@@ -3,88 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Open Guild: what could your town own?</title>
-<meta name="description" content="Neighbors can own the buildings on their own main street. See how one group did it, try the sums on a building near you, and use the free plans.">
-<meta property="og:title" content="What could your town own?">
-<meta property="og:description" content="True stories, free plans and honest sums for people who want to own the places they love.">
+<title>Open Guild: what could your town grow?</title>
+<meta name="description" content="Co-ops can feed each other like plants in a food forest. Grow a town, follow the money, and see who is already doing it.">
+<meta property="og:title" content="What could your town grow?">
+<meta property="og:description" content="Homes, food, care, work and power that belong to the people who use them, and help each other.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23ffc83d'/><path d='M3 7h10v7H3z' fill='%23cc4630'/><path d='M2 4h12l1 3H1z' fill='%230b7672'/><path d='M6.5 9h3v5h-3z' fill='%233a1746'/></svg>">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="in"><a class="home" href="./">Open Guild</a>
-<nav aria-label="Main"><a href="#how">How it works</a><a href="#try">Try a building</a><a href="#cases">Real cases</a><a href="pitch.html">The pitch</a><a href="checklist.html">Checklist</a><a href="#help">Help</a></nav></div></header>
+<nav aria-label="Main"><a href="./" aria-current="page">The living town</a><a href="street.html">One street</a><a href="cases.html">Real cases</a><a href="checklist.html">Checklist</a><a href="pitch.html">The pitch</a></nav></div></header>
 <main>
 <div class="sky">
 <div class="band" style="padding-bottom:0"><div class="in">
-<h1>What could your town own?</h1>
-<p class="lead">In 2011, some neighbors in Minneapolis got tired of walking past an empty building. So they bought it. Move through the years and see what happened.</p>
+<h1>What could your town grow?</h1>
+<p class="lead">In a food forest, every plant helps another. Co-ops can do the same for people. Add some to the valley, and see what they give each other.</p>
 </div></div>
-<svg class="scene" id="scene" viewBox="0 0 1200 430" role="img" aria-label="An illustrated main street that changes with the year you choose"></svg>
+<svg class="town" id="town" viewBox="0 0 1200 660" role="img" aria-label="A valley"></svg>
 </div>
-<div class="time"><div class="in">
-<div><label for="year">Year</label><output id="yo" for="year">2014</output>
-<input type="range" id="year" min="0" max="9" value="3" step="1">
-<div class="row"><button id="play" type="button">Play the story</button></div></div>
-<p id="say" aria-live="polite"></p>
-</div></div>
+<section class="grower"><div class="in">
+<div>
+<h2 class="small">Plant something</h2>
+<div class="chips" id="chips"></div>
+<div class="row"><button id="grow" type="button">Let it all grow</button><button id="clear" type="button" class="quiet">Start from bare ground</button></div>
+<p id="tally" aria-live="polite"></p><p id="pondline"></p>
+</div>
+<div class="found"><h2 class="small" id="who"></h2><p id="what"></p><ul id="gives"></ul><a id="plan" href="#">Read what we have so far</a></div>
+</div></section>
 
-<section class="band" id="how"><div class="in">
-<h2>Rent often leaves town. It could stay.</h2>
-<p class="lead">When a good shop is struggling, the rent can be the last straw, and nobody nearby has a say in it. Owning the building changes who decides.</p>
+<section class="band" id="milieu"><div class="in">
+<h2>Everything around you shapes how you live</h2>
+<p class="lead">Your street, your work, your food, your neighbors, who you can call at night. The writer Ivan Illich used the word <i>milieu</i> for it. He warned that people can become "mere consumers" of a world that others design for them.</p>
 <div class="grid three">
-<div><span class="big">1. Join</span><p>Many neighbors each put in a small amount. Everyone gets one vote, however much they put in.</p></div>
-<div><span class="big">2. Buy</span><p>Patient lenders cover the rest. The rent pays them back, as it would with a mortgage.</p></div>
-<div><span class="big">3. Keep</span><p>When the loan is gone, the street has a building that can survive bad years.</p></div>
+<div><span class="big">Homes</span><p>A nurse sees that a bedroom is damp. The tenants own the building, so it gets fixed.</p></div>
+<div><span class="big">Work</span><p>The people who make things decide what to make, and teach the next ones how.</p></div>
+<div><span class="big">Company</span><p>You know who grew your dinner. They know when you have not been seen for a while.</p></div>
 </div>
+<p class="note">These are scenes we imagine, not reports. Nobody has to defeat the market or the government first. This grows beside them, under the same laws. <a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/42-a-town-like-a-food-forest.md">Read the whole idea</a>.</p>
 </div></section>
 
-<section class="band tint"><div class="in">
-<h2>The first building cost $460,000. Neighbors paid most of it.</h2>
-<div class="bar" id="bar" role="img" aria-label="Neighbors and the co-op 271,000 dollars, local bank 95,000, city loan 75,000, neighborhood group 19,000"></div>
-<div class="key" id="key"></div>
+<section class="band tint" id="flow"><div class="in">
+<h2>Rain runs off bare ground. So does money.</h2>
+<p class="lead">People who restore dry land slow the water, spread it and let it sink in. Follow $100 through a town. Each time it changes hands, some leaves and some is spent nearby again.</p>
+<div style="max-width:36rem;margin-top:1.5rem"><label for="keep">Spent nearby again <output id="keepo" for="keep"></output></label><input type="range" id="keep" min="0" max="80" value="30" step="5"></div>
+<div class="falls" id="falls"></div>
+<p class="lead" id="sum" aria-live="polite"></p>
+<p class="note">Simple arithmetic, not a forecast. We do not know the figure for your town, or how far co-ops would raise it.</p>
+</div></section>
+
+<section class="band" id="networks"><div class="in">
+<h2>Whole networks like this exist</h2>
+<div class="tales">
+<article><h3>They sold vegetables from the buses</h3><small>Cecosesola, Venezuela</small><p>A co-op ran the city's buses until the local government seized its property and most of the fleet was destroyed. It used the buses to sell food instead. Today its network serves more than 100,000 families with markets, savings, funerals and its own hospital. <a href="https://rightlivelihood.org/2022-announcement/l3/">From its prize citation</a></p></article>
+<article><h3>When one fell, the others caught its people</h3><small>Mondragon, Spain</small><p>These worker-owned firms started their own bank and share part of their profits. When a big one collapsed in 2013, more than half of its worker-members moved to sister co-ops. <a href="https://cleo.rutgers.edu/wp-content/uploads/2020/02/Inter-Cooperation-Mechanisms-in-Mondragon-Managing-the-Crisis-of-Fagor-ElectrodomEsticos.pdf">Study</a></p></article>
+<article><h3>A region full of them</h3><small>Emilia-Romagna, Italy</small><p>3,486 co-ops employ about 230,000 people. Each one pays a small part of its profit to help new co-ops begin, because Italian law requires it. <a href="https://en.ilsole24ore.com/art/emilia-romagna-cooperation-boosts-revenue-and-growth-by-44-per-cent-AJgNTfBC">News report</a></p></article>
+</div>
+<div class="row"><a class="go" href="cases.html">See all our real cases</a></div>
+</div></section>
+
+<section class="band plum" id="films"><div class="in">
+<h2>Three films that made us want to start</h2>
+<div class="grid three films">
+<div><svg id="f1" viewBox="-145 -168 290 204" aria-hidden="true"></svg><h3><a href="https://youtu.be/cPl9qEf0Pc8">Inside Thailand's 100% self-sufficient farms</a></h3><p>Andrew Millison visits families and schools turning worn-out land into ponds, rice, fruit and forest. <b>The lesson:</b> design the whole place, and the parts help each other.</p></div>
+<div><svg id="f2" viewBox="-145 -168 290 204" aria-hidden="true"></svg><h3><a href="https://youtu.be/6_gevWXgASo">We found a new way to recycle</a></h3><p>Precious Plastic gave away every drawing, and workshops opened around the world. <b>The lesson:</b> share the plans, and find a way to pay the people who keep them alive.</p></div>
+<div><svg id="f3" viewBox="-145 -168 290 204" aria-hidden="true"></svg><h3><a href="https://youtu.be/pofsHXUo2DQ">The shipping container factory that makes houses</a></h3><p>Cuby builds small factories that travel in containers and make house parts for beginners. <b>The question:</b> could a town own one?</p></div>
+</div>
+<p class="note">None of them is connected with us. Cuby is a private company, not a co-op.</p>
+</div></section>
+
+<section class="band" id="fire"><div class="in">
+<h2>A forest can also catch fire</h2>
 <div class="grid three">
-<div><span class="big">25+ jobs</span><p>came with three local businesses when the doors opened in 2014.</p></div>
-<div><span class="big">$187,000</span><p>was in the bank at the end of 2025, with no debt, just after the main tenant closed.</p></div>
-<div><span class="big">$1,320</span><p>is what a $1,000 share is worth on paper, on average. Prices rose about as much. It saved a street, but made nobody rich.</p></div>
+<div><h3>Links carry trouble too</h3><p>In our model, co-ops that only trade with each other do worse, because one failure hurts the rest. A shared reserve turns that around.</p></div>
+<div><h3>The pond needs guarding</h3><p>In Kenya, a shared savings body lost billions of shillings, and an audit alleged theft. One big pot needs many eyes.</p></div>
+<div><h3>Big is not the goal</h3><p>Austria merged 16 co-ops into one chain with 717,000 members. It failed 17 years later. We would rather link many small ones.</p></div>
 </div>
-<p class="note">From the co-op's own unaudited reports. <a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/38-neighbors-who-did-it.md">Read the whole story, with sources</a>.</p>
+<p class="note"><a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/17-blueprint-library.md">See the model</a>, or <a href="checklist.html">what usually goes wrong</a>.</p>
 </div></section>
 
-<section class="band" id="try"><div class="in">
-<h2>Try it on a building near you</h2>
-<p class="lead">It starts close to the Minneapolis building in 2015, but with today's higher interest. Lower the neighbors' share and watch what happens.</p>
-<div class="grid two">
-<form id="form" onsubmit="return false">
-<label for="price">Price plus repairs ($)</label><input type="number" id="price" min="0" step="1000" value="460000">
-<div class="grid two" style="gap:1rem;margin:1rem 0">
-<div><label for="rent">Rent in a full year ($)</label><input type="number" id="rent" min="0" step="500" value="62000"></div>
-<div><label for="costs">Running costs a year ($)</label><input type="number" id="costs" min="0" step="500" value="27500"></div></div>
-<label for="own">Neighbors put in <output id="owno" for="own"></output></label><input type="range" id="own" min="0" max="100" value="59">
-<label for="soft">A funder lends at 0% <output id="softo" for="soft"></output></label><input type="range" id="soft" min="0" max="100" value="0">
-</form>
-<div class="answer" id="answer" aria-live="polite"></div>
-</div>
-<p class="note">A first check only. It takes 10% off the rent for empty months, and assumes 25-year loans at 7.5%. Put big repairs, insurance and property tax in the costs. <a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/34-three-real-buildings.md#a-quick-test-for-any-building">See how the test works</a>. Real buildings often fail it. <a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/34-three-real-buildings.md">Three of ours did</a>.</p>
+<section class="band sky" id="seed"><div class="in">
+<h2>Every forest starts with one plant</h2>
+<p class="lead">In Minneapolis, 39 neighbors began with one empty building. It cost $460,000 to buy and restore. By 2025 the co-op had $187,000 in the bank and no debt.</p>
+<div class="row"><a class="go" href="street.html">Walk down their street</a><a href="street.html#try">Try a building near you</a></div>
 </div></section>
 
-<section class="band" id="cases" style="padding-top:0"><div class="in">
-<h2>People are already doing this</h2>
-<p class="lead" id="count"></p>
-<div class="grid two" style="gap:1rem;margin:1.5rem 0;max-width:36rem">
-<div><label for="kind">What they own</label><select id="kind"><option value="">Everything</option></select></div>
-<div><label for="state">How it went</label><select id="state"><option value="">Any result</option></select></div></div>
-<div id="list"></div>
-<div class="row"><button id="more" type="button">Show all</button><a href="https://github.com/ideascoops-bit/coop-research/issues/new?template=case.md">Add a case</a></div>
-<p class="note">This is not a success rate. Failed projects are harder to find, and we went looking for good examples. <a href="checklist.html">See what usually goes wrong</a>, and check your own plan.</p>
-</div></section>
-
-<section class="band plum"><div class="in">
-<h2>Could you say this to a room full of investors?</h2>
-<p class="lead">"We help neighbors buy the buildings on their own main street, so good local businesses can stay." We wrote the two-minute version, the hard questions and the honest answers.</p>
-<div class="row"><a class="go alt" href="pitch.html">See the pitch</a><a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/40-how-to-pitch-it.md">Learn to give it yourself</a></div>
-</div></section>
-
-<section class="band" id="town"><div class="in">
+<section class="band" id="region"><div class="in">
 <h2>What if a whole region did it?</h2>
 <p class="lead">Homes and workplaces too, over 30 years. Choose what each household invests.</p>
 <div class="grid two">
@@ -101,7 +104,8 @@
 <h2>What we do not know yet</h2>
 <ul>
 <li>Nobody has used our own plans to buy or open anything yet.</li>
-<li>One Minneapolis success does not prove it would work in your town.</li>
+<li>Nobody we know of has linked all nine kinds of co-op in one town.</li>
+<li>Ten of the seventeen links in the valley are only ideas so far.</li>
 <li>Most buildings we tested lose money with an ordinary loan.</li>
 <li>In our model, the wealth gap narrows only a little, even after 30 years.</li>
 <li>Our health co-op design does not yet cover its costs.</li>
@@ -111,6 +115,7 @@
 
 <section class="band" id="help"><div class="in">
 <h2>There is a place for you</h2>
+<p class="lead">People can do amazing things when they are part of something bigger than themselves. Pick a way in.</p>
 <ul class="steps">
 <li><b>You love a local place</b><span>Read <a href="https://github.com/ideascoops-bit/coop-research/blob/main/docs/30-keeping-the-neighborhood-bistro.md">how neighbors could save a bistro</a>, then find out who owns the walls.</span></li>
 <li><b>You run or live in a co-op</b><span>Try the <a href="https://github.com/ideascoops-bit/coop-research/blob/main/kits/buying-together/README.md">kit for buying together</a>, and tell us what worked.</span></li>
@@ -123,9 +128,9 @@
 </main>
 <footer><div class="in">
 <p>A research project. Not legal, tax or financial advice, and not an offer to invest. We are not raising or accepting money.</p>
-<p>The street is an illustration, not a picture of the real buildings. The Minneapolis co-op has not reviewed this page.</p>
+<p>The valley is an illustration. None of the groups named here has reviewed this page.</p>
 <p><a href="https://github.com/ideascoops-bit/coop-research/blob/main/WHY.md">Why we are building this</a> · <a href="https://github.com/ideascoops-bit/coop-research">Everything on GitHub</a> · <a href="https://github.com/ideascoops-bit/coop-research/blob/main/LICENSE.md">Free to use under open licences</a></p>
 </div></footer>
-<script src="model-data.js"></script><script src="story-data.js"></script><script src="calc.js"></script><script src="page.js"></script>
+<script src="model-data.js"></script><script src="town-data.js"></script><script src="common.js"></script><script src="town.js"></script>
 </body>
 </html>

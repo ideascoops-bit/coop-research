@@ -46,11 +46,14 @@ import scholar_capacity  # noqa: E402
 import budget as workshop  # noqa: E402
 import evidence  # noqa: E402
 import cases  # noqa: E402
+import ecosystem  # noqa: E402
 import checklist  # noqa: E402
 import site_data  # noqa: E402
 
 TRAJECTORIES = ROOT / "economics" / "regional" / "trajectories.csv"
 MODEL_DOC = ROOT / "docs" / "16-mathematical-model.md"
+TOWN_DATA = ROOT / "site" / "town-data.js"
+TOWN_DOC = ROOT / "docs" / "42-a-town-like-a-food-forest.md"
 STORY_DATA = ROOT / "site" / "story-data.js"
 SITE_DATA = ROOT / "site" / "model-data.js"
 CLAIMS = ROOT / "docs" / "claims.yaml"
@@ -302,7 +305,7 @@ def main():
     args = parser.parse_args()
     data = m.load()
 
-    casebook, record = cases.load(), neic.load()
+    casebook, record, town = cases.load(), neic.load(), ecosystem.load()
     story = cases.script(casebook, record, neic.facts(record))
     print("Generated outputs")
     trajectories, node = m.trajectories_csv(data).encode(), node_csv()
@@ -312,6 +315,7 @@ def main():
         node_path.write_bytes(node)
         SITE_DATA.write_text(site_data.script(data, m), encoding="utf-8")
         STORY_DATA.write_text(story, encoding="utf-8")
+        TOWN_DATA.write_text(ecosystem.script(town), encoding="utf-8")
     check("node model CSV matches code", node_path.read_bytes() == node, "run --write")
     check("regional CSV matches code", TRAJECTORIES.exists() and TRAJECTORIES.read_bytes() == trajectories, "run --write")
     check("website figures match code", SITE_DATA.read_text(encoding="utf-8") == site_data.script(data, m), "run --write")
@@ -319,6 +323,9 @@ def main():
     check("casebook entries are complete", not cases.problems(casebook), "; ".join(cases.problems(casebook)))
     generated(NEIC_DOC, "neic", neic.results_markdown(record), args.write)
     generated(CASES_DOC, "cases", cases.table(casebook), args.write)
+    check("links in the living town are complete", not ecosystem.problems(town), "; ".join(ecosystem.problems(town)))
+    check("website town matches its data", TOWN_DATA.exists() and TOWN_DATA.read_text(encoding="utf-8") == ecosystem.script(town), "run --write")
+    generated(TOWN_DOC, "ecosystem", ecosystem.table(town), args.write)
     checks = checklist.load()
     generated(CHECKLIST_DOC, "checklist", checklist.markdown(checks), args.write)
     generated(CHECKLIST_PAGE, "checklist", checklist.page(checks), args.write)

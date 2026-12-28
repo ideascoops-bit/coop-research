@@ -67,7 +67,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-98 | If housing co-ops saved what hospital buying groups did, their running costs would fall by 3% to 9% | Rerun by `verify.py` | [37-buying-together](37-buying-together.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-98) |
 | C-99 | US affordable buildings of 200 to 500 homes cost over 20% less a home to run than those of up to 50, without utilities | Rerun by `verify.py` | [37-buying-together](37-buying-together.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-99) |
 
-## Sourced (8)
+## Sourced (9)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -77,10 +77,11 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-74 | Low-income patients on clinic boards go with lower margins only when they hold no leadership roles | https://pmc.ncbi.nlm.nih.gov/articles/PMC5590748/ (abstract read 2026-12-26; one observational study, 2002-2007) | [28-healthy-places-informed-members](28-healthy-places-informed-members.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-74) |
 | C-83 | A Paris city company bought 215 shop premises to keep local shops, and most of the city's money came back | https://cdn.paris.fr/paris/2025/10/30/2025-dae-170-gqiN.pdf (city council paper read 2026-12-27; not an independent evaluation) | [30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-83) |
 | C-101 | A Minneapolis neighborhood co-op bought and let a vacant building, lost its main tenant in 2025, and ended that year debt-free with about $187,000 | https://www.neic.coop/membership (annual reports for 2012-2023 and 2025, read 2026-12-27; unaudited) | [38-neighbors-who-did-it](38-neighbors-who-did-it.md)<br>[39-casebook](39-casebook.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-101) |
+| C-105 | Cecosesola, a Venezuelan co-op network, links food markets, savings, funerals and a hospital for more than 100,000 families | https://rightlivelihood.org/2022-announcement/l3/ (read 2026-12-27; the prize-giver's account, not an audit) | [42-a-town-like-a-food-forest](42-a-town-like-a-food-forest.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-105) |
 | C-41 | Ostrom's design principles are well supported for shared natural resources | https://doi.org/10.5751/ES-03704-150438 (abstract read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-41) |
 | C-67 | Worker co-ops last at least as long as ordinary firms, on average | https://institute.coop/sites/default/files/resources/070%202013_Olsen_The%20Relative%20Survival%20of%20Worker%20Cooperatives%20and%20Barriers%20to%20Their%20Creation.pdf and https://docs.iza.org/dp7412.pdf (read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md)<br>[WHY](../WHY.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-67) |
 
-## Untested (23)
+## Untested (24)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -103,6 +104,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-102 | Being free of debt is the main reason that co-op survived losing its tenant | None yet | [38-neighbors-who-did-it](38-neighbors-who-did-it.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-102) |
 | C-103 | Neighbors do better owning a building than running the shop inside it | None yet | [39-casebook](39-casebook.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-103) |
 | C-104 | Groups that use the ten-question checklist before buying fail less often | None yet | [41-what-usually-goes-wrong](41-what-usually-goes-wrong.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-104) |
+| C-106 | Several kinds of co-op linked in one town do more for its people than the same co-ops working alone | None yet | [42-a-town-like-a-food-forest](42-a-town-like-a-food-forest.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-106) |
 | C-68 | Limiting long-term non-member work stops co-ops turning into ordinary companies | None yet | [18-protective-charter](18-protective-charter.md)<br>[legal-and-bylaws](../kits/workshop/legal-and-bylaws.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-68) |
 | C-42 | Ostrom's principles work equally well for clinics, housing and factories | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-42) |
 | C-43 | Co-ops can greatly reduce inequality peacefully and without political change | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-43) |
