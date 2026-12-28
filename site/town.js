@@ -43,7 +43,7 @@ function draw() {
   o += `<ellipse cx="${px}" cy="${py}" rx="150" ry="36" fill="#a87a45"/>` + (pond ? `<ellipse cx="${px}" cy="${py}" rx="142" ry="31" fill="#58b7d4"/><path d="M${px - 90} ${py - 14}h60M${px + 20} ${py - 18}h50" stroke="#bfe8f3" stroke-width="4" stroke-linecap="round"/>` : `<path d="M${px - 70} ${py - 6}l30 10 24-14 30 16 34-12" fill="none" stroke="#8a6234" stroke-width="4"/>`);
   for (const l of live()) {
     const a = L.at[l.from], b = L.at[l.to], hot = l.from === pick || l.to === pick, mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2 + 46;
-    o += `<path d="M${a[0]} ${a[1]}Q${mx} ${my} ${b[0]} ${b[1]}" fill="none" stroke="${hot ? "#fff" : "#fff6d8"}" stroke-width="${hot ? 7 : 4}" stroke-linecap="round" ${l.seen ? "" : 'stroke-dasharray="3 14"'} opacity="${hot ? 1 : .5}"/>`;
+    o += `<path d="M${a[0]} ${a[1]}Q${mx} ${my} ${b[0]} ${b[1]}" fill="none" stroke="${hot ? "#fff" : "#fff6d8"}" stroke-width="${hot ? 7 : 4}" stroke-linecap="round" ${{real: "", elsewhere: 'stroke-dasharray="22 14"', idea: 'stroke-dasharray="3 14"'}[l.state]} opacity="${hot ? 1 : .5}"/>`;
   }
   for (const id of ORDER) {
     const [x, y, k] = L.at[id], here = on.has(id);
@@ -56,13 +56,13 @@ function draw() {
   v.setAttribute("aria-label", n ? `A valley with ${[...on].map(i => NAME[i].name.toLowerCase()).join(", ")}` : "A dry, empty valley");
 }
 function tell() {
-  const n = on.size, ls = live(), seen = ls.filter(l => l.seen).length, me = NAME[pick], mine = ls.filter(l => l.from === pick || l.to === pick);
+  const n = on.size, ls = live(), seen = ls.filter(l => l.state === "real").length, me = NAME[pick], mine = ls.filter(l => l.from === pick || l.to === pick);
   for (const b of $("chips").children) b.setAttribute("aria-pressed", on.has(b.dataset.id));
-  $("tally").textContent = !n ? "A dry valley. Add something to begin." : `${n} kind${n > 1 ? "s" : ""} of co-op and ${ls.length} link${ls.length === 1 ? "" : "s"}. ${ls.length ? `${seen} of those links already ${seen === 1 ? "happens" : "happen"} somewhere in the world.` : ""}`;
+  $("tally").textContent = !n ? "A dry valley. Add something to begin." : `${n} kind${n > 1 ? "s" : ""} of co-op and ${ls.length} link${ls.length === 1 ? "" : "s"}. ${ls.length ? `${seen === ls.length ? (seen === 1 ? "It already happens" : "They all already happen") : `${seen} of those links already ${seen === 1 ? "happens" : "happen"}`} somewhere in the world.` : ""}`;
   $("pondline").textContent = on.has("savings") ? "There is a pond for dry years. In our model, a shared reserve starts to help from about eight co-ops." : n > 1 ? "There is no pond yet, so one co-op's bad year hurts its neighbors. Try adding shared savings." : "";
   $("who").textContent = n ? me.name : ""; $("what").textContent = n ? me.what : "";
   $("plan").hidden = !n; $("plan").href = `https://github.com/ideascoops-bit/coop-research/blob/main/${me.plan}`;
-  $("gives").innerHTML = mine.map(l => `<li><b>${esc(NAME[l.from].name)} to ${esc(NAME[l.to].name.toLowerCase())}</b> ${esc(l.what)}. ${l.seen ? `<span class="real">Real: <a href="${esc(l.url)}">${esc(l.where)}</a></span>` : `<span class="idea">Our idea</span>`}</li>`).join("") || (n ? "<li>It stands alone for now. Add a neighbor.</li>" : "");
+  $("gives").innerHTML = mine.map(l => `<li><b>${esc(NAME[l.from].name)} to ${esc(NAME[l.to].name.toLowerCase())}</b> ${esc(l.what)}. ${l.state === "idea" ? `<span class="idea">Our idea</span>` : `<span class="${l.state}">${l.state === "real" ? "Real" : "Works, but not with a co-op yet"}: <a href="${esc(l.url)}">${esc(l.where)}</a></span>`}</li>`).join("") || (n ? "<li>It stands alone for now. Add a neighbor.</li>" : "");
 }
 const show = () => { draw(); tell(); fresh = ""; };
 const halt = () => { clearInterval(timer); timer = 0; $("grow").textContent = "Let it all grow"; };

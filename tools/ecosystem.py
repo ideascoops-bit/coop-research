@@ -5,6 +5,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+STATES = ("real", "elsewhere", "idea")
 
 
 def load():
@@ -18,18 +19,18 @@ def problems(d):
         name = f"{l['from']} to {l['to']}"
         if not {l["from"], l["to"]} <= ids:
             bad.append(f"{name}: unknown co-op")
-        if l["seen"] != ("where" in l and str(l.get("url", "")).startswith("https://")):
-            bad.append(f"{name}: a real example needs a place and a source, and an idea must not claim one")
+        if l["state"] not in STATES or (l["state"] != "idea") != ("where" in l and str(l.get("url", "")).startswith("https://")):
+            bad.append(f"{name}: an example needs a place and a source, and an idea must not claim one")
     return bad + [f"{i}: no links" for i in ids if not any(i in (l["from"], l["to"]) for l in d["links"])]
 
 
 def table(d):
     name = {n["id"]: n["name"] for n in d["nodes"]}
-    seen = sum(l["seen"] for l in d["links"])
-    L = [f"**{len(d['links'])} links between {len(name)} kinds of co-op.** We found a real example of {seen}. The other {len(d['links']) - seen} are ideas.", "",
+    n = {s: sum(l["state"] == s for l in d["links"]) for s in STATES}
+    L = [f"**{len(d['links'])} links between {len(name)} kinds of co-op.** Real examples with a co-op or other community-owned group: {n['real']}. Works, but not with a co-op that we know of: {n['elsewhere']}. Still only our idea: {n['idea']}.", "",
          "| From | To | What passes between them | Real example |", "|---|---|---|---|"]
     for l in d["links"]:
-        L.append(f"| {name[l['from']]} | {name[l['to']]} | {l['what']} | " + (f"[{l['where']}]({l['url']})" if l["seen"] else "Our idea") + " |")
+        L.append(f"| {name[l['from']]} | {name[l['to']]} | {l['what']} | " + ("Our idea" if l["state"] == "idea" else ("Not a co-op: " if l["state"] == "elsewhere" else "") + f"[{l['where']}]({l['url']})") + " |")
     return "\n".join(L)
 
 

@@ -5,7 +5,7 @@
 **Please do not read this as a success rate.** Working projects write reports, and failed ones often leave no trace. We also went looking for good examples. So the closures below matter more than their number suggests.
 
 <!-- cases:start -->
-**46 cases:** 30 working, 4 too soon to say, 4 in trouble, 8 closed.
+**52 cases:** 36 working, 4 too soon to say, 4 in trouble, 8 closed.
 
 ### Shops
 
@@ -41,6 +41,8 @@
 | **Caño Martín Peña land trust**, San Juan, Puerto Rico | Residents of informal neighborhoods hold their land together so they cannot be priced out | 272 acres and about 1,500 households, but only 110 had signed deeds when this was written, around 2020 | Working | [Study or official](https://cltweb.org/wp-content/uploads/2024/11/CH11.pdf) |
 | **Parade Park Homes**, Kansas City, US | 510 homes in one of the country's oldest Black-owned housing co-ops, opened in the 1960s | Decades of put-off repairs and board fights led to foreclosure in 2023. Demolition began in 2026 | Closed | [News report](https://www.kcur.org/housing-development-section/2026-02-09/kansas-city-parade-park-demolition) |
 | **New York's low-income co-ops**, New York, US | The city handed many abandoned buildings to the people living in them | About 1,200 co-ops in 2019. About a tenth needed serious help, and many others had been lost to foreclosure | Working | [News report](https://nextcity.org/urbanist-news/a-lifeline-for-preserving-limited-equity-co-ops-in-new-york) |
+| **Mehr als wohnen**, Zurich, Switzerland | A housing co-op built a new quarter with a nursery, a kindergarten, workshops and shared rooms | Within weeks of opening, residents had started more than a dozen groups. One became a vegetable co-op | Working | [Study or official](https://www.bwo.admin.ch/dam/fr/sd-web/IxcYews0USu-/mehralswohnen_report3_Web.pdf) |
+| **Care Home project**, Kerala, India | Local co-ops gave part of their profits and their skills to rebuild homes after the 2018 floods | 2,000 homes built, in a project led by the state government | Working | [News report](https://www.inkl.com/news/2-000-houses-built-under-care-home) |
 
 ### Money
 
@@ -57,6 +59,7 @@
 | **Walsh County grocers**, North Dakota, US | Three small-town grocers order together through a co-op | Its president says it helped all three survive | Working | [News report](https://news.prairiepublic.org/local-news/2025-08-12/walsh-county-food-distribution-co-op-has-seen-success) |
 | **Konsum Austria**, Austria | 16 consumer co-ops with 717,000 members merged into one national chain in 1978 | Insolvent in 1995. It had 17,208 employees in 1993 | Closed | [Study or official](https://austria-forum.org/af/AEIOU/Konsumgenossenschaften/Konsumgenossenschaften_english?skin=raw) |
 | **Seikatsu Club**, Japan | Households buy food and daily goods together through 33 linked co-ops | About 420,000 member households in 2025. It also invests in nearly 30 renewable energy sites | Working | [Its own figures](https://icaap.coop/wp-content/uploads/2025/09/2025-Japan-Snapshot.pdf) |
+| **Cecosesola**, Barquisimeto, Venezuela | A network of community groups runs food markets, savings, funerals and a hospital | Serves more than 100,000 families, according to the prize it won in 2022. It began by selling food from buses after most of its bus fleet was destroyed | Working | [News report](https://rightlivelihood.org/2022-announcement/l3/) |
 
 ### Land
 
@@ -73,6 +76,7 @@
 | **Energy co-ops**, Germany | People own local wind, solar and heat projects together | 951 co-ops with 220,000 members, in the 2024 report of their national association | Working | [Its own figures](https://www.dgrv.de/wp-content/uploads/2025/04/geschaeftsbericht-2024.pdf) |
 | **Middelgrunden wind farm**, Copenhagen, Denmark | Thousands of small shares paid for ten turbines at sea | Allowed to run until 2050, but it lost 2.5 million kroner in 2025 and paid owners nothing. Part of the reason is saving up to remove the turbines one day | In trouble | [Its own figures](https://www.middelgrunden.dk/wp-content/uploads/2026/04/Praesentation-fra-IS-moede-2026.pdf) |
 | **Prokon**, Germany | A wind company that was not a co-op collapsed owing small investors €1.44 billion. They voted to turn it into one | The 2015 plan expected them to recover about 59% of their claims. The co-op is still trading | Working | [News report](https://www.test.de/Prokon-Windkraft-Firma-wird-Genossenschaft-4861118-0/) |
+| **Low Carbon Hub**, Oxfordshire, England | A social enterprise puts community solar panels on the roofs of schools and factories | Hosts get cheaper power, and £1 million of profit has gone to community projects | Working | [Its own figures](https://www.lowcarbonhub.org/p/not-just-solar-power-social-impact-power/) |
 
 ### Work
 
@@ -84,6 +88,7 @@
 | **Recovered factories**, Argentina | Workers reopen closed factories as co-ops | 398 in 2025, down from 430 in 2021. More have closed than opened in the last five years | In trouble | [Study or official](https://www.lacapital.com.ar/economia/la-crisis-golpea-las-empresas-recuperadas-los-trabajadores-n10225493.html) |
 | **Fagor and Mondragon**, Spain | A large worker co-op making home appliances collapsed in 2013 | The firm was lost, but 92% of its worker-members had a new job or early retirement within about three years, helped by sister co-ops | Closed | [Study or official](https://cleo.rutgers.edu/wp-content/uploads/2020/02/Inter-Cooperation-Mechanisms-in-Mondragon-Managing-the-Crisis-of-Fagor-ElectrodomEsticos.pdf) |
 | **SEWA co-op federation**, Gujarat, India | Informal women workers run their own co-ops, including a bank | 300,000 women in 106 co-ops in 2017. The federation itself did not yet cover its own costs | Working | [Its own figures](https://www.ilo.org/resource/article/sewa-cooperative-federation-india-towards-self-reliance) |
+| **Creando Conciencia**, Benavídez, Argentina | People who lost their jobs after 2001 started a recycling co-op | About 40 partners in 2016, making park benches and tables from plastic lumber | Working | [News report](https://worldcrunch.com/green-or-gone-1/in-argentina-recycling-household-trash-into-design-treasures) |
 
 ### Care
 
@@ -91,6 +96,7 @@
 |---|---|---|---|---|
 | **Home care co-ops**, US | Caregivers own the agency | Paid $18.21 an hour against $16.18 in 2024, and 38% of staff left against 75% | Working | [Its own figures](https://ncbaclusa.coop/?p=59450) |
 | **Medical social co-ops**, South Korea | Residents and staff own local clinics | Average cost of a visit was about 10% lower than at similar clinics nearby. Patients made slightly more visits | Working | [Study or official](https://koreascience.kr/article/JAKO202007835829345.pdf) |
+| **Cooperative Home Care Associates**, New York, US | Home care workers can own the agency they work for | More than 1,600 staff in 2026, and free training for over 10,000 people since 1985 | Working | [Its own figures](https://chcany.org/about/) |
 
 ### Culture
 

@@ -52,9 +52,9 @@ class SiteTest(unittest.TestCase):
         for n in town["nodes"]:
             self.assertEqual(len(re.findall(rf"\b{n['id']}: \[", art)), 2, f"{n['id']} needs a place in both layouts")
             self.assertRegex(art, rf"\n  {n['id']}: \(\) =>")
-        words = {10: "Ten", 17: "seventeen"}
-        ideas = sum(not l["seen"] for l in town["links"])
-        self.assertIn(f"{words[ideas]} of the {words[len(town['links'])]} links", PAGES["index.html"])
+        real = sum(l["state"] == "real" for l in town["links"])
+        self.assertIn(f"{real} of the {len(town['links'])} links", PAGES["index.html"])
+        self.assertEqual([l["to"] for l in town["links"] if l["state"] == "idea"], ["savings"], "the homepage says which link is missing")
 
     @unittest.skipUnless(shutil.which("node"), "needs Node.js")
     def test_calculator_agrees_with_the_building_model(self):

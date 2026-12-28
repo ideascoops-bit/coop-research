@@ -186,6 +186,8 @@ claims:
      claim: "Cecosesola, a Venezuelan co-op network, links food markets, savings, funerals and a hospital for more than 100,000 families"}
   - {id: C-106, verdict: untested, where: [docs/42-a-town-like-a-food-forest.md],
      claim: "Several kinds of co-op linked in one town do more for its people than the same co-ops working alone"}
+  - {id: C-107, verdict: untested, where: [docs/42-a-town-like-a-food-forest.md, docs/31-for-funders.md],
+     claim: "Rent from one community-owned street can pay for the next one"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
