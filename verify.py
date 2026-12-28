@@ -24,6 +24,7 @@ sys.path.insert(0, str(ROOT / "economics" / "regional"))
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "economics"))
 sys.path.insert(0, str(ROOT / "kits" / "workshop"))
+sys.path.insert(0, str(ROOT / "kits" / "buying-together"))
 import model as m  # noqa: E402
 import network as net  # noqa: E402
 import fund  # noqa: E402
@@ -33,6 +34,7 @@ import us_budget  # noqa: E402
 import us_opening  # noqa: E402
 import premises  # noqa: E402
 import buying  # noqa: E402
+import compare  # noqa: E402
 import funder  # noqa: E402
 import housing  # noqa: E402
 import longrun  # noqa: E402
@@ -52,6 +54,7 @@ LIBRARY_DOC = ROOT / "docs" / "17-blueprint-library.md"
 PITCH_DOC = ROOT / "docs" / "12-coop-accelerator-pitch-thesis.md"
 FUND_DOC = ROOT / "docs" / "20-member-investment-fund.md"
 SCHOLAR_DOC = ROOT / "docs" / "24-scholar-capacity.md"
+BUYING_KIT_DOC = ROOT / "kits" / "buying-together" / "comparing.md"
 KIT_DOC = ROOT / "kits" / "workshop" / "budget.md"
 FRENCH_DOC = ROOT / "docs" / "13-eu-fr-expat-health-coop-model.md"
 IMPACT_DOC = ROOT / "docs" / "15-scic-regional-economic-impact.md"
@@ -320,6 +323,7 @@ def main():
     generated(TARBORO_DOC, "tarboro", tarboro.results_markdown(tarboro.load()), args.write)
     generated(LONGRUN_DOC, "longrun", longrun.results_markdown(longrun.load(), housing.load()), args.write)
     generated(BUYING_DOC, "buying", buying.results_markdown(buying.load(), housing.load()), args.write)
+    generated(BUYING_KIT_DOC, "buying-kit", compare.results_markdown(compare.load()), args.write)
     generated(CLAIMS_DOC, "claims", claims_table(), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
@@ -340,6 +344,7 @@ def main():
               ("buying together tests", [sys.executable, "economics/test_buying.py"], ROOT),
               ("housing tests", [sys.executable, "economics/test_housing.py"], ROOT),
               ("French budget tests", [sys.executable, "economics/test_french_budget.py"], ROOT),
+              ("buying kit tests", [sys.executable, "kits/buying-together/test_compare.py"], ROOT),
               ("workshop budget tests", [sys.executable, "kits/workshop/test_budget.py"], ROOT),
               ("evidence rule tests", [sys.executable, "tools/test_evidence.py"], ROOT)]
     if args.elixir:

@@ -55,6 +55,8 @@ saving on the premiums themselves.
 
 ## A first step for five small co-ops
 
+**[Use the starter kit](../kits/buying-together/README.md)**: a worksheet, a quote request and a one-page draft agreement. In short:
+
 1. List what each one paid last year for insurance, repairs, management, waste and accounting.
 2. Find the biggest cost they all share.
 3. Ask for one joint quote, and compare it with what they pay now.

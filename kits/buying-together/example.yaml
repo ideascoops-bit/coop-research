@@ -1,0 +1,12 @@
+# A made-up example: five small co-ops compare one joint repairs contract with what they pay now.
+# Replace these with your own figures. USD a year.
+coops:
+  Co-op A: {homes: 12, now: 15600, joint: 13900}
+  Co-op B: {homes: 18, now: 20700, joint: 19400}
+  Co-op C: {homes: 24, now: 25200, joint: 25900}
+  Co-op D: {homes: 30, now: 34500, joint: 31800}
+  Co-op E: {homes: 40, now: 41800, joint: 40300}
+hours: 60            # time members or staff spend running the group each year
+hourly_cost: 30      # what an hour is worth, even if nobody is paid
+other_costs: 300     # legal advice, software, meetings
+minimum: 0.03        # smallest saving, as a share of today's cost, worth the trouble

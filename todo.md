@@ -136,6 +136,8 @@ priority because they affect whether the concept is viable.
 - [x] Check whether running costs outpace rents over the long run (`docs/36`). Sometimes; the limit is about 1 point a year.
 - [ ] Find long-run cost records for real US housing co-ops.
 - [x] Look for co-ops and nonprofits that buy together (`docs/37`). Real examples exist; measured savings for housing do not.
+- [x] Draft a starter kit for five small co-ops buying together (`kits/buying-together/`).
+- [ ] Have a lawyer check the kit's agreement and competition law notes, and one group try it.
 - [ ] Ask a housing co-op federation or shared insurer for measured savings, even a private figure.
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.

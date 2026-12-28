@@ -20,6 +20,7 @@ and tell us what holds up and what does not.
 | Share an idea | [Ideas we are exploring, and what we learned](IDEAS.md) |
 | Save a local restaurant or shop | [Neighbors own the walls](docs/30-keeping-the-neighborhood-bistro.md) |
 | Start something | [Kit: a worker-owned workshop](kits/workshop/README.md) (first draft) |
+| Cut costs with other co-ops | [Kit: five small co-ops buying together](kits/buying-together/README.md) (first draft) |
 | Fund something that lasts | [What your money could do](docs/31-for-funders.md) |
 | Check our work, or prove us wrong | [How to review a claim or a model](REVIEW.md) |
 | Help | [Pick an open question](docs/22-open-verification.md) |
