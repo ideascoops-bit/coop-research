@@ -119,7 +119,7 @@ priority because they affect whether the concept is viable.
 - [ ] **F-003:** Find someone who runs a direct primary care clinic to check `docs/29`,
       especially how fast it fills and the cost of cover for an absent doctor.
 - [ ] Get the first outside review of any claim (`REVIEW.md`).
-- [ ] Make and check the bistro video from `docs/videos/bistro.md`, then write the next source page.
+- [ ] Make and check the bistro video from `docs/videos/bistro.md`, then the second from `docs/videos/almost.md`.
 - [ ] Get real rent, price and loan figures for one restaurant (`docs/30`), and look for a city
       neighborhood where residents already own a restaurant's premises.
 - [x] Build the first housing budget (`docs/32`). Result: dearer than renting at first.

@@ -6,6 +6,7 @@ from what you give them, so a short, checked page leaves less room for mistakes.
 | Video | Source page | State |
 |---|---|---|
 | Who owns the walls? Saving the neighborhood bistro | [bistro.md](bistro.md) | Ready to make |
+| The building that almost works: homes above, shops below | [almost.md](almost.md) | Ready to make |
 
 ## Steps
 
