@@ -19,7 +19,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-02 | Co-ops lower the level of living costs once; they do not lower the lasting rate of inflation | Rerun by `verify.py` | [16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-02) |
 | C-33 | The template bylaws have no dissolution, independent audit, conflict-of-interest or quorum clause | Rerun by `verify.py` | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-33) |
 
-## Conditional (43)
+## Conditional (45)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -66,6 +66,8 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-97 | If rents rise 3.3% a year, an older co-op building with help is cheaper than renting by year 41 only if costs rise less than about 1.3 points faster | Rerun by `verify.py` | [36-do-costs-outpace-rents](36-do-costs-outpace-rents.md)<br>[32-co-op-housing-budget](32-co-op-housing-budget.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-97) |
 | C-98 | If housing co-ops saved what hospital buying groups did, their running costs would fall by 3% to 9% | Rerun by `verify.py` | [37-buying-together](37-buying-together.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-98) |
 | C-99 | US affordable buildings of 200 to 500 homes cost over 20% less a home to run than those of up to 50, without utilities | Rerun by `verify.py` | [37-buying-together](37-buying-together.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-99) |
+| C-109 | If buildings pay as Germany's shared houses really do, fewer than 10 ten-year-old buildings can fund one small start a year, but a whole house a year takes over 700 | Rerun by `verify.py` | [43-how-one-building-helps-the-next](43-how-one-building-helps-the-next.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-109) |
+| C-110 | If average rents were between 4 and 7 euros per square meter a month, the German network collected between 35% and 55% of what its rule would raise in full in 2022 | Rerun by `verify.py` | [43-how-one-building-helps-the-next](43-how-one-building-helps-the-next.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-110) |
 
 ## Sourced (10)
 

@@ -1,0 +1,18 @@
+# Inputs for the seed rule: every building pays a little into a shared fund that helps the next one start.
+# Format: name: [value, where it comes from]. Real houses are in seed_houses.csv: start year and floor area of the 216 projects marked P
+# at https://www.syndikat.org/projekte/ (read 2026-12-27; homes plus other space).
+start:        [0.10, "euros per square meter a month in the first year, https://www.syndikat.org/solidartransfer/"]
+step:         [0.005, "added each year, as a share of the yearly base rent, same page"]
+most:         [0.80, "highest added part, euros per square meter a month, same page"]
+rent:         [5.0, "assumed; average base rent across the network, euros per square meter a month. A new house in the teaching example pays 6.94"]
+check_year:   [2022, "last year with a firm total on the same page"]
+collected:    [450000, "euros paid in 2022, same page"]
+running:      [90000, "euros planned for the network's running costs in 2024, same page"]
+paid_in:      [500000, "euros paid in 2023, same page"]
+stake:        [12400, "euros per new house: 186,000 planned for about 15 houses in 2024, same page"]
+house:        [1160000, "euros; total cost in the teaching example, https://ecotrinova.de/downloads/2019/190131_Vortrag_Meier_Syndikat_16_9.pdf"]
+area:         [1000, "square meters, same example"]
+house_rent:   [69400, "euros a year, same example"]
+house_costs:  [14000, "euros a year for repairs, management and empty rooms, same example"]
+deposit:      [0.25, "assumed; part of the price a bank will not lend"]
+prices:       [0.02, "assumed; yearly rise in running costs"]

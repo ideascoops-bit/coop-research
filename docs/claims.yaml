@@ -190,6 +190,10 @@ claims:
      claim: "Rent from one community-owned street of shops can pay for the next one"}
   - {id: C-108, verdict: sourced, source: "https://www.syndikat.org/solidartransfer/ (read 2026-12-27; the network's own figures)", where: [docs/43-how-one-building-helps-the-next.md],
      claim: "In Germany's Mietshäuser Syndikat, 170 house projects paid €450,000 in 2022 into shared funds that help new projects start"}
+  - {id: C-109, verdict: conditional, check: seed_rule_starts_but_does_not_buy, where: [docs/43-how-one-building-helps-the-next.md],
+     claim: "If buildings pay as Germany's shared houses really do, fewer than 10 ten-year-old buildings can fund one small start a year, but a whole house a year takes over 700"}
+  - {id: C-110, verdict: conditional, check: seed_rule_collects_about_half, where: [docs/43-how-one-building-helps-the-next.md],
+     claim: "If average rents were between 4 and 7 euros per square meter a month, the German network collected between 35% and 55% of what its rule would raise in full in 2022"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
