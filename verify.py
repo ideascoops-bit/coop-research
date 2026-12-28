@@ -35,6 +35,7 @@ import us_opening  # noqa: E402
 import premises  # noqa: E402
 import buying  # noqa: E402
 import compare  # noqa: E402
+import neic  # noqa: E402
 import funder  # noqa: E402
 import housing  # noqa: E402
 import longrun  # noqa: E402
@@ -44,16 +45,20 @@ import tarboro  # noqa: E402
 import scholar_capacity  # noqa: E402
 import budget as workshop  # noqa: E402
 import evidence  # noqa: E402
+import cases  # noqa: E402
 import site_data  # noqa: E402
 
 TRAJECTORIES = ROOT / "economics" / "regional" / "trajectories.csv"
 MODEL_DOC = ROOT / "docs" / "16-mathematical-model.md"
+STORY_DATA = ROOT / "site" / "story-data.js"
 SITE_DATA = ROOT / "site" / "model-data.js"
 CLAIMS = ROOT / "docs" / "claims.yaml"
 LIBRARY_DOC = ROOT / "docs" / "17-blueprint-library.md"
 PITCH_DOC = ROOT / "docs" / "12-coop-accelerator-pitch-thesis.md"
 FUND_DOC = ROOT / "docs" / "20-member-investment-fund.md"
 SCHOLAR_DOC = ROOT / "docs" / "24-scholar-capacity.md"
+NEIC_DOC = ROOT / "docs" / "38-neighbors-who-did-it.md"
+CASES_DOC = ROOT / "docs" / "39-casebook.md"
 BUYING_KIT_DOC = ROOT / "kits" / "buying-together" / "comparing.md"
 KIT_DOC = ROOT / "kits" / "workshop" / "budget.md"
 FRENCH_DOC = ROOT / "docs" / "13-eu-fr-expat-health-coop-model.md"
@@ -294,6 +299,8 @@ def main():
     args = parser.parse_args()
     data = m.load()
 
+    casebook, record = cases.load(), neic.load()
+    story = cases.script(casebook, record, neic.facts(record))
     print("Generated outputs")
     trajectories, node = m.trajectories_csv(data).encode(), node_csv()
     node_path = ROOT / "economics" / "coop_model_v2_results.csv"
@@ -301,9 +308,14 @@ def main():
         TRAJECTORIES.write_bytes(trajectories)
         node_path.write_bytes(node)
         SITE_DATA.write_text(site_data.script(data, m), encoding="utf-8")
+        STORY_DATA.write_text(story, encoding="utf-8")
     check("node model CSV matches code", node_path.read_bytes() == node, "run --write")
     check("regional CSV matches code", TRAJECTORIES.exists() and TRAJECTORIES.read_bytes() == trajectories, "run --write")
     check("website figures match code", SITE_DATA.read_text(encoding="utf-8") == site_data.script(data, m), "run --write")
+    check("website story and cases match their data", STORY_DATA.exists() and STORY_DATA.read_text(encoding="utf-8") == story, "run --write")
+    check("casebook entries are complete", not cases.problems(casebook), "; ".join(cases.problems(casebook)))
+    generated(NEIC_DOC, "neic", neic.results_markdown(record), args.write)
+    generated(CASES_DOC, "cases", cases.table(casebook), args.write)
     generated(MODEL_DOC, "results", m.results_markdown(data), args.write)
     generated(LIBRARY_DOC, "network", net.results_markdown(data["network"]), args.write)
     generated(FUND_DOC, "fund", fund.results_markdown(data["fund"], m.central(data)), args.write)
@@ -342,6 +354,8 @@ def main():
               ("Tarboro tests", [sys.executable, "economics/test_tarboro.py"], ROOT),
               ("long-run cost tests", [sys.executable, "economics/test_longrun.py"], ROOT),
               ("buying together tests", [sys.executable, "economics/test_buying.py"], ROOT),
+              ("Minneapolis tests", [sys.executable, "economics/test_neic.py"], ROOT),
+              ("website tests", [sys.executable, "tools/test_site.py"], ROOT),
               ("housing tests", [sys.executable, "economics/test_housing.py"], ROOT),
               ("French budget tests", [sys.executable, "economics/test_french_budget.py"], ROOT),
               ("buying kit tests", [sys.executable, "kits/buying-together/test_compare.py"], ROOT),

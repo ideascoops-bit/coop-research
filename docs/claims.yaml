@@ -174,6 +174,12 @@ claims:
      claim: "US affordable buildings of 200 to 500 homes cost over 20% less a home to run than those of up to 50, without utilities"}
   - {id: C-100, verdict: untested, where: [docs/37-buying-together.md],
      claim: "A network of small housing co-ops can run its buildings as cheaply as one large building"}
+  - {id: C-101, verdict: sourced, source: "https://www.neic.coop/membership (annual reports for 2012-2023 and 2025, read 2026-12-27; unaudited)", where: [docs/38-neighbors-who-did-it.md, docs/39-casebook.md],
+     claim: "A Minneapolis neighborhood co-op bought and let a vacant building, lost its main tenant in 2025, and ended that year debt-free with about $187,000"}
+  - {id: C-102, verdict: untested, where: [docs/38-neighbors-who-did-it.md],
+     claim: "Being free of debt is the main reason that co-op survived losing its tenant"}
+  - {id: C-103, verdict: untested, where: [docs/39-casebook.md],
+     claim: "Neighbors do better owning a building than running the shop inside it"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

@@ -1,0 +1,18 @@
+# Northeast Investment Cooperative, Minneapolis. From its own annual reports (unaudited), read 2026-12-27:
+# https://www.neic.coop/membership and https://www.neic.coop/our-story
+building: 80000            # price of 2506 Central Ave NE, 2013
+works: 343000              # construction, 2014
+startup: 37000             # legal, architect and holding costs
+city_loan: 75000           # at 2%
+neighborhood_loan: 19000   # low interest
+bank_loan: 95000
+# Net income after tax and payments to C and D shareholders, USD. 2024: no report found on the page.
+income: {2014: 4591, 2015: 18534, 2016: 11779, 2017: 13048, 2018: 3109, 2019: -2256, 2020: 15608, 2021: 22241, 2022: 18232, 2023: 21802, 2025: -5126}
+# Members at year end, or the closest date given
+members: {2011: 39, 2012: 90, 2013: 175, 2016: 250, 2017: 276, 2018: 281, 2019: 283, 2021: 282, 2022: 279, 2023: 277}
+no_dividend: [2014, 2018, 2019]     # years with no dividend on the extra (C and D) shares
+cash_2025: 187217          # checking plus a certificate of deposit
+debt_2025: 0               # "entirely debt-free" after a sale in 2025
+a_shares_2025: 267         # at $1,000 each
+a_credits_2025: 86308      # added to members' accounts on paper since 2015
+cpi: {2014: 236.736, 2025: 321.943}   # US city average, BLS series CUUR0000SA0

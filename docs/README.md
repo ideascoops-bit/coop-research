@@ -92,6 +92,9 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 33. **[`docs/35-a-building-that-could-work.md`](35-a-building-that-could-work.md)**: Eleven homes above shops, for sale, and what it would take.
 34. **[`docs/36-do-costs-outpace-rents.md`](36-do-costs-outpace-rents.md)**: The question that decides whether co-op homes end up cheaper.
 35. **[`docs/37-buying-together.md`](37-buying-together.md)**: Who has tried it, what it saved, and how to start.
+36. **[`docs/38-neighbors-who-did-it.md`](38-neighbors-who-did-it.md)**: Neighbors who bought a building, and 14 years of results.
+37. **[`docs/39-casebook.md`](39-casebook.md)**: Real cases from around the world, including failures.
+38. **[`docs/40-how-to-pitch-it.md`](40-how-to-pitch-it.md)**: A two-minute pitch, hard questions and honest answers.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution
