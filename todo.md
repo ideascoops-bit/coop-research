@@ -125,7 +125,9 @@ priority because they affect whether the concept is viable.
 - [x] Build the first housing budget (`docs/32`). Result: dearer than renting at first.
 - [ ] Get a price, repair estimate and loan quote for one older building, then two more real
       budgets, to settle the 40% test in `docs/16`.
-- [ ] Model a building with shops below and homes above.
+- [x] Model a building with shops below and homes above (`docs/33`). Result: little help at first,
+      a lot once the loan is repaid.
+- [ ] Find one real older building with street-level shops: price, repairs and current rents.
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay

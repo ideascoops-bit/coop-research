@@ -104,7 +104,7 @@ How the answer changes:
 5. **Write fair rules in the lease:** rent based on cost, a pause agreed in advance, and what happens if
    the bistro is badly run or the owner retires.
 6. **Own more than one place.** One empty restaurant can sink a co-op with a single tenant. Homes upstairs
-   or several shops spread the risk.
+   or several shops spread the risk. [Homes above the shops](33-shops-below-homes-above.md) are another option.
 
 **Do not use it to rescue a business that cannot pay its way in normal times.** The neighbors would lose
 their savings too.

@@ -1,0 +1,9 @@
+# Inputs for shops below and homes above. Format: name: [value, where it comes from]
+# Homes, loans and costs per home come from economics/housing.yaml.
+home_size:     [1000, "assumed; square feet, a typical two-bedroom apartment"]
+shop_space:    [8000, "assumed; square feet, enough for a restaurant and three or four small shops"]
+shop_rent:     [12.71, "USD per square foot a year, Winston-Salem center, first quarter 2026: http://www.naipt.com/wp-content/uploads/sites/73/NAIPT-Market-Report-RETAIL-2026.pdf. Assumes tenants also pay their share of tax, insurance and upkeep"]
+shop_empty:    [0.10, "share of rent lost. Same report: 9.0% empty in Winston-Salem center. Federal lenders count at least 10% for purchases"]
+landlord:      [0.10, "assumed; management and major repairs, as a share of full rent"]
+empty_bills:   [4.0, "assumed; USD per square foot a year the co-op pays on empty space (tax, insurance, upkeep)"]
+bistro:        [2500, "assumed; square feet for the restaurant"]

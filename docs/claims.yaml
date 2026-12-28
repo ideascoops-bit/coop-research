@@ -150,6 +150,12 @@ claims:
      claim: "In this example new co-op buildings fail the main model's 40% test; older ones pass"}
   - {id: C-88, verdict: conditional, check: paid_off_homes_are_cheaper, where: [docs/32-co-op-housing-budget.md],
      claim: "Once the loan is repaid, co-op homes cost at least 10% less than market rent"}
+  - {id: C-89, verdict: conditional, check: shops_do_not_pay_for_homes_at_first, where: [docs/33-shops-below-homes-above.md],
+     claim: "At Winston-Salem shop rents, shops below co-op homes cut the homes' monthly cost by less than 2% of market rent at first, or raise it"}
+  - {id: C-90, verdict: conditional, check: empty_shops_hurt_homes, where: [docs/33-shops-below-homes-above.md],
+     claim: "If all the shops stay empty, each home in this example pays at least $240 more a month"}
+  - {id: C-91, verdict: conditional, check: paid_off_shops_can_charge_far_less, where: [docs/33-shops-below-homes-above.md, docs/30-keeping-the-neighborhood-bistro.md],
+     claim: "Once the loan is repaid, the co-op can cover its shop costs at less than 30% of market shop rent"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

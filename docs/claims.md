@@ -19,7 +19,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-02 | Co-ops lower the level of living costs once; they do not lower the lasting rate of inflation | Rerun by `verify.py` | [16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-02) |
 | C-33 | The template bylaws have no dissolution, independent audit, conflict-of-interest or quorum clause | Rerun by `verify.py` | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-33) |
 
-## Conditional (32)
+## Conditional (35)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -55,6 +55,9 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-86 | At December 2026 loan rates, co-op homes in Winston-Salem would cost more than market rent at first, even with a 35% loan at 0% | Rerun by `verify.py` | [32-co-op-housing-budget](32-co-op-housing-budget.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-86) |
 | C-87 | In this example new co-op buildings fail the main model's 40% test; older ones pass | Rerun by `verify.py` | [32-co-op-housing-budget](32-co-op-housing-budget.md)<br>[16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-87) |
 | C-88 | Once the loan is repaid, co-op homes cost at least 10% less than market rent | Rerun by `verify.py` | [32-co-op-housing-budget](32-co-op-housing-budget.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-88) |
+| C-89 | At Winston-Salem shop rents, shops below co-op homes cut the homes' monthly cost by less than 2% of market rent at first, or raise it | Rerun by `verify.py` | [33-shops-below-homes-above](33-shops-below-homes-above.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-89) |
+| C-90 | If all the shops stay empty, each home in this example pays at least $240 more a month | Rerun by `verify.py` | [33-shops-below-homes-above](33-shops-below-homes-above.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-90) |
+| C-91 | Once the loan is repaid, the co-op can cover its shop costs at less than 30% of market shop rent | Rerun by `verify.py` | [33-shops-below-homes-above](33-shops-below-homes-above.md)<br>[30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-91) |
 
 ## Sourced (7)
 

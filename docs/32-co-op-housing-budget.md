@@ -82,7 +82,8 @@ one: it has no real building or quote behind it.
 
 - **Buy when prices or rates are low,** and refinance if rates fall.
 - **Buy buildings that would otherwise be sold to investors,** before they need costly repairs.
-- **Put shops below and homes above,** so that a [local bistro](30-keeping-the-neighborhood-bistro.md) shares the costs. Not modeled yet.
+- **Put shops below and homes above,** so that a [local bistro](30-keeping-the-neighborhood-bistro.md) shares the costs. [We modeled this](33-shops-below-homes-above.md): it helps
+  little at first and a lot once the loan is repaid.
 - **Use patient money.** For an older building, a [funder](31-for-funders.md) would need to lend about half the cost at 0% to match
   market rent from the first year.
 
