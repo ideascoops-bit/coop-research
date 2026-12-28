@@ -42,4 +42,7 @@ details{border-top:1.5px solid var(--line);padding:.35rem 0}summary{font-weight:
 .meter{margin-top:1.25rem}.meter div{background:var(--teal);height:2.6rem;border-radius:4px;margin:.3rem 0 1rem}.meter .once{background:var(--brick)}
 footer{background:var(--plum);color:#fff;padding:2rem max(5vw,1rem)}footer a{color:#ffd45e}footer p+p{margin-top:.6rem}
 @media(max-width:46rem){.two,.three,.time .in,.case,.steps li{grid-template-columns:minmax(0,1fr)}.key{grid-template-columns:repeat(2,minmax(0,1fr))}#say{min-height:10.5em}.scene{width:150%;margin-left:-25%}}
-@media print{header nav,.time,.go{display:none}.band{padding:1rem 0}details>*{display:block}}
+.checks{list-style:none;padding:0;margin:0;counter-reset:n}.checks li{border-top:1.5px solid var(--line);padding:1.25rem 0;margin:0;display:grid;gap:.45rem}.checks label{font-size:1.25rem;line-height:1.35;cursor:pointer;display:flex;gap:.75rem;align-items:baseline}
+.checks input{width:1.35rem;height:1.35rem;flex:none;accent-color:var(--teal);transform:translateY(.2rem)}.checks p{margin-left:2.1rem}.checks .story{color:var(--soft)}
+@media print{:root{color-scheme:light}header nav,.time,.go,button{display:none}.band{padding:1rem 0}details>*{display:block}
+.checks li{padding:4px 0;gap:0;break-inside:avoid}.checks label{font-size:10pt;line-height:1.25}.checks input{width:12px;height:12px;transform:none}.checks p{font-size:8.5pt;line-height:1.25;max-width:none}.checks .story a,.checks~.note,body:has(.checks) :is(header,footer){display:none}body:has(.checks) h1{font-size:18pt;max-width:none!important}body:has(.checks) .lead{font-size:9.5pt;margin:.2rem 0;max-width:none}body:has(.checks) .band{padding:0}@page{margin:12mm}}

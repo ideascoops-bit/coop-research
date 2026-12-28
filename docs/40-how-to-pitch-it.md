@@ -30,6 +30,7 @@ Only promise that refund if the money is held safely until you buy. Ask your law
 
 ## Before you walk in
 
+- [ ] Honest answers to [the ten questions about what usually goes wrong](41-what-usually-goes-wrong.md)
 - [ ] A real building, with its rent and costs. [Test it first](34-three-real-buildings.md#a-quick-test-for-any-building)
 - [ ] Pledges from real neighbors. Ten signatures beat any chart
 - [ ] A likely tenant, in writing

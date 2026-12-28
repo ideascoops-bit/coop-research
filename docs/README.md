@@ -95,6 +95,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 36. **[`docs/38-neighbors-who-did-it.md`](38-neighbors-who-did-it.md)**: Neighbors who bought a building, and 14 years of results.
 37. **[`docs/39-casebook.md`](39-casebook.md)**: Real cases from around the world, including failures.
 38. **[`docs/40-how-to-pitch-it.md`](40-how-to-pitch-it.md)**: A two-minute pitch, hard questions and honest answers.
+39. **[`docs/41-what-usually-goes-wrong.md`](41-what-usually-goes-wrong.md)**: Ten checks before buying, each from a real failure or close call.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution

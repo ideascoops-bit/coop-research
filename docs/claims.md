@@ -80,7 +80,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-41 | Ostrom's design principles are well supported for shared natural resources | https://doi.org/10.5751/ES-03704-150438 (abstract read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-41) |
 | C-67 | Worker co-ops last at least as long as ordinary firms, on average | https://institute.coop/sites/default/files/resources/070%202013_Olsen_The%20Relative%20Survival%20of%20Worker%20Cooperatives%20and%20Barriers%20to%20Their%20Creation.pdf and https://docs.iza.org/dp7412.pdf (read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md)<br>[WHY](../WHY.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-67) |
 
-## Untested (22)
+## Untested (23)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -102,6 +102,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-100 | A network of small housing co-ops can run its buildings as cheaply as one large building | None yet | [37-buying-together](37-buying-together.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-100) |
 | C-102 | Being free of debt is the main reason that co-op survived losing its tenant | None yet | [38-neighbors-who-did-it](38-neighbors-who-did-it.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-102) |
 | C-103 | Neighbors do better owning a building than running the shop inside it | None yet | [39-casebook](39-casebook.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-103) |
+| C-104 | Groups that use the ten-question checklist before buying fail less often | None yet | [41-what-usually-goes-wrong](41-what-usually-goes-wrong.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-104) |
 | C-68 | Limiting long-term non-member work stops co-ops turning into ordinary companies | None yet | [18-protective-charter](18-protective-charter.md)<br>[legal-and-bylaws](../kits/workshop/legal-and-bylaws.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-68) |
 | C-42 | Ostrom's principles work equally well for clinics, housing and factories | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-42) |
 | C-43 | Co-ops can greatly reduce inequality peacefully and without political change | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-43) |

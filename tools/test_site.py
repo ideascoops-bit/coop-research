@@ -36,7 +36,7 @@ class SiteTest(unittest.TestCase):
     def test_figures_in_the_text_match_the_data(self):
         d = neic.load()
         f = neic.facts(d)
-        for page in PAGES.values():
+        for page in (PAGES["index.html"], PAGES["pitch.html"]):
             self.assertIn(f"${round(d['cash_2025'], -3):,}", page)
             self.assertIn(f"${f['cost']:,}", page)
         self.assertIn(f"${round(f['share_value'], -1):,.0f}", PAGES["index.html"])

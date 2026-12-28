@@ -180,6 +180,8 @@ claims:
      claim: "Being free of debt is the main reason that co-op survived losing its tenant"}
   - {id: C-103, verdict: untested, where: [docs/39-casebook.md],
      claim: "Neighbors do better owning a building than running the shop inside it"}
+  - {id: C-104, verdict: untested, where: [docs/41-what-usually-goes-wrong.md],
+     claim: "Groups that use the ten-question checklist before buying fail less often"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

@@ -141,6 +141,8 @@ priority because they affect whether the concept is viable.
 - [x] Find a real community that bought a building. (`docs/38-neighbors-who-did-it.md`)
 - [ ] Keep growing the casebook (`docs/cases.yaml`): more countries, and more failures. Leads are listed in `docs/39-casebook.md`.
 - [x] Redesign the website around a true story, with a building calculator, the casebook and a pitch page. (`site/`)
+- [x] Turn the failures into a checklist to use before buying. (`docs/41`, `site/checklist.html`)
+- [ ] Have a real group try the checklist and tell us what is missing.
 - [ ] Ask the Minneapolis co-op to check our page about it.
 - [ ] Recheck early and struggling cases each year.
 - [ ] Ask a housing co-op federation or shared insurer for measured savings, even a private figure.

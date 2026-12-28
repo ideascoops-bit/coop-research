@@ -46,6 +46,7 @@ import scholar_capacity  # noqa: E402
 import budget as workshop  # noqa: E402
 import evidence  # noqa: E402
 import cases  # noqa: E402
+import checklist  # noqa: E402
 import site_data  # noqa: E402
 
 TRAJECTORIES = ROOT / "economics" / "regional" / "trajectories.csv"
@@ -58,6 +59,8 @@ PITCH_DOC = ROOT / "docs" / "12-coop-accelerator-pitch-thesis.md"
 FUND_DOC = ROOT / "docs" / "20-member-investment-fund.md"
 SCHOLAR_DOC = ROOT / "docs" / "24-scholar-capacity.md"
 NEIC_DOC = ROOT / "docs" / "38-neighbors-who-did-it.md"
+CHECKLIST_DOC = ROOT / "docs" / "41-what-usually-goes-wrong.md"
+CHECKLIST_PAGE = ROOT / "site" / "checklist.html"
 CASES_DOC = ROOT / "docs" / "39-casebook.md"
 BUYING_KIT_DOC = ROOT / "kits" / "buying-together" / "comparing.md"
 KIT_DOC = ROOT / "kits" / "workshop" / "budget.md"
@@ -316,6 +319,9 @@ def main():
     check("casebook entries are complete", not cases.problems(casebook), "; ".join(cases.problems(casebook)))
     generated(NEIC_DOC, "neic", neic.results_markdown(record), args.write)
     generated(CASES_DOC, "cases", cases.table(casebook), args.write)
+    checks = checklist.load()
+    generated(CHECKLIST_DOC, "checklist", checklist.markdown(checks), args.write)
+    generated(CHECKLIST_PAGE, "checklist", checklist.page(checks), args.write)
     generated(MODEL_DOC, "results", m.results_markdown(data), args.write)
     generated(LIBRARY_DOC, "network", net.results_markdown(data["network"]), args.write)
     generated(FUND_DOC, "fund", fund.results_markdown(data["fund"], m.central(data)), args.write)
