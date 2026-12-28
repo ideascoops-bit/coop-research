@@ -133,7 +133,8 @@ priority because they affect whether the concept is viable.
 - [ ] Get a survey, flood insurance quote and loan quote for a building like the one in `docs/35`.
 - [x] Recheck running costs in `docs/32`. Raised from $4,400 to $5,500 a home; every result got worse.
 - [ ] Find current running costs for small North Carolina buildings, and for co-ops since 2015.
-- [ ] Check whether running costs really outpace rents over 30 years or more. It decides the long-run saving.
+- [x] Check whether running costs outpace rents over the long run (`docs/36`). Sometimes; the limit is about 1 point a year.
+- [ ] Find long-run cost records for real US housing co-ops.
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay

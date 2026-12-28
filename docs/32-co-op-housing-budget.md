@@ -8,6 +8,7 @@ more, even with a lot of help.
 
 **The later saving is not guaranteed either.** Once the loan is repaid, an older building costs about 10% less than renting if running costs keep rising
 faster than rents, or about 40% less if they rise at the same speed. For a new building, the first case gives no saving at all.
+[Long-run records](36-do-costs-outpace-rents.md) show that both have happened.
 
 > **Corrected on 27 December 2026.** We first used the state's *minimum* running cost, $4,400 a home. Real small buildings spend more, so we now
 > use $5,500, and the real local tax rate. Every result got worse. See [what running costs really are](#what-running-costs-really-are).
@@ -125,7 +126,7 @@ one: it has no real building or quote behind it.
 - **Running costs:** see [the table above](#what-running-costs-really-are).
 - **Repair savings, empty homes, and how fast rents and costs rise:** the
   [state housing agency's rules](https://www.nchfa.com/sites/default/files/2025-11/2026QAP%E2%80%94AppendixG.pdf) for 2026. Lenders use them to be
-  cautious, so having costs outpace rents for 40 years may be too gloomy.
+  cautious, and [long-run records](36-do-costs-outpace-rents.md) fall on both sides of them.
 - **Loan rates:** the middle of the ranges on [one lender's page](https://www.lsglending.com/current-interest-rates/), dated 15 December 2026.
 - **New building, $260,000 a home:** recent projects in nearby Greensboro were reported at about $258,000 to $304,000. We read this in search
   summaries and could not open the articles.

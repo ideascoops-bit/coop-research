@@ -1,0 +1,26 @@
+# How fast rents and apartment running costs have risen. Format: name: [value, where it comes from]
+"New York City, 1990-2024 (after inflation)":
+  years:       [34, "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/03/2026-IE-Study-Final.pdf (page 12)"]
+  rents_start: [100, "index"]
+  rents_end:   [138.2, "same source: rents up 38.2% after inflation, buildings with rent-stabilized homes"]
+  costs_start: [100, "index"]
+  costs_end:   [130.5, "same source: costs up 30.5% after inflation, property tax included"]
+"US affordable buildings, 2010-2021":
+  years:       [11, "yearly medians"]
+  rents_start: [250.986, "US rent index, December 2010, https://fred.stlouisfed.org/series/CUUR0000SEHA"]
+  rents_end:   [355.931, "same series, December 2021"]
+  costs_start: [4125, "USD a home, median, https://calmatters.org/wp-content/uploads/2023/12/2022_novogradacopexreport_ebook.pdf (page 34), without property tax"]
+  costs_end:   [5804, "same source"]
+"US investor-owned apartments, 2001-2019":
+  years:       [18, "June to June"]
+  rents_start: [191.600, "US rent index, June 2001, https://fred.stlouisfed.org/series/CUUR0000SEHA"]
+  rents_end:   [330.648, "same series, June 2019"]
+  costs_rate:  [0.043, "yearly rise, https://www.afire.org/wp-content/uploads/2024/03/Summit_14_Winter2024_New-York-Life.pdf, property tax included"]
+"US investor-owned apartments, 2019-2023":
+  years:       [4, "June to June"]
+  rents_start: [100, "index"]
+  rents_end:   [116, "same source: income up 16%"]
+  costs_rate:  [0.052, "same source"]
+"US apartments, 2024-2025":
+  rents_rate:  [0.027, "income, same buildings in both years, https://naahq.org/news/where-dollar-rent-went-2025"]
+  costs_rate:  [0.046, "same source, property tax included"]
