@@ -58,8 +58,8 @@ The loans run for 25 years. The ordinary part costs 7.5%, which is our guess. Th
 
 ## How thin is it?
 
-Very. The best plan has about $7,500 a year to spare. **One more empty shop at $1,000 a month would wipe that out.** A price of about
-$1.1 million would make the funder's loan alone nearly enough.
+Very. The best plan has about $7,500 a year to spare. **One more empty shop at $1,000 a month would wipe that out.** At a price of
+$1.1 million, the funder's loan alone would be just enough.
 
 Raising rents is the other way to balance it. With an ordinary loan, homes would need to average about $1,200, slightly more than the
 [official two-bedroom rent](https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx) for the area, $1,167 with utilities. That would defeat the purpose for the people
