@@ -16,16 +16,16 @@ for location and future growth, not for today's rent.
 | Homes upstairs | 1 | 2 (after conversion) | 3 (after conversion) |
 | Repairs and conversion (our guess) | $86,400 | $410,400 | $536,180 |
 | Total cost | $811,400 | $1,110,399 | $1,086,180 |
-| Rent left each year after running costs and tax | $26,168 | $34,998 | $51,329 |
+| Rent left each year after running costs and tax | $25,068 | $32,798 | $48,029 |
 | Loan payments each year | $53,966 | $73,852 | $72,241 |
-| **Yearly result** | **-$27,797** | **-$38,854** | **-$20,912** |
-| Yearly result if historic tax credits paid 35% of the works | -$25,786 | -$29,301 | -$8,431 |
-| Yearly result if the whole cost were lent at 0% | -$6,288 | -$9,418 | $7,882 |
-| Price at which it breaks even | $343,000 | $165,000 | $262,000 |
-| Shop rent needed to break even, per square foot a year | $29 | $35 | $22 |
-| Yearly return if bought with no loan at all | 3.2% | 3.2% | 4.7% |
+| **Yearly result** | **-$28,897** | **-$41,054** | **-$24,212** |
+| Yearly result if historic tax credits paid 35% of the works | -$26,886 | -$31,501 | -$11,731 |
+| Yearly result if the whole cost were lent at 0% | -$7,388 | -$11,618 | $4,582 |
+| Price at which it breaks even | $327,000 | $135,000 | $217,000 |
+| Shop rent needed to break even, per square foot a year | $29 | $36 | $23 |
+| Yearly return if bought with no loan at all | 3.1% | 3.0% | 4.4% |
 
-**High Point check:** $230,769 a home. At that cost, homes in the housing budget's older building would start 59% above market rent, or 46% with help.
+**High Point check:** $230,769 a home. At that cost, homes in the housing budget's older building would start 68% above market rent, or 55% with help.
 <!-- real:end -->
 
 The loan covers 75% of the cost at 7.5% over 25 years. Members and funders put in the rest and earn nothing on it.
@@ -45,7 +45,7 @@ The loan covers 75% of the cost at 7.5% over 25 years. Members and funders put i
 2. **More homes above each shop helps.** 705 N. Main Street comes closest because it could hold three homes and costs less per square foot.
 3. **Even free loans don't rescue the Trade Street buildings.** On these figures, only 705 N. Main Street would work if funders lent the whole
    cost at 0%.
-4. **Money without a loan earns a little.** Bought outright, the buildings return about 3% to 5% a year. That could suit a
+4. **Money without a loan earns a little.** Bought outright, the buildings return about 3% to 4% a year. That could suit a
    [patient funder](31-for-funders.md) who cares about the street, but it is less than an ordinary loan costs.
 
 ## This also weakens our housing budget
@@ -56,7 +56,7 @@ The loan covers 75% of the cost at 7.5% over 25 years. Members and funders put i
 the $33 million only in headlines.
 
 At that cost, the "older building" also **fails** the main model's 40% test. So older buildings pass that test only if they
-**already contain homes**. Turning offices into homes can cost nearly as much as building new.
+**already contain homes** and have a funder's help. Turning offices into homes can cost nearly as much as building new.
 
 ## Could tax credits help?
 

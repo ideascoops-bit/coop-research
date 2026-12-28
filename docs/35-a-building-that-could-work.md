@@ -76,7 +76,8 @@ living there now.
 ## What this changes in our other pages
 
 - [The housing budget](32-co-op-housing-budget.md) assumed older apartment buildings cost $150,000 a home. This one supports that, or a little less.
-- It assumed about $4,750 a home for running costs and repairs, plus tax. Here the full bill is about **$8,700 a home**, though that includes the shops. **Our running costs may be too low.**
+- **Its running costs look normal.** The full bill is about $8,700 a home, but that includes the shops and property tax. The homes' share by floor area, without tax, is
+  about $4,900. We [now use $5,500](32-co-op-housing-budget.md#what-running-costs-really-are).
 - [The shops page](33-shops-below-homes-above.md) assumed shop rents of $12.71 a square foot. Here they are about $7. Small towns are cheaper to buy into, but
   shops help less.
 - Shops fill about 38% of the let space here. Federal building loans [allow 25%](33-shops-below-homes-above.md#limits-from-lenders), so they probably would not fit.

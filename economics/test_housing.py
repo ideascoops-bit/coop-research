@@ -25,7 +25,7 @@ class HousingTest(unittest.TestCase):
 
     def test_first_year_by_hand(self):
         x = h.home(self.i, "old", 0.0, 0.0)
-        bills = (4400 + 350 + 1500) / 12
+        bills = (5500 + 350 + 150_000 * 0.01143) / 12
         debt = h.monthly_payment(127_500, 0.06375, 35) + 127_500 * 0.0025 / 12
         self.assertAlmostEqual(x["charge"], (debt + bills + 22_500 * 0.02 / 12) / 0.93 + 120)
 

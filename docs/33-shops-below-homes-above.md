@@ -26,12 +26,12 @@ cover its costs.
 
 | | New building, ordinary loan | New building with help | Older building, ordinary loan | Older building with help |
 |---|---:|---:|---:|---:|
-| Homes only, year 1 | +74% | +37% | +18% | +9% |
-| With shops at market rent, year 1 | +84% | +40% | +18% | +7% |
-| Homes only, year 41 | -14% | -16% | -23% | -24% |
-| With shops at market rent, year 41 | -26% | -29% | -35% | -36% |
-| Homes only, first cheaper | Year 41 | Year 41 | Year 36 | Year 36 |
-| With shops, first cheaper | Year 41 | Year 41 | Year 32 | Year 12 |
+| Homes only, year 1 | +85% | +48% | +26% | +18% |
+| With shops at market rent, year 1 | +96% | +51% | +27% | +16% |
+| Homes only, year 41 | +2% | +0% | -10% | -11% |
+| With shops at market rent, year 41 | -9% | -12% | -22% | -23% |
+| Homes only, first cheaper | Not within 60 years | Not within 60 years | Year 36 | Year 36 |
+| With shops, first cheaper | Year 41 | Year 41 | Year 36 | Year 36 |
 | Extra share per household to pay for the shops | $7,800 | $500 | $4,500 | $500 |
 
 **The lowest shop rent that covers the co-op's costs** (USD per square foot a year; the market pays $12.71):
@@ -53,8 +53,8 @@ Charging a 2,500 square foot restaurant half the market rent would add about **$
 2. **Older buildings suit this better.** New shops need far more rent than this market pays.
 3. **Location matters.** At central Greensboro rents, shops would cut costs from the first year in every case. But in three of the four
    cases, shop income would then be too large a share for the federal loans used here, so a different loan would be needed.
-4. **The year 12 result is fragile.** An older building with help gets cheaper than renting in year 12 instead of year 36, but only by a hair. With
-   20% of the shops empty, it is year 17.
+4. **Shops can tip the balance later.** In this model, new homes never become cheaper than renting on their own. With shops, they do once the loan is
+   repaid, in year 41. That is a long wait.
 5. **Shops need money upfront.** With an ordinary loan, each household would put in thousands more.
 
 ## Helping a bistro costs the homes something

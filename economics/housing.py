@@ -15,6 +15,8 @@ OPTIONS = [("New building, ordinary loan", "new", 0.0, 0.0),
            ("Older building with help", "old", 0.35, 0.0)]
 STRESS = [("As above", {}), ("Loan rates 2 points lower", {"new_rate": 0.0485, "old_rate": 0.0435}),
           ("Loan rates 1 point higher", {"new_rate": 0.0785, "old_rate": 0.0735}),
+          ("Running costs 22% lower, as old studies of co-ops found", {"running_new": 4_290, "running_old": 4_290}),
+          ("Running costs of $7,400, if they rose as fast as reported", {"running_new": 7_400, "running_old": 7_400}),
           ("Building costs 20% more", {"new_cost": 312_000, "old_cost": 180_000}),
           ("Market rent is 15% higher", {"market_rent": 1_532})]
 
@@ -89,6 +91,8 @@ def results_markdown(i):
             ("Compared with market rent, year 1", lambda k, o: f"{now[k]['gap']:+.0%}")]
     rows += [(f"Year {y}", lambda k, o, y=y: f"{home(i, *o, year=y)['gap']:+.0%}") for y in (10, 20, 41)]
     rows.append(("First cheaper than the market", lambda k, o: when(cheaper_from(i, o))))
+    same = dict(i, cost_growth=i["rent_growth"])
+    rows.append(("Year 41, if costs rise no faster than rents", lambda k, o: f"{home(same, *o, year=41)['gap']:+.0%}"))
     for name, f in rows:
         L.append(f"| {name} | " + " | ".join(f(k, o) for k, (_, *o) in enumerate(OPTIONS)) + " |")
     L += ["", f"With an ordinary loan, a new home would have to cost about **{usd(round(affordable_cost(i), -3))}** in all to match market rent from the first year. "

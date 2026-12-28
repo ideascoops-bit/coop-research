@@ -147,9 +147,9 @@ claims:
   - {id: C-86, verdict: conditional, check: coop_homes_dearer_at_first, where: [docs/32-co-op-housing-budget.md],
      claim: "At December 2026 loan rates, co-op homes in Winston-Salem would cost more than market rent at first, even with a 35% loan at 0%"}
   - {id: C-87, verdict: conditional, check: new_homes_fail_the_40_percent_test, where: [docs/32-co-op-housing-budget.md, docs/16-mathematical-model.md],
-     claim: "In this example new co-op buildings fail the main model's 40% test; older ones pass"}
+     claim: "In this example only an older building with a funder's help passes the main model's 40% test; new buildings, and older ones with an ordinary loan, fail"}
   - {id: C-88, verdict: conditional, check: paid_off_homes_are_cheaper, where: [docs/32-co-op-housing-budget.md],
-     claim: "Once the loan is repaid, co-op homes cost at least 10% less than market rent"}
+     claim: "Once the loan is repaid, homes in an older building cost at least 5% less than market rent even if costs outpace rents; homes in a new building do not"}
   - {id: C-89, verdict: conditional, check: shops_do_not_pay_for_homes_at_first, where: [docs/33-shops-below-homes-above.md],
      claim: "At Winston-Salem shop rents, shops below co-op homes cut the homes' monthly cost by less than 2% of market rent at first, or raise it"}
   - {id: C-90, verdict: conditional, check: empty_shops_hurt_homes, where: [docs/33-shops-below-homes-above.md],

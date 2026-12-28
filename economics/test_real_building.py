@@ -13,7 +13,7 @@ class RealBuildingTest(unittest.TestCase):
     def test_first_building_by_hand(self):
         b = self.data["409 N. Trade Street"]
         shop = 12.71 * 2160 * 0.8
-        home = 1332 * 0.93 * 12 - 120 * 12 - 4750
+        home = 1332 * 0.93 * 12 - 120 * 12 - 5850
         tax = 725_000 * 0.01233 / 2
         self.assertAlmostEqual(r.before_loan(b), shop + home - tax)
         total = 725_000 + 20 * 4320

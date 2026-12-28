@@ -26,7 +26,7 @@ shared:
   shop_empty:   [0.10, "from economics/mixed.yaml"]
   home_empty:   [0.07, "from economics/housing.yaml"]
   landlord:     [0.10, "assumed, from economics/mixed.yaml; share of full shop rent"]
-  home_running: [4750, "USD per home a year, running costs and repairs, from economics/housing.yaml"]
+  home_running: [5850, "USD per home a year, running costs and repairs, from economics/housing.yaml"]
   tax:          [0.01233, "2026 rate in the Winston-Salem business improvement district, https://www.co.forsyth.nc.us/Tax/taxrates.aspx. Applied to the asking price; the taxable value may differ. Shop tenants pay their share"]
   repair:       [20, "assumed; USD per square foot for first repairs"]
   conversion:   [150, "assumed; USD per square foot to turn an upper floor into homes"]

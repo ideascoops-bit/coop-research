@@ -131,7 +131,9 @@ priority because they affect whether the concept is viable.
 - [x] Find a building that already has five or more homes above its shops (`docs/35`, Tarboro). It narrowly
       works with a 0% loan and members sharing the managing.
 - [ ] Get a survey, flood insurance quote and loan quote for a building like the one in `docs/35`.
-- [ ] Recheck running costs in `docs/32` against real buildings. The Tarboro bill is higher than assumed.
+- [x] Recheck running costs in `docs/32`. Raised from $4,400 to $5,500 a home; every result got worse.
+- [ ] Find current running costs for small North Carolina buildings, and for co-ops since 2015.
+- [ ] Check whether running costs really outpace rents over 30 years or more. It decides the long-run saving.
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay

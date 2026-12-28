@@ -216,8 +216,9 @@ def claim_checks(data):
         "recycled_gift_goes_further": lambda: funder.places(gift)["places"] > 2 * funder.places(gift, False)["places"],
         "ownership_helps_in_every_season": lambda: all(own > private for private, own in seasons),
         "coop_homes_dearer_at_first": lambda: all(housing.home(homes, *o)["gap"] > 0 for _, *o in housing.OPTIONS),
-        "new_homes_fail_the_40_percent_test": lambda: premium[0] > 0.40 and premium[1] > 0.40 > premium[2] > premium[3],
-        "paid_off_homes_are_cheaper": lambda: all(housing.home(homes, *o, year=41)["gap"] < -0.10 for _, *o in housing.OPTIONS),
+        "new_homes_fail_the_40_percent_test": lambda: min(premium[:3]) > 0.40 > premium[3],
+        "paid_off_homes_are_cheaper": lambda: (all(housing.home(homes, *o, year=41)["gap"] < -0.05 for _, *o in housing.OPTIONS[2:])
+                                               and all(housing.home(homes, *o, year=41)["gap"] >= 0 for _, *o in housing.OPTIONS[:2])),
         "shops_do_not_pay_for_homes_at_first": lambda: all(mixed.building(both, *o)["help"] < 0.02 * both["market_rent"] for _, *o in housing.OPTIONS),
         "empty_shops_hurt_homes": lambda: all(mixed.building(dict(both, shop_empty=1.0), *o)["help"] < -240 for _, *o in housing.OPTIONS),
         "paid_off_shops_can_charge_far_less": lambda: all(mixed.shops(both, *o, year=41)["cost_rent"] < 0.3 * both["shop_rent"] * (1 + both["rent_growth"]) ** 40 for _, *o in housing.OPTIONS),
