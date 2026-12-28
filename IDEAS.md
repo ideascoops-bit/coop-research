@@ -20,6 +20,7 @@ An idea that is set aside can come back when someone finds something new.
 | Idea | What we know so far | What would help |
 |---|---|---|
 | Members share responsibility when care goes wrong | Blocking lawsuits is unlikely to be fair or lawful. [Early honesty, quick help and mediation](docs/open-health-coop/legal/05-when-care-goes-wrong.md) look better | A malpractice lawyer and an insurer |
+| Neighbors own the walls of the local bistro | [It helps if they buy early and keep eating there](docs/30-keeping-the-neighborhood-bistro.md). Not enough alone in a crisis like 2020 | Real rent and price for one restaurant |
 | Start with one doctor and 200 families already signed up | Needs about [$219,000 instead of $1.7 million](docs/29-opening-the-clinic.md), but leaves little spare | Families willing to pledge, and a doctor |
 | Healthier places, not only better clinics | [Good trials support parts of it](docs/28-healthy-places-informed-members.md). Savings are not proven | A public health researcher |
 | Every member learns how the clinic works | Patient-led boards do better with [real leadership roles](docs/28-healthy-places-informed-members.md#do-members-run-clinics-well). We drafted [a session](kits/clinic/know-your-clinic.md) | A group to try it and tell us what was confusing |

@@ -34,6 +34,7 @@ dependencies: everything in step 1 comes before step 2.
 | 3 | Culinary and artisan guild | Common charter and protective rules, Open accounting and verification | partial | open | open | open | open | Shared-kitchen budget from an existing operator |
 | 3 | Parent and educator childcare | Common charter and protective rules, Open accounting and verification | partial | open | open | open | open | Show how it survives on margins under 1% without subsidy |
 | 4 | Cost-rent and limited-equity housing | Common charter and protective rules, Open accounting and verification, Member investment fund | partial | open | open | open | open | One real building budget with a dated loan quote |
+| 4 | Community-owned shops and restaurants | Common charter and protective rules, Open accounting and verification, Member investment fund | partial | partial | open | partial | open | Real rent, price and loan quotes for one street |
 | 4 | Worker-owned firms and industrial guild | Common charter and protective rules, Open accounting and verification, Member investment fund | partial | partial | open | open | open | Accounts from 20 existing worker-owned firms |
 | 4 | Education trust | Common charter and protective rules, Open accounting and verification, Health co-op | partial | open | open | open | open | Fund whole commitments, not single years (F-006) |
 | 4 | French overlay | Common charter and protective rules, Open accounting and verification, Health co-op | partial | partial | open | open | open | Resolve the surplus rules with French counsel (F-011) |
@@ -44,6 +45,7 @@ dependencies: everything in step 1 comes before step 2.
 | Open accounting and verification | Member investment fund, Federation, shared reserve and audit |
 | Member investment fund | Cost-rent and limited-equity housing, Worker-owned firms and industrial guild |
 | Cost-rent and limited-equity housing | Parent and educator childcare, Education trust |
+| Community-owned shops and restaurants | Culinary and artisan guild, Worker-owned firms and industrial guild, Cost-rent and limited-equity housing |
 | Worker-owned firms and industrial guild | Cost-rent and limited-equity housing, Federation, shared reserve and audit |
 | Federation, shared reserve and audit | Cost-rent and limited-equity housing, Worker-owned firms and industrial guild, Health co-op, Agrarian commons, Culinary and artisan guild, Parent and educator childcare |
 | Health co-op | Parent and educator childcare, Education trust |

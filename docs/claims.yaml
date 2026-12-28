@@ -132,6 +132,14 @@ claims:
      claim: "A co-op linking homes, food and care makes members healthier at lower cost"}
   - {id: C-76, verdict: untested, where: [docs/28-healthy-places-informed-members.md, kits/clinic/know-your-clinic.md],
      claim: "Teaching members how the clinic runs leads to better decisions and fewer disputes"}
+  - {id: C-80, verdict: conditional, check: premises_no_saving_at_first, where: [docs/30-keeping-the-neighborhood-bistro.md],
+     claim: "Neighbors who buy restaurant premises at today's price cannot charge much less rent at first"}
+  - {id: C-81, verdict: conditional, check: premises_paid_off_doubles_safety, where: [docs/30-keeping-the-neighborhood-bistro.md],
+     claim: "Once neighbors have repaid the loan, a restaurant can survive more than twice the fall in customers"}
+  - {id: C-82, verdict: conditional, check: premises_not_enough_alone, where: [docs/30-keeping-the-neighborhood-bistro.md],
+     claim: "Free rent alone would not carry an average restaurant through a year like 2020"}
+  - {id: C-83, verdict: sourced, source: "https://cdn.paris.fr/paris/2025/10/30/2025-dae-170-gqiN.pdf (city council paper read 2026-12-27; not an independent evaluation)", where: [docs/30-keeping-the-neighborhood-bistro.md],
+     claim: "A Paris city company bought 215 shop premises to keep local shops, and most of the city's money came back"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

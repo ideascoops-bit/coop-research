@@ -119,6 +119,10 @@ priority because they affect whether the concept is viable.
 - [ ] **F-003:** Find someone who runs a direct primary care clinic to check `docs/29`,
       especially how fast it fills and the cost of cover for an absent doctor.
 - [ ] Get the first outside review of any claim (`REVIEW.md`).
+- [ ] Get real rent, price and loan figures for one restaurant (`docs/30`), and look for a city
+      neighborhood where residents already own a restaurant's premises.
+- [ ] Build the housing budget: North Carolina rules, federal co-op loans (90% of cost, up to 40
+      years) and local building costs of about $258,000 to $304,000 a home are found; still need rents and a dated rate.
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay

@@ -19,7 +19,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-02 | Co-ops lower the level of living costs once; they do not lower the lasting rate of inflation | Rerun by `verify.py` | [16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-02) |
 | C-33 | The template bylaws have no dissolution, independent audit, conflict-of-interest or quorum clause | Rerun by `verify.py` | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-33) |
 
-## Conditional (24)
+## Conditional (27)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -47,8 +47,11 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-77 | Growing the US clinic to 1,000 families takes more than $1 million, even with 200 founding families | Rerun by `verify.py` | [29-opening-the-clinic](29-opening-the-clinic.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-77) |
 | C-78 | Adding doctors gradually, with founding families, cuts the money needed to open | Rerun by `verify.py` | [29-opening-the-clinic](29-opening-the-clinic.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-78) |
 | C-79 | A full one-doctor clinic covers its bills and needs less than half the money of a four-doctor one | Rerun by `verify.py` | [29-opening-the-clinic](29-opening-the-clinic.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-79) |
+| C-80 | Neighbors who buy restaurant premises at today's price cannot charge much less rent at first | Rerun by `verify.py` | [30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-80) |
+| C-81 | Once neighbors have repaid the loan, a restaurant can survive more than twice the fall in customers | Rerun by `verify.py` | [30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-81) |
+| C-82 | Free rent alone would not carry an average restaurant through a year like 2020 | Rerun by `verify.py` | [30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-82) |
 
-## Sourced (6)
+## Sourced (7)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -56,6 +59,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-26 | Surplus a SCIC places in indivisible reserves is deductible from corporate tax | https://bofip.impots.gouv.fr (CGI art. 209 VIII, via search summary); document 14 cites 209-0 A instead | [14-eu-fr-professional-and-investor-framework](14-eu-fr-professional-and-investor-framework.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-26) |
 | C-73 | Changing neighborhoods and daily habits can improve health | https://doi.org/10.1001/jamanetworkopen.2018.0298 and https://doi.org/10.1056/NEJMoa012512 (abstracts read 2026-12-26) | [28-healthy-places-informed-members](28-healthy-places-informed-members.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-73) |
 | C-74 | Low-income patients on clinic boards go with lower margins only when they hold no leadership roles | https://pmc.ncbi.nlm.nih.gov/articles/PMC5590748/ (abstract read 2026-12-26; one observational study, 2002-2007) | [28-healthy-places-informed-members](28-healthy-places-informed-members.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-74) |
+| C-83 | A Paris city company bought 215 shop premises to keep local shops, and most of the city's money came back | https://cdn.paris.fr/paris/2025/10/30/2025-dae-170-gqiN.pdf (city council paper read 2026-12-27; not an independent evaluation) | [30-keeping-the-neighborhood-bistro](30-keeping-the-neighborhood-bistro.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-83) |
 | C-41 | Ostrom's design principles are well supported for shared natural resources | https://doi.org/10.5751/ES-03704-150438 (abstract read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-41) |
 | C-67 | Worker co-ops last at least as long as ordinary firms, on average | https://institute.coop/sites/default/files/resources/070%202013_Olsen_The%20Relative%20Survival%20of%20Worker%20Cooperatives%20and%20Barriers%20to%20Their%20Creation.pdf and https://docs.iza.org/dp7412.pdf (read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md)<br>[WHY](../WHY.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-67) |
 

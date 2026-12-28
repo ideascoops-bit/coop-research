@@ -35,6 +35,13 @@ blueprints:
     helps: [childcare, education]
     gates: {design: partial, budget: open, law: open, data: open, pilot: open}
     next: One real building budget with a dated loan quote
+  - id: premises
+    name: Community-owned shops and restaurants
+    docs: [docs/30-keeping-the-neighborhood-bistro.md]
+    needs: [charter, ledger, member-capital]
+    helps: [culinary, worker-firms, housing]
+    gates: {design: partial, budget: partial, law: open, data: partial, pilot: open}
+    next: Real rent, price and loan quotes for one street
   - id: worker-firms
     name: Worker-owned firms and industrial guild
     docs: [docs/05-sector-legal-overlays.md, kits/workshop/README.md]
