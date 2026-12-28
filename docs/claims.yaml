@@ -186,8 +186,10 @@ claims:
      claim: "Cecosesola, a Venezuelan co-op network, links food markets, savings, funerals and a hospital for more than 100,000 families"}
   - {id: C-106, verdict: untested, where: [docs/42-a-town-like-a-food-forest.md],
      claim: "Several kinds of co-op linked in one town do more for its people than the same co-ops working alone"}
-  - {id: C-107, verdict: untested, where: [docs/42-a-town-like-a-food-forest.md, docs/31-for-funders.md],
-     claim: "Rent from one community-owned street can pay for the next one"}
+  - {id: C-107, verdict: untested, where: [docs/43-how-one-building-helps-the-next.md, docs/31-for-funders.md],
+     claim: "Rent from one community-owned street of shops can pay for the next one"}
+  - {id: C-108, verdict: sourced, source: "https://www.syndikat.org/solidartransfer/ (read 2026-12-27; the network's own figures)", where: [docs/43-how-one-building-helps-the-next.md],
+     claim: "In Germany's Mietshäuser Syndikat, 170 house projects paid €450,000 in 2022 into shared funds that help new projects start"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

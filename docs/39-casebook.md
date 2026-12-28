@@ -5,7 +5,7 @@
 **Please do not read this as a success rate.** Working projects write reports, and failed ones often leave no trace. We also went looking for good examples. So the closures below matter more than their number suggests.
 
 <!-- cases:start -->
-**52 cases:** 36 working, 4 too soon to say, 4 in trouble, 8 closed.
+**54 cases:** 37 working, 5 too soon to say, 4 in trouble, 8 closed.
 
 ### Shops
 
@@ -23,6 +23,7 @@
 | **Renaissance Community Cooperative**, Greensboro, North Carolina, US | 1,300 members opened a grocery store where a chain had left | Closed after just over two years. Sales never came near the forecast, and one funder had put in over $1.5 million | Closed | [Its own figures](https://nonprofitquarterly.org/the-ballad-of-the-rcc-or-nice-try-now-try-again/) |
 | **The Black Lion**, Skelton-on-Ure, England | Villagers bought their closed pub for £240,000, did it up with volunteers and rented it to a couple | The pub closed after six months, in May 2026. The group hopes to find another use for the building | Closed | [News report](https://www.bbc.com/news/articles/ce8pq1qmm73o) |
 | **The Globe Inn bid**, Milverton, England | Villagers tried to raise £580,000 to buy their pub | They never bought it. A £300,000 grant bid failed, and people who had bought shares were being refunded in 2025 | Closed | [News report](https://www.wellington-today.co.uk/news/community-society-admits-defeat-in-effort-to-save-milvertons-globe-inn-pub-765075) |
+| **Watlington Community Property**, Watlington, England | Residents are buying High Street shops to rent out fairly, and plan to use rents toward more | Raised its minimum of £180,355 by December 2026, and was still buying its first building | Too soon to say | [Its own figures](https://watlingtoncpt.org.uk/) |
 
 ### Homes
 
@@ -43,6 +44,7 @@
 | **New York's low-income co-ops**, New York, US | The city handed many abandoned buildings to the people living in them | About 1,200 co-ops in 2019. About a tenth needed serious help, and many others had been lost to foreclosure | Working | [News report](https://nextcity.org/urbanist-news/a-lifeline-for-preserving-limited-equity-co-ops-in-new-york) |
 | **Mehr als wohnen**, Zurich, Switzerland | A housing co-op built a new quarter with a nursery, a kindergarten, workshops and shared rooms | Within weeks of opening, residents had started more than a dozen groups. One became a vegetable co-op | Working | [Study or official](https://www.bwo.admin.ch/dam/fr/sd-web/IxcYews0USu-/mehralswohnen_report3_Web.pdf) |
 | **Care Home project**, Kerala, India | Local co-ops gave part of their profits and their skills to rebuild homes after the 2018 floods | 2,000 homes built, in a project led by the state government | Working | [News report](https://www.inkl.com/news/2-000-houses-built-under-care-home) |
+| **National Building Fund**, Denmark | When a non-profit home's loan is paid off, the rent stays the same and the extra goes into a shared fund | Set up in the 1960s, it helps pay for new homes and repairs. The law requires the payments | Working | [Its own figures](https://www.housingeurope.eu/the-national-building-fund/) |
 
 ### Money
 

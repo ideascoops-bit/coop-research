@@ -30,7 +30,7 @@ People who restore dry land, such as the farmers in [Andrew Millison's films](ht
 ## Who gives what to whom
 
 <!-- ecosystem:start -->
-**17 links between 9 kinds of co-op.** Real examples with a co-op or other community-owned group: 15. Works, but not with a co-op that we know of: 1. Still only our idea: 1.
+**18 links between 9 kinds of co-op.** Real examples with a co-op or other community-owned group: 16. Works, but not with a co-op that we know of: 1. Still only our idea: 1.
 
 | From | To | What passes between them | Real example |
 |---|---|---|---|
@@ -45,6 +45,7 @@ People who restore dry land, such as the farmers in [Andrew Millison's films](ht
 | Homes | Learning | Rooms among the homes become a nursery and a kindergarten | [Mehr als wohnen, Zurich: nursery, kindergarten and after-school care on site](https://www.bwo.admin.ch/dam/fr/sd-web/IxcYews0USu-/mehralswohnen_report3_Web.pdf) |
 | Clinic | Homes | A hospital tells the landlord about a child with asthma, and damp gets fixed | Not a co-op: [Walsall, England: 93 children helped in a year, and 18 homes sent for a damp survey. The landlord is a housing association, not a co-op](https://www.insidehousing.co.uk/insight/how-a-walsall-social-landlord-is-fast-tracking-damp-repairs-for-children-with-asthma-82319) |
 | Food forest | Clinic | Doctors prescribe fresh food, and growers supply it | [Arizona, US: a growers' food hub ran a trial for eight people in 2025, then planned one for 20 hospital patients](https://coppercourier.com/local/arizona-farmers-coop-produce/) |
+| Homes | Shared savings | Older houses pay a little of their rent to help new ones start | [Mietshäuser Syndikat, Germany: 170 house projects paid in €450,000 in 2022](https://www.syndikat.org/solidartransfer/) |
 | Main street | Shared savings | Rent pays back the loan, and the money helps the next street | Our idea |
 | Workshop | Main street | Waste plastic becomes benches for the town square | [Creando Conciencia, Argentina: a recycling co-op makes park benches and tables from plastic lumber](https://worldcrunch.com/green-or-gone-1/in-argentina-recycling-household-trash-into-design-treasures) |
 | Home builders | Homes | Local co-ops help build homes for people who lost theirs | [Kerala, India: co-ops gave money and skills to a state project that built 2,000 homes after the 2018 floods](https://www.inkl.com/news/2-000-houses-built-under-care-home) |
@@ -54,7 +55,7 @@ People who restore dry land, such as the farmers in [Andrew Millison's films](ht
 
 **Do not add these up into one working town.** Each example comes from a different place, and most joined two kinds of co-op, not nine. Some are tiny, such as the trial for eight people in Arizona. We checked that each one exists, not how well it works.
 
-**The missing link matters most.** We have not found a street whose rents clearly paid for the next street. In our picture, that is how the pond refills. In Minneapolis, the second building was sold in 2025 [with no overall gain](38-neighbors-who-did-it.md). [Our funder model](31-for-funders.md) shows how it could work, not that it does.
+**The pond can refill, but slowly.** In Germany, older houses pay a little of their rent to help new ones start. It covers only a small part of what a new house costs. We have not found a street of shops that does the same. [See how one building helps the next](43-how-one-building-helps-the-next.md).
 
 ## Networks that already work
 

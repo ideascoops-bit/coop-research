@@ -144,7 +144,9 @@ priority because they affect whether the concept is viable.
 - [x] Turn the failures into a checklist to use before buying. (`docs/41`, `site/checklist.html`)
 - [x] Show the whole system, not one building: co-ops that feed each other. (`docs/42`, `site/index.html`)
 - [x] Find real examples for the links in `docs/ecosystem.yaml`. 15 of 17 found.
-- [ ] Find a community-owned building whose rents paid for the next one, and a co-op landlord that works with a clinic or hospital.
+- [x] Find out whether rents from one building help the next. Yes for homes, slowly. (`docs/43`)
+- [ ] Find a street of shops whose rents helped buy the next one. Check Watlington, England, again in late 2027.
+- [ ] Find a co-op landlord that works with a clinic or hospital.
 - [ ] Have a real group try the checklist and tell us what is missing.
 - [ ] Ask the Minneapolis co-op to check our page about it.
 - [ ] Recheck early and struggling cases each year.
