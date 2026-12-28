@@ -41,6 +41,7 @@ Each model is a short Python file. Its inputs are in a separate file with their 
 | Would three real buildings work? | `python3 economics/real_building.py` | [`real_building.yaml`](economics/real_building.yaml) | [34](docs/34-three-real-buildings.md) |
 | Could a co-op buy a real building with 11 homes? | `python3 economics/tarboro.py` | [`tarboro.yaml`](economics/tarboro.yaml) | [35](docs/35-a-building-that-could-work.md) |
 | Do running costs outpace rents? | `python3 economics/longrun.py` | [`longrun.yaml`](economics/longrun.yaml) | [36](docs/36-do-costs-outpace-rents.md) |
+| Does buying together keep costs down? | `python3 economics/buying.py` | [`buying.yaml`](economics/buying.yaml) | [37](docs/37-buying-together.md) |
 | Can a worker-owned workshop pay its way? | `python3 kits/workshop/budget.py` | [`budget.yaml`](kits/workshop/budget.yaml) | [Kit](kits/workshop/budget.md) |
 
 First run `pip install -r requirements.txt`. To check everything at once, run `python3 verify.py`.

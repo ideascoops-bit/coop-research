@@ -135,6 +135,8 @@ priority because they affect whether the concept is viable.
 - [ ] Find current running costs for small North Carolina buildings, and for co-ops since 2015.
 - [x] Check whether running costs outpace rents over the long run (`docs/36`). Sometimes; the limit is about 1 point a year.
 - [ ] Find long-run cost records for real US housing co-ops.
+- [x] Look for co-ops and nonprofits that buy together (`docs/37`). Real examples exist; measured savings for housing do not.
+- [ ] Ask a housing co-op federation or shared insurer for measured savings, even a private figure.
 - [ ] Get a malpractice insurance quote for four family doctors in North Carolina. This could
       also settle most of F-001.
 - [ ] **F-011:** Have French cooperative counsel confirm whether a SCIC may pay

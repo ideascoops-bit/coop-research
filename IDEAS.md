@@ -45,6 +45,7 @@ An idea that is set aside can come back when someone finds something new.
 |---|---|
 | New co-op apartments are cheaper from day one | At today's loan rates [they cost far more at first](docs/32-co-op-housing-budget.md). Older buildings come closer |
 | Shop rent will pay for the homes above | [Not in the early years](docs/33-shops-below-homes-above.md), and empty shops make the homes dearer. It helps once the loan is repaid |
+| Make every co-op buy through one body | [Ontario tried it](docs/37-buying-together.md), and members were said to be paying more. Joining should be a choice |
 | Members give up the right to sue the co-op | It could leave injured people with nothing, and may not hold up in court. Counsel still needs to confirm |
 | Doctors insure themselves from day one | The fund is [empty when it is needed most](docs/malpractice-funding-review-brief.md) |
 | Four doctors for the French clinic | It needed [one or two](docs/13-eu-fr-expat-health-coop-model.md) |

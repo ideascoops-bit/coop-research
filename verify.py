@@ -32,6 +32,7 @@ import french_budget  # noqa: E402
 import us_budget  # noqa: E402
 import us_opening  # noqa: E402
 import premises  # noqa: E402
+import buying  # noqa: E402
 import funder  # noqa: E402
 import housing  # noqa: E402
 import longrun  # noqa: E402
@@ -63,6 +64,7 @@ MIXED_DOC = ROOT / "docs" / "33-shops-below-homes-above.md"
 REAL_DOC = ROOT / "docs" / "34-three-real-buildings.md"
 TARBORO_DOC = ROOT / "docs" / "35-a-building-that-could-work.md"
 LONGRUN_DOC = ROOT / "docs" / "36-do-costs-outpace-rents.md"
+BUYING_DOC = ROOT / "docs" / "37-buying-together.md"
 CLAIMS_DOC = ROOT / "docs" / "claims.md"
 REVIEWS = {"holds up", "is wrong", "depends"}
 UNITS_DOC = ROOT / "docs" / "22-open-verification.md"
@@ -172,6 +174,7 @@ def claim_checks(data):
     both = mixed.load()
     real = real_building.load().values()
     town = tarboro.load()
+    pooled = list(buying.savings(buying.load()).values())
     history = [longrun.gap(row) for row in longrun.load().values()]
     premium = [housing.home(homes, *o)["gap"] / (1 - p["housing_opex"]) for _, *o in housing.OPTIONS]
     seasons = [funder.hard_times(gift, *s) for s in gift["seasons"].values()]
@@ -231,6 +234,8 @@ def claim_checks(data):
         "tarboro_works_with_both_kinds_of_help": lambda: 0 < tarboro.result(town, True, 0.5)["yearly"] < 10_000,
         "costs_do_not_always_outpace_rents": lambda: min(history) < 0 and max(history) > 0.01,
         "older_homes_need_costs_kept_in_check": lambda: 0.010 < longrun.most_costs_can_outpace(homes, housing.OPTIONS[3][1:]) < 0.015,
+        "buying_together_alone_is_a_small_help": lambda: 0.02 < pooled[1] < pooled[2] < 0.10,
+        "small_buildings_cost_more_to_run": lambda: pooled[3] > 0.20,
         "french_plan_loses_money": lambda: french_budget.budget(france, "as_written")["left"] < 0,
         "french_survives_rising_costs": lambda: all(r["left_rising"] > 0 for r in french_budget.ten_years(france)),
         "french_right_sized_balances": lambda: french_budget.budget(france, "right_sized")["left"] > 0,
@@ -314,6 +319,7 @@ def main():
     generated(REAL_DOC, "real", real_building.results_markdown(real_building.load()), args.write)
     generated(TARBORO_DOC, "tarboro", tarboro.results_markdown(tarboro.load()), args.write)
     generated(LONGRUN_DOC, "longrun", longrun.results_markdown(longrun.load(), housing.load()), args.write)
+    generated(BUYING_DOC, "buying", buying.results_markdown(buying.load(), housing.load()), args.write)
     generated(CLAIMS_DOC, "claims", claims_table(), args.write)
     generated(UNITS_DOC, "units", evidence.table(), args.write)
     generated(LIBRARY_DOC, "blueprints", blueprint_tables(), args.write)
@@ -331,6 +337,7 @@ def main():
               ("real building tests", [sys.executable, "economics/test_real_building.py"], ROOT),
               ("Tarboro tests", [sys.executable, "economics/test_tarboro.py"], ROOT),
               ("long-run cost tests", [sys.executable, "economics/test_longrun.py"], ROOT),
+              ("buying together tests", [sys.executable, "economics/test_buying.py"], ROOT),
               ("housing tests", [sys.executable, "economics/test_housing.py"], ROOT),
               ("French budget tests", [sys.executable, "economics/test_french_budget.py"], ROOT),
               ("workshop budget tests", [sys.executable, "kits/workshop/test_budget.py"], ROOT),

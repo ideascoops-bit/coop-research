@@ -123,6 +123,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 32. **[`docs/34-three-real-buildings.md`](docs/34-three-real-buildings.md)**: Real asking prices, and a quick test for any building.
 33. **[`docs/35-a-building-that-could-work.md`](docs/35-a-building-that-could-work.md)**: Eleven homes above shops, for sale, and what it would take.
 34. **[`docs/36-do-costs-outpace-rents.md`](docs/36-do-costs-outpace-rents.md)**: The question that decides whether co-op homes end up cheaper.
+35. **[`docs/37-buying-together.md`](docs/37-buying-together.md)**: Who has tried it, what it saved, and how to start.
 25. **[`docs/claims.yaml`](docs/claims.yaml)**: Each major claim and how well it is established.
 26. **`feedback/`**: Shareable external reviews, findings, and follow-up records.
 

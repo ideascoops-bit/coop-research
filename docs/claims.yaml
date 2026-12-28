@@ -168,6 +168,12 @@ claims:
      claim: "Apartment running costs rose no faster than rents in two of five records checked, and more than 1 point a year faster in the other three"}
   - {id: C-97, verdict: conditional, check: older_homes_need_costs_kept_in_check, where: [docs/36-do-costs-outpace-rents.md, docs/32-co-op-housing-budget.md],
      claim: "If rents rise 3.3% a year, an older co-op building with help is cheaper than renting by year 41 only if costs rise less than about 1.3 points faster"}
+  - {id: C-98, verdict: conditional, check: buying_together_alone_is_a_small_help, where: [docs/37-buying-together.md],
+     claim: "If housing co-ops saved what hospital buying groups did, their running costs would fall by 3% to 9%"}
+  - {id: C-99, verdict: conditional, check: small_buildings_cost_more_to_run, where: [docs/37-buying-together.md],
+     claim: "US affordable buildings of 200 to 500 homes cost over 20% less a home to run than those of up to 50, without utilities"}
+  - {id: C-100, verdict: untested, where: [docs/37-buying-together.md],
+     claim: "A network of small housing co-ops can run its buildings as cheaply as one large building"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

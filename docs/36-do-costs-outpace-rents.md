@@ -47,12 +47,12 @@ monthly cost drops below market rent.
 
 ## What a co-op can do about costs
 
-- **Insurance** was the fastest-rising cost for large US landlords, up 156% in the four years to 2023. Buying cover together with other co-ops may help.
+- **Insurance** was the fastest-rising cost for large US landlords, up 156% in the four years to 2023. [Buying together with other co-ops](37-buying-together.md) may help a little.
 - **Maintenance** done on time costs less than emergencies. A repair fund belongs in the budget from the first day.
 - **Management** can be shared among members, as in [the Tarboro example](35-a-building-that-could-work.md).
 - **Property tax** is mostly outside a co-op's control. Some places tax permanently affordable homes at a lower value; ask locally.
 
-None of these savings has been tested here.
+[The next page](37-buying-together.md) tests buying together. The others are untested.
 
 ## Limits of the evidence
 

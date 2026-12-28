@@ -19,7 +19,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-02 | Co-ops lower the level of living costs once; they do not lower the lasting rate of inflation | Rerun by `verify.py` | [16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-02) |
 | C-33 | The template bylaws have no dissolution, independent audit, conflict-of-interest or quorum clause | Rerun by `verify.py` | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-33) |
 
-## Conditional (41)
+## Conditional (43)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -64,6 +64,8 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-95 | The Tarboro building would narrowly pay its way if a funder lent 35% at 0% and members did half the managing | Rerun by `verify.py` | [35-a-building-that-could-work](35-a-building-that-could-work.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-95) |
 | C-96 | Apartment running costs rose no faster than rents in two of five records checked, and more than 1 point a year faster in the other three | Rerun by `verify.py` | [36-do-costs-outpace-rents](36-do-costs-outpace-rents.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-96) |
 | C-97 | If rents rise 3.3% a year, an older co-op building with help is cheaper than renting by year 41 only if costs rise less than about 1.3 points faster | Rerun by `verify.py` | [36-do-costs-outpace-rents](36-do-costs-outpace-rents.md)<br>[32-co-op-housing-budget](32-co-op-housing-budget.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-97) |
+| C-98 | If housing co-ops saved what hospital buying groups did, their running costs would fall by 3% to 9% | Rerun by `verify.py` | [37-buying-together](37-buying-together.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-98) |
+| C-99 | US affordable buildings of 200 to 500 homes cost over 20% less a home to run than those of up to 50, without utilities | Rerun by `verify.py` | [37-buying-together](37-buying-together.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-99) |
 
 ## Sourced (7)
 
@@ -77,7 +79,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-41 | Ostrom's design principles are well supported for shared natural resources | https://doi.org/10.5751/ES-03704-150438 (abstract read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-41) |
 | C-67 | Worker co-ops last at least as long as ordinary firms, on average | https://institute.coop/sites/default/files/resources/070%202013_Olsen_The%20Relative%20Survival%20of%20Worker%20Cooperatives%20and%20Barriers%20to%20Their%20Creation.pdf and https://docs.iza.org/dp7412.pdf (read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md)<br>[WHY](../WHY.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-67) |
 
-## Untested (19)
+## Untested (20)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -96,6 +98,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-72 | Telling members about mistakes early and offering quick help reduces lawsuits at a small co-op clinic | None yet | [05-when-care-goes-wrong](open-health-coop/legal/05-when-care-goes-wrong.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-72) |
 | C-75 | A co-op linking homes, food and care makes members healthier at lower cost | None yet | [28-healthy-places-informed-members](28-healthy-places-informed-members.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-75) |
 | C-76 | Teaching members how the clinic runs leads to better decisions and fewer disputes | None yet | [28-healthy-places-informed-members](28-healthy-places-informed-members.md)<br>[know-your-clinic](../kits/clinic/know-your-clinic.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-76) |
+| C-100 | A network of small housing co-ops can run its buildings as cheaply as one large building | None yet | [37-buying-together](37-buying-together.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-100) |
 | C-68 | Limiting long-term non-member work stops co-ops turning into ordinary companies | None yet | [18-protective-charter](18-protective-charter.md)<br>[legal-and-bylaws](../kits/workshop/legal-and-bylaws.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-68) |
 | C-42 | Ostrom's principles work equally well for clinics, housing and factories | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-42) |
 | C-43 | Co-ops can greatly reduce inequality peacefully and without political change | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-43) |
