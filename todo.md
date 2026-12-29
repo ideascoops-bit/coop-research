@@ -123,7 +123,8 @@ priority because they affect whether the concept is viable.
 - [ ] Get the first outside review of any claim (`REVIEW.md`).
 - [x] Write the source page for the kitchen video. (`docs/videos/kitchen.md`)
 - [ ] Make the videos in the order set out in `TASKS.md`.
-- [ ] Write source pages for the Minneapolis and food forest videos.
+- [x] Write the source page for the food forest video. (`docs/videos/food-forest.md`)
+- [ ] Write the source page for the Minneapolis video, once the co-op replies.
 - [ ] Get real rent, price and loan figures for one restaurant (`docs/30`), and look for a city
       neighborhood where residents already own a restaurant's premises.
 - [x] Build the first housing budget (`docs/32`). Result: dearer than renting at first.

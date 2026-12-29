@@ -8,6 +8,7 @@ from what you give them, so a short, checked page leaves less room for mistakes.
 | They couldn't cook at home, so they bought a kitchen | [kitchen.md](kitchen.md) | Ready to make |
 | Who owns the walls? Saving the neighborhood bistro | [bistro.md](bistro.md) | Ready to make |
 | The building that almost works: homes above, shops below | [almost.md](almost.md) | Ready to make |
+| What if a town grew like a forest? | [food-forest.md](food-forest.md) | Ready to make |
 | You can help, and you don't need to code | [contribute.md](contribute.md) | Script ready. Record it yourself |
 
 ## Steps
