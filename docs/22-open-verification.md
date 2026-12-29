@@ -73,7 +73,7 @@ From [`work-units.yaml`](work-units.yaml), with the most important first:
 3. Add one file under [`evidence/`](../evidence/README.md).
 4. Run `python3 verify.py` and open a pull request.
 
-**A prompt to start with:**
+**Prefer a guided start?** Use one of the [AI helpers](../skills/README.md). Or use this prompt:
 
 > Help me answer this question: [paste the question]. List up to five primary sources with
 > links. For each one, give the exact sentence or table that answers it, and say what it

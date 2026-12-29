@@ -26,6 +26,7 @@ and tell us what holds up and what does not.
 | Start something | [Kit: a worker-owned workshop](kits/workshop/README.md) (first draft) |
 | Cut costs with other co-ops | [Kit: five small co-ops buying together](kits/buying-together/README.md) (first draft) |
 | Fund something that lasts | [What your money could do](docs/31-for-funders.md) |
+| Do research with an AI assistant, no coding needed | [Four AI helpers](skills/README.md) |
 | Check our work, or prove us wrong | [How to review a claim or a model](REVIEW.md) |
 | Help | [Pick an open question](docs/22-open-verification.md) |
 

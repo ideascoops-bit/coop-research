@@ -1,0 +1,45 @@
+# AI Helpers for This Research
+
+**You do not need to be an engineer.** Each helper is a plain text file that teaches an AI assistant how to do one job for this project,
+in the same careful way each time. Read any of them before you use it.
+
+| Helper | What it does | Say something like |
+|---|---|---|
+| [Check a claim](check-a-claim/SKILL.md) | Tests one of our claims and prepares a public review | "Help me check claim C-114" |
+| [Find a real case](find-a-real-case/SKILL.md) | Researches a co-op or community-owned place, including failures | "Find a co-op in my region that closed" |
+| [Test a local idea](test-a-local-idea/SKILL.md) | Asks questions, does the sums, and names the risks | "Our only grocery is closing. Could we buy it?" |
+| [Make a video page](make-a-video-page/SKILL.md) | Turns a guide into a short, checked page for a video | "Make a video page from the bistro guide" |
+
+## Use one
+
+**In Claude, on the web or desktop.** This [works on free accounts too](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+1. Download a helper from [our website](https://ideascoops-bit.github.io/coop-research/skills.html).
+2. In Settings, under Capabilities, turn on code execution and file creation.
+3. Open [your skills](https://claude.ai/customize/skills/yours). Choose **Add**, then **Upload skill**, and pick the file. Menu names change from time to time.
+4. Start a new chat and say what you want.
+5. To share the result, open the link the helper gives you, paste it in, and send. **You need a free [GitHub](https://github.com/signup) account for this step only.**
+
+**In another AI assistant.** Skills are an [open format](https://agentskills.io/) that many tools can read. If yours cannot, paste the text of the file
+into a new chat and say "Follow these instructions".
+
+**In Claude Code,** open this repository. The helpers are already there. Type `/check-a-claim`, for example.
+
+## What they will not do
+
+- They do not post or send anything. You read the result, then you submit it.
+- They do not replace opening the source yourself. **AI can sound sure and be wrong.**
+- They do not give legal, tax, medical or investment advice.
+- Your conversation goes to the company that runs your AI assistant. Leave out private details.
+
+## Do they work?
+
+**We do not know yet.** We checked that the files follow the format and that their links into this project work. Nobody outside the project has tried them.
+
+The idea comes partly from [gstack](https://github.com/garrytan/gstack), a set of skills for software work by Garry Tan, who runs Y Combinator. His project
+tests its skills against plain AI and publishes the results, including where it found no clear benefit. **We want to do the same.** Try a job with a helper and
+without it, then [tell us which was better](https://github.com/ideascoops-bit/coop-research/issues/new?template=idea.md).
+
+## Make a better one
+
+Change a file, or add a folder with a `SKILL.md`. Keep the shared rules at the end. Then run `python3 verify.py --write`.

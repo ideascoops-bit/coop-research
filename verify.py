@@ -51,6 +51,7 @@ import cases  # noqa: E402
 import ecosystem  # noqa: E402
 import checklist  # noqa: E402
 import site_data  # noqa: E402
+import skills  # noqa: E402
 
 TRAJECTORIES = ROOT / "economics" / "regional" / "trajectories.csv"
 MODEL_DOC = ROOT / "docs" / "16-mathematical-model.md"
@@ -301,7 +302,7 @@ def verify_claims(data):
 
 def verify_links():
     broken = []
-    for path in [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"), *(ROOT / "feedback").glob("*.md"), *(ROOT / "kits").rglob("*.md")]:
+    for path in [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"), *(ROOT / "feedback").glob("*.md"), *(ROOT / "kits").rglob("*.md"), *(ROOT / "skills").rglob("*.md")]:
         for target in re.findall(r"\]\(([^)#\s]+)(?:#[^)]*)?\)", path.read_text(encoding="utf-8")):
             if not re.match(r"[a-z]+:", target) and not (path.parent / target).exists():
                 broken.append(f"{path.relative_to(ROOT)} -> {target}")
@@ -336,6 +337,11 @@ def main():
     check("links in the living town are complete", not ecosystem.problems(town), "; ".join(ecosystem.problems(town)))
     check("website town matches its data", TOWN_DATA.exists() and TOWN_DATA.read_text(encoding="utf-8") == ecosystem.script(town), "run --write")
     generated(TOWN_DOC, "ecosystem", ecosystem.table(town), args.write)
+    helpers = skills.load()
+    if args.write:
+        skills.publish(helpers)
+    check("AI helpers follow the format and their links work", not skills.problems(helpers), "; ".join(skills.problems(helpers)))
+    check("downloadable AI helpers match", skills.published() == helpers, "run --write")
     checks = checklist.load()
     generated(CHECKLIST_DOC, "checklist", checklist.markdown(checks), args.write)
     generated(CHECKLIST_PAGE, "checklist", checklist.page(checks), args.write)
@@ -387,6 +393,7 @@ def main():
               ("French budget tests", [sys.executable, "economics/test_french_budget.py"], ROOT),
               ("buying kit tests", [sys.executable, "kits/buying-together/test_compare.py"], ROOT),
               ("workshop budget tests", [sys.executable, "kits/workshop/test_budget.py"], ROOT),
+              ("AI helper tests", [sys.executable, "tools/test_skills.py"], ROOT),
               ("evidence rule tests", [sys.executable, "tools/test_evidence.py"], ROOT)]
     if args.elixir:
         suites.append(("Elixir tests", ["mix", "test"], ROOT / "coop_network"))

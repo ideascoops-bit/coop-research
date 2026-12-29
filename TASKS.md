@@ -37,6 +37,11 @@ For the channel:
 - [ ] One real group, to try the [ten-question checklist](docs/41-what-usually-goes-wrong.md).
 - [ ] A housing co-op federation, for real running costs and savings.
 
+## Try the AI helpers
+
+- [ ] Add [Test a local idea](skills/README.md) to Claude, and try it on a real place you care about.
+- [ ] Ask two friends who are not engineers to try one. Watch where they get stuck.
+
 ## Experts to find
 
 Nothing here should handle real money before these are done.

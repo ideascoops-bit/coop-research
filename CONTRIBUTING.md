@@ -31,6 +31,9 @@ We actively seek contributions across four main domains:
 ### Review a Claim or a Model
 - Say whether it holds up, is wrong, or depends, and how you checked. Start with [`REVIEW.md`](REVIEW.md).
 
+### Use an AI Helper
+- [Four small helpers](skills/README.md) guide an AI assistant through checking a claim, finding a case, testing an idea or making a video page. No coding needed.
+
 ### Share an Idea
 - Add any idea, at any stage, to [`IDEAS.md`](IDEAS.md) or an issue. No proof is needed to start.
   Evidence comes later, before an idea goes into a plan.
