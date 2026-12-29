@@ -14,6 +14,7 @@ It noticed that the number is for the food markets. Far fewer families share the
 - [ ] The [Join in page](https://ideascoops-bit.github.io/coop-research/skills.html) is live, and the download works.
 - [ ] **Do the whole thing once without recording.** Menus change, and AI gives a different answer each time. Fix the script to match what you see.
 - [ ] Open [the claims list](../claims.md) and [the source for C-105](https://rightlivelihood.org/2022-announcement/l3/) in two tabs. Find "100,000 families benefit from these fairs".
+- [ ] Check that the claim the AI quotes matches the one on the website. AI tools sometimes read an older saved copy.
 - [ ] Close other tabs, turn off notifications, and hide your email address and chat history.
 - [ ] Make the text on your screen large.
 

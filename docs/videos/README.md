@@ -15,9 +15,11 @@ from what you give them, so a short, checked page leaves less room for mistakes.
 
 These are for videos made with an AI tool. The last one in the table is a screen recording with its own steps.
 
-1. Give the tool **only** the source page.
+1. Start a **new, empty notebook**, and give the tool **only** the source page. Older documents left in a notebook will end up in the video.
 2. Paste in the instructions at the bottom of that page.
 3. Watch the result with the page open. **Check every number and every "always", "proves" or "guarantees".**
-4. Fix mistakes by making it again, or by adding a correction on screen.
-5. Go through the [publishing checklist](../26-media-checklist.md).
-6. Add the video link to the table above.
+4. Check that the chapter titles match what is said, and that any real person or dispute is described fairly, with both sides.
+5. Keep it private on YouTube until it is checked. YouTube makes a transcript you can compare with the page.
+6. Fix mistakes by making it again, or by adding a correction on screen.
+7. Go through the [publishing checklist](../26-media-checklist.md).
+8. Add the video link to the table above.

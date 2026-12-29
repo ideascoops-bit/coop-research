@@ -60,7 +60,7 @@ People who restore dry land, such as the farmers in [Andrew Millison's films](ht
 ## Networks that already work
 
 **Cecosesola, Venezuela.** It began with funeral cover in 1967. It then ran the city's buses, until the local government seized its property and most of the fleet was destroyed. **So it used the buses it had left to sell vegetables.** Today its food markets
-serve about 100,000 families, [according to the prize that honored it](https://rightlivelihood.org/2022-announcement/l3/). The network also runs savings, funerals and a hospital that charges about half the price of private ones.
+serve about 100,000 families, [according to the prize that honored it](https://rightlivelihood.org/2022-announcement/l3/). The network also runs savings, funerals and a hospital where surgery costs about half what private hospitals charge.
 Fewer people use some of these: it says [26,000 families](https://cecosesola.org/author/vargaslizeth59/) share its funeral fund. It pays for almost everything itself.
 
 **Mondragon, Spain.** Its co-ops started a bank, share part of their profits and find work for each other's members. When its large co-op Fagor collapsed in 2013, [more than half of the worker-members moved to sister co-ops](https://cleo.rutgers.edu/wp-content/uploads/2020/02/Inter-Cooperation-Mechanisms-in-Mondragon-Managing-the-Crisis-of-Fagor-ElectrodomEsticos.pdf).
