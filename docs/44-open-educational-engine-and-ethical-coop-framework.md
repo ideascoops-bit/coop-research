@@ -4,7 +4,7 @@
 > startup costs are examples, not findings. The tax, health and food-law parts need a professional in each place.
 > We proofread it on 2026-12-28. [See what changed and why](#what-we-corrected).
 
-Across modern economies, aspiring entrepreneurs, small farmers, independent clinicians, and artisan producers face a structural barrier to entry. Developing an independent enterprise—whether a small-scale farm restaurant, a direct primary care clinic, or an artisan culinary business—can require a large upfront payment for equipment, permits, and premises. Our working guess is \$250,000 to over \$500,000, and we do not yet have a source for it. This capital wall is not a sign that people lack talent or dedication. In our view, part of the cause is that many rules and lenders are set up with larger firms in mind.
+Across modern economies, aspiring entrepreneurs, small farmers, independent clinicians, and artisan producers face a structural barrier to entry. Developing an independent enterprise—whether a small-scale farm restaurant, a direct primary care clinic, or an artisan culinary business—can require a large upfront payment for equipment, permits, and premises. For a small food kitchen, [we estimate about \$30,000 to \$240,000](45-what-a-shared-kitchen-costs.md). Clinics and restaurants with seating can cost more, and we do not have a sourced figure for a farm restaurant yet. This capital wall is not a sign that people lack talent or dedication. In our view, part of the cause is that many rules and lenders are set up with larger firms in mind.
 
 When individuals possess transformative ideas and a willingness to perform rigorous work but lack institutional capital, society suffers a profound loss of innovation and resilience. To dismantle these barriers, the open-source software movement, multi-stakeholder cooperative legal structures, and educational media platforms can work together as one ecosystem. By organizing open-source technical specifications, legal templates, and educational media into an accessible public repository, communities can empower resource-constrained creators to build self-sustaining, democratically governed parallel institutions.
 
@@ -44,7 +44,7 @@ To maximize reach and accessibility, the repository content can be translated in
 To translate technical repository documentation into engaging public media, the educational video pipeline is organized into three targeted playlist tracks:
 
 1. **Track I: Dismantling Overhead Walls via Shared Infrastructure**
-   * *Focus*: How shared commercial kitchens, direct primary care MSOs, and cooperative equipment pools could replace much of a large upfront cost with monthly dues. Someone still has to pay for the shared kitchen or clinic first.
+   * *Focus*: How shared commercial kitchens, direct primary care MSOs, and cooperative equipment pools could replace much of a large upfront cost with monthly dues. Someone still has to pay for the shared kitchen or clinic first, and [some shared kitchens have failed](45-what-a-shared-kitchen-costs.md).
    * *Key Deliverable*: Step-by-step video walkthroughs showing how 1-to-2 person micro-businesses share a licensed kitchen, commercial ovens, and marketing platforms without surrendering brand ownership. Some places still require each business to hold its own permit.
 
 2. **Track II: Legal Defense Safe Harbors & Regulatory Navigations**
@@ -224,8 +224,8 @@ This document came in as a draft. Its ideas and structure are the same. We chang
 | Workers alone share the 35%, but later workers and experts do | Now both, in every place |
 | Subchapter T is a non-profit basis | It is a set of tax rules for co-ops |
 | The Farm-to-Consumer Legal Defense Fund is a 501(c)(3) | It says it is a 501(c)(4) |
-| Startup costs of \$250,000 to over \$500,000 | No source yet, so marked as a guess |
+| Startup costs of \$250,000 to over \$500,000 | Too high for a small food kitchen, which we now estimate at about \$30,000 to \$240,000. No source yet for a farm restaurant |
 | Ethical groups survive downturns at "far higher" rates | Some studies favor co-ops, but none we have shows that ethics is the cause |
 | Millions of Isha volunteers work without coercion | Published counts differ widely, and some complaints are disputed, so the claim is gone |
 
-**Still to check:** the French rules in the law itself, not only a summary; Sadhguru's exact words, because we could not open his foundation's pages; and what a shared kitchen really costs. [Tell us what else is wrong](../REVIEW.md).
+**Still to check:** the French rules in the law itself, not only a summary; Sadhguru's exact words, because we could not open his foundation's pages; and what a farm restaurant really costs. [Tell us what else is wrong](../REVIEW.md).

@@ -199,7 +199,13 @@ claims:
   - {id: C-112, verdict: untested, where: [docs/44-open-educational-engine-and-ethical-coop-framework.md],
      claim: "Co-ops whose members see each other as an extension of themselves spend less on rules, disputes and administration"}
   - {id: C-113, verdict: untested, where: [docs/44-open-educational-engine-and-ethical-coop-framework.md],
-     claim: "Starting a farm restaurant, direct care clinic or small food business alone needs $250,000 to over $500,000"}
+     claim: "Starting a farm restaurant or direct care clinic alone needs $250,000 to over $500,000"}
+  - {id: C-114, verdict: conditional, check: sharing_beats_building_part_time, where: [docs/45-what-a-shared-kitchen-costs.md],
+     claim: "At $25 an hour, sharing a kitchen costs less than having your own for a small food business that needs fewer than about 20 hours a week"}
+  - {id: C-115, verdict: conditional, check: shared_kitchen_needs_members, where: [docs/45-what-a-shared-kitchen-costs.md],
+     claim: "A 3,000 square foot shared kitchen charging $25 an hour needs about 15 members using it 10 hours a week if a loan pays for the building work, or 8 if grants do"}
+  - {id: C-116, verdict: untested, where: [docs/45-what-a-shared-kitchen-costs.md],
+     claim: "Shared kitchens owned by their users last longer than those owned by investors or charities"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

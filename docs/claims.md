@@ -19,7 +19,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-02 | Co-ops lower the level of living costs once; they do not lower the lasting rate of inflation | Rerun by `verify.py` | [16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-02) |
 | C-33 | The template bylaws have no dissolution, independent audit, conflict-of-interest or quorum clause | Rerun by `verify.py` | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-33) |
 
-## Conditional (45)
+## Conditional (47)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -68,6 +68,8 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-99 | US affordable buildings of 200 to 500 homes cost over 20% less a home to run than those of up to 50, without utilities | Rerun by `verify.py` | [37-buying-together](37-buying-together.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-99) |
 | C-109 | If buildings pay as Germany's shared houses really do, fewer than 10 ten-year-old buildings can fund one small start a year, but a whole house a year takes over 700 | Rerun by `verify.py` | [43-how-one-building-helps-the-next](43-how-one-building-helps-the-next.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-109) |
 | C-110 | If average rents were between 4 and 7 euros per square meter a month, the German network collected between 35% and 55% of what its rule would raise in full in 2022 | Rerun by `verify.py` | [43-how-one-building-helps-the-next](43-how-one-building-helps-the-next.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-110) |
+| C-114 | At $25 an hour, sharing a kitchen costs less than having your own for a small food business that needs fewer than about 20 hours a week | Rerun by `verify.py` | [45-what-a-shared-kitchen-costs](45-what-a-shared-kitchen-costs.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-114) |
+| C-115 | A 3,000 square foot shared kitchen charging $25 an hour needs about 15 members using it 10 hours a week if a loan pays for the building work, or 8 if grants do | Rerun by `verify.py` | [45-what-a-shared-kitchen-costs](45-what-a-shared-kitchen-costs.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-115) |
 
 ## Sourced (10)
 
@@ -84,7 +86,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-41 | Ostrom's design principles are well supported for shared natural resources | https://doi.org/10.5751/ES-03704-150438 (abstract read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-41) |
 | C-67 | Worker co-ops last at least as long as ordinary firms, on average | https://institute.coop/sites/default/files/resources/070%202013_Olsen_The%20Relative%20Survival%20of%20Worker%20Cooperatives%20and%20Barriers%20to%20Their%20Creation.pdf and https://docs.iza.org/dp7412.pdf (read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md)<br>[WHY](../WHY.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-67) |
 
-## Untested (27)
+## Untested (28)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -110,7 +112,8 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-106 | Several kinds of co-op linked in one town do more for its people than the same co-ops working alone | None yet | [42-a-town-like-a-food-forest](42-a-town-like-a-food-forest.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-106) |
 | C-107 | Rent from one community-owned street of shops can pay for the next one | None yet | [43-how-one-building-helps-the-next](43-how-one-building-helps-the-next.md)<br>[31-for-funders](31-for-funders.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-107) |
 | C-112 | Co-ops whose members see each other as an extension of themselves spend less on rules, disputes and administration | None yet | [44-open-educational-engine-and-ethical-coop-framework](44-open-educational-engine-and-ethical-coop-framework.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-112) |
-| C-113 | Starting a farm restaurant, direct care clinic or small food business alone needs $250,000 to over $500,000 | None yet | [44-open-educational-engine-and-ethical-coop-framework](44-open-educational-engine-and-ethical-coop-framework.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-113) |
+| C-113 | Starting a farm restaurant or direct care clinic alone needs $250,000 to over $500,000 | None yet | [44-open-educational-engine-and-ethical-coop-framework](44-open-educational-engine-and-ethical-coop-framework.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-113) |
+| C-116 | Shared kitchens owned by their users last longer than those owned by investors or charities | None yet | [45-what-a-shared-kitchen-costs](45-what-a-shared-kitchen-costs.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-116) |
 | C-68 | Limiting long-term non-member work stops co-ops turning into ordinary companies | None yet | [18-protective-charter](18-protective-charter.md)<br>[legal-and-bylaws](../kits/workshop/legal-and-bylaws.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-68) |
 | C-42 | Ostrom's principles work equally well for clinics, housing and factories | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-42) |
 | C-43 | Co-ops can greatly reduce inequality peacefully and without political change | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-43) |

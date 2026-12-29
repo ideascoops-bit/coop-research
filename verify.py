@@ -38,6 +38,7 @@ import compare  # noqa: E402
 import neic  # noqa: E402
 import funder  # noqa: E402
 import seed  # noqa: E402
+import kitchen  # noqa: E402
 import housing  # noqa: E402
 import longrun  # noqa: E402
 import mixed  # noqa: E402
@@ -79,6 +80,7 @@ MIXED_DOC = ROOT / "docs" / "33-shops-below-homes-above.md"
 REAL_DOC = ROOT / "docs" / "34-three-real-buildings.md"
 TARBORO_DOC = ROOT / "docs" / "35-a-building-that-could-work.md"
 LONGRUN_DOC = ROOT / "docs" / "36-do-costs-outpace-rents.md"
+KITCHEN_DOC = ROOT / "docs" / "45-what-a-shared-kitchen-costs.md"
 SEED_DOC = ROOT / "docs" / "43-how-one-building-helps-the-next.md"
 BUYING_DOC = ROOT / "docs" / "37-buying-together.md"
 CLAIMS_DOC = ROOT / "docs" / "claims.md"
@@ -183,6 +185,7 @@ def claim_checks(data):
     invested = m.simulate(data, p, 0.0025)[-1]
     france = french_budget.load()
     rule = seed.load()
+    cook = kitchen.load()
     us = us_budget.load()
     opening = us_opening.load()
     bistro = premises.load()
@@ -254,6 +257,8 @@ def claim_checks(data):
         "buying_together_alone_is_a_small_help": lambda: 0.02 < pooled[1] < pooled[2] < 0.10,
         "small_buildings_cost_more_to_run": lambda: pooled[3] > 0.20,
         "seed_rule_starts_but_does_not_buy": lambda: seed.needed(rule, rule["stake"], 10) < 10 and seed.needed(rule, rule["house"], 10) > 700,
+        "sharing_beats_building_part_time": lambda: all(kitchen.even_hours(cook, cost) > 19 for _, cost in kitchen.options(cook)),
+        "shared_kitchen_needs_members": lambda: 13 < kitchen.members_needed(cook) < 16 and kitchen.members_needed(cook, 1.0) < 9,
         "seed_rule_collects_about_half": lambda: all(0.35 < seed.kept(dict(rule, rent=r)) < 0.55 for r in (4.0, rule["rent"], 7.0)),
         "french_plan_loses_money": lambda: french_budget.budget(france, "as_written")["left"] < 0,
         "french_survives_rising_costs": lambda: all(r["left_rising"] > 0 for r in french_budget.ten_years(france)),
@@ -352,6 +357,7 @@ def main():
     generated(REAL_DOC, "real", real_building.results_markdown(real_building.load()), args.write)
     generated(TARBORO_DOC, "tarboro", tarboro.results_markdown(tarboro.load()), args.write)
     generated(LONGRUN_DOC, "longrun", longrun.results_markdown(longrun.load(), housing.load()), args.write)
+    generated(KITCHEN_DOC, "kitchen", kitchen.results_markdown(kitchen.load()), args.write)
     generated(SEED_DOC, "seed", seed.results_markdown(seed.load()), args.write)
     generated(BUYING_DOC, "buying", buying.results_markdown(buying.load(), housing.load()), args.write)
     generated(BUYING_KIT_DOC, "buying-kit", compare.results_markdown(compare.load()), args.write)
@@ -372,6 +378,7 @@ def main():
               ("real building tests", [sys.executable, "economics/test_real_building.py"], ROOT),
               ("Tarboro tests", [sys.executable, "economics/test_tarboro.py"], ROOT),
               ("long-run cost tests", [sys.executable, "economics/test_longrun.py"], ROOT),
+              ("shared kitchen tests", [sys.executable, "economics/test_kitchen.py"], ROOT),
               ("seed rule tests", [sys.executable, "economics/test_seed.py"], ROOT),
               ("buying together tests", [sys.executable, "economics/test_buying.py"], ROOT),
               ("Minneapolis tests", [sys.executable, "economics/test_neic.py"], ROOT),

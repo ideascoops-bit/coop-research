@@ -5,7 +5,7 @@
 **Please do not read this as a success rate.** Working projects write reports, and failed ones often leave no trace. We also went looking for good examples. So the closures below matter more than their number suggests.
 
 <!-- cases:start -->
-**54 cases:** 37 working, 5 too soon to say, 4 in trouble, 8 closed.
+**58 cases:** 37 working, 6 too soon to say, 5 in trouble, 10 closed.
 
 ### Shops
 
@@ -91,6 +91,10 @@
 | **Fagor and Mondragon**, Spain | A large worker co-op making home appliances collapsed in 2013 | The firm was lost, but 92% of its worker-members had a new job or early retirement within about three years, helped by sister co-ops | Closed | [Study or official](https://cleo.rutgers.edu/wp-content/uploads/2020/02/Inter-Cooperation-Mechanisms-in-Mondragon-Managing-the-Crisis-of-Fagor-ElectrodomEsticos.pdf) |
 | **SEWA co-op federation**, Gujarat, India | Informal women workers run their own co-ops, including a bank | 300,000 women in 106 co-ops in 2017. The federation itself did not yet cover its own costs | Working | [Its own figures](https://www.ilo.org/resource/article/sewa-cooperative-federation-india-towards-self-reliance) |
 | **Creando Conciencia**, Benavídez, Argentina | People who lost their jobs after 2001 started a recycling co-op | About 40 partners in 2016, making park benches and tables from plastic lumber | Working | [News report](https://worldcrunch.com/green-or-gone-1/in-argentina-recycling-household-trash-into-design-treasures) |
+| **Cooperative Workers Shared Kitchen (CCTC)**, Chicago, US | Street vendors formed a co-op and bought the kitchen they had been renting | Paid $150,000 in 2021 with a loan for the full price. In late 2024 it was still signing up customers | Too soon to say | [News report](https://nextcity.org/urbanist-news/these-street-vendors-needed-a-kitchen-so-they-bought-one) |
+| **Fork Food Lab**, South Portland, Maine, US | A nonprofit shared kitchen moved into a building eight times larger | Filed for bankruptcy in April 2026 to reduce its debts, while staying open for its 80 or more members | In trouble | [News report](https://mainebiz.biz/article/fork-food-lab-files-for-chapter-11-protection-gets-courts-green-light-to-meet-payroll/) |
+| **Pilotworks**, New York and other cities, US | An investor-backed company ran shared kitchens for new food businesses | Closed in 2018 with a few hours' notice to 175 businesses. Not a co-op, but a warning | Closed | [News report](https://thecounter.org/major-food-incubator-closes-suddenly-leaves-175-companies-kitchenless/) |
+| **DSAL Community Kitchen**, San Leandro, California, US | A charity rented low-cost kitchen space to more than 100 small food businesses | Lost $20,000 a month for three years and closed in July 2025 | Closed | [News report](https://www.cbsnews.com/sanfrancisco/news/san-leandro-dsal-community-kitchen-closure-food-entrepreneurs-impacted) |
 
 ### Care
 
