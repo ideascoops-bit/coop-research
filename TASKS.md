@@ -26,6 +26,8 @@ Make one at a time. Watch each one with its source page open, and check every nu
 For the channel:
 
 - [ ] Create the YouTube channel, and choose its name and picture.
+- [ ] Invite two or three people to [make a video with us](docs/videos/join.md). Ask people you already know first.
+- [ ] When someone sends a video, watch it to the end before you link to it or upload it.
 - [ ] Go through the [publishing checklist](docs/26-media-checklist.md) for each video.
 - [ ] Watch the three older recordings in `docs/assets/`, and fix or drop the points the checklist lists. *The Third Way* is the closest to ready.
 - [ ] Add each video's link to the [video table](docs/videos/README.md), then to `WHY.md` and the website.

@@ -34,6 +34,9 @@ We actively seek contributions across four main domains:
 ### Use an AI Helper
 - [Four small helpers](skills/README.md) guide an AI assistant through checking a claim, finding a case, testing an idea or making a video page. No coding needed.
 
+### Make a Video
+- Take one of our [ready scripts](docs/videos/join.md) and make your own version, in any language or style. Share it on your channel or ours.
+
 ### Share an Idea
 - Add any idea, at any stage, to [`IDEAS.md`](IDEAS.md) or an issue. No proof is needed to start.
   Evidence comes later, before an idea goes into a plan.

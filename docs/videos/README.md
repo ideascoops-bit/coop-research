@@ -1,11 +1,13 @@
 # Making Videos
 
+**Want to make one?** Anyone can. [Start here](join.md).
+
 Each video starts from one short source page here, not from the whole repository. AI tools such as Google's NotebookLM work
 from what you give them, so a short, checked page leaves less room for mistakes.
 
 | Video | Source page | State |
 |---|---|---|
-| They couldn't cook at home, so they bought a kitchen | [kitchen.md](kitchen.md) | Ready to make |
+| They couldn't cook at home, so they bought a kitchen | [kitchen.md](kitchen.md) | First version made, not published yet. More versions welcome |
 | Who owns the walls? Saving the neighborhood bistro | [bistro.md](bistro.md) | Ready to make |
 | The building that almost works: homes above, shops below | [almost.md](almost.md) | Ready to make |
 | What if a town grew like a forest? | [food-forest.md](food-forest.md) | Ready to make |

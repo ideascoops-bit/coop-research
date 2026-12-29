@@ -63,10 +63,16 @@ The plans and the maths are free. Check them, change them, and tell us where we 
 
 ## Instructions to paste into the tool
 
-> Make a warm, plain-spoken video for a general audience. Use only this source. Start with the street vendors and say that the
-> story comes from news reports. Keep every number exactly as written, and say that the costs come from a model. Include "What goes wrong" and
-> "What we do not know". Do not say the idea is proven or guaranteed. Do not show the faces of real people or claim that a picture shows the real
-> kitchen. Do not suggest that anyone can invest now. Do not mention political parties. End with the question about the best food you have ever eaten.
+> Make a warm, plain-spoken video of three to five minutes for people who cook well enough to sell their food but cannot afford a kitchen. Use only this source. Do not
+> add facts, names, numbers or laws from anywhere else.
+>
+> Follow this order: 1. The Chicago street vendors. Say that the story comes from news reports. 2. Why share. Say that the costs come from a model. 3. What goes wrong:
+> all three examples and the 2023 survey, and say that the Maine kitchen planned to stay open. 4. The five steps. 5. What we do not know. 6. End with the question about the best food you have ever eaten.
+>
+> Keep every number exactly as written, and do not make new ones. Use everyday words. Do not say the idea is proven or guaranteed, or that it removes all costs or risks.
+> Say that permit rules differ from place to place. Do not suggest that anyone can invest. Do not mention political parties. Do not show the faces of real people, or claim that a picture shows the real kitchen.
+
+*We used a version of these instructions for our first video, and it kept every number right.*
 
 ## Title and description
 
