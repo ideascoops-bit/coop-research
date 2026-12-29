@@ -9,6 +9,7 @@ This one works best as a real person showing real steps. Do not make it with an 
 - [ ] The [Join in page](https://ideascoops-bit.github.io/coop-research/skills.html) is live, and the download works.
 - [ ] **Do the whole thing once without recording.** Menus change, so fix the script if yours look different.
 - [ ] Pick a real case that is not in the [casebook](../39-casebook.md) yet. One you know from your own area is best.
+- [ ] Know the test results: [this helper showed no clear benefit over plain AI](../../skills/results/README.md). Do not say it gives better answers. *Check a claim* is the one that did.
 - [ ] Close other tabs, turn off notifications, and hide your email address and chat history.
 - [ ] Make the text on your screen large.
 

@@ -3,6 +3,7 @@
 
     python3 tools/skills.py
 """
+import json
 import re
 from pathlib import Path
 
@@ -41,6 +42,23 @@ def problems(skills, root=ROOT):
             if not (root / ".github" / "ISSUE_TEMPLATE" / form).exists():
                 bad.append(f"{name}: form {form} does not exist")
     return bad
+
+
+def results_markdown():
+    """How often judges preferred the answer made with a helper."""
+    data = json.loads((ROOT / "skills" / "results" / "results.json").read_text(encoding="utf-8"))
+    names = {"claim": "Check a claim: a wrong number we planted", "known": "Real case: one already in our casebook", "new": "Real case: Dorchester Food Co-op",
+             "fresh": "Real case: Mandela Grocery *(new job)*", "idea": "Local idea: buy the grocery store", "pub": "Local idea: buy the village pub *(new job)*"}
+    rows = ["| Job | Round 1: helper preferred | Round 2, after we improved two helpers | Time: plain, then helper |", "|---|---:|---:|---:|"]
+    for job, name in names.items():
+        cells = []
+        for r in (1, 2):
+            votes = [p["better"] for p in data["preferences"] if p["round"] == r and p["job"] == job]
+            cells.append(f"{votes.count('helper')} of {len(votes)}" if votes else "not run")
+        last = max(a["round"] for a in data["answers"] if a["job"] == job)
+        times = [sorted(a["seconds"] for a in data["answers"] if a["round"] == last and a["job"] == job and bool(a["helper"]) == h)[1] for h in (False, True)]
+        rows.append(f"| {name} | {cells[0]} | {cells[1]} | {times[0]}s, {times[1]}s |")
+    return "\n".join(rows) + "\n"
 
 
 def published():

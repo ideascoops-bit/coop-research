@@ -341,6 +341,7 @@ def main():
     if args.write:
         skills.publish(helpers)
     check("AI helpers follow the format and their links work", not skills.problems(helpers), "; ".join(skills.problems(helpers)))
+    generated(ROOT / "skills" / "results" / "README.md", "results", skills.results_markdown(), args.write)
     check("downloadable AI helpers match", skills.published() == helpers, "run --write")
     checks = checklist.load()
     generated(CHECKLIST_DOC, "checklist", checklist.markdown(checks), args.write)

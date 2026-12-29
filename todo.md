@@ -156,7 +156,8 @@ priority because they affect whether the concept is viable.
 - [ ] Check how Fork Food Lab comes out of bankruptcy.
 - [x] Make AI helpers that people who are not engineers can use. (`skills/`, `site/skills.html`)
 - [ ] Find a way for people without a GitHub account to send us their findings.
-- [ ] Test each AI helper against plain AI on the same jobs, and publish the results, including any losses.
+- [x] Test the AI helpers against plain AI and publish the results, including losses. (`skills/results/`)
+- [ ] Ask people, not AI, to compare the helpers. Then remove or rework *Test a local idea* if it still loses.
 - [ ] Find what a farm restaurant really costs to open.
 - [ ] Ask the Mietshäuser Syndikat why it collects about half of what its rule could raise.
 - [ ] Find a street of shops whose rents helped buy the next one. Check Watlington, England, again in late 2027.

@@ -5,7 +5,7 @@
 **Please do not read this as a success rate.** Working projects write reports, and failed ones often leave no trace. We also went looking for good examples. So the closures below matter more than their number suggests.
 
 <!-- cases:start -->
-**58 cases:** 37 working, 6 too soon to say, 5 in trouble, 10 closed.
+**60 cases:** 38 working, 6 too soon to say, 5 in trouble, 11 closed.
 
 ### Shops
 
@@ -20,6 +20,8 @@
 | **Community-owned shops and pubs**, UK | Villagers buy the shop or pub before it closes | 869 community businesses trading at the end of 2025. The charity that supports them reports 98% last five years | Working | [Its own figures](https://plunkett.co.uk/wp-content/uploads/Plunkett-Impact-Report-2026.pdf) |
 | **Powell Mercantile**, Wyoming, US | 429 residents bought $500 shares to replace a closed department store | Inspired other towns, then reportedly closed in 2016 after about 14 years | Closed | [News report](https://www.adirondackdailyenterprise.com/news/local-news/2026/01/village-mercantile-at-a-critical-point) |
 | **The Village Mercantile**, Saranac Lake, New York, US | Residents opened a department store so the town would not need a chain | Open since 2011, but it never made a profit. The board discussed closing it in 2026 | In trouble | [News report](https://www.adirondackdailyenterprise.com/news/local-news/2026/03/mercantile-makeover-proposed) |
+| **Underhill Country Co-op**, Vermont, US | A co-op took over the village store when its owners retired, and rented the building | Ran out of money and closed after five months in 2016. Paying staff to do the old owners' work cost too much | Closed | [News report](https://gazettenet.com/2016/10/02/underhill-co-op-closing-5141953/) |
+| **Valley Foods Cooperative**, Lynch, Nebraska, US | A town of fewer than 200 opened its own grocery after two years without one | Passed $1 million in total sales in 33 months by late 2024, with volunteer managers and a $200,000 federal grant, says the university that advised it | Working | [Its own figures](https://ruralprosperityne.unl.edu/news/lynch-co-op-hits-1-million-sales) |
 | **Renaissance Community Cooperative**, Greensboro, North Carolina, US | 1,300 members opened a grocery store where a chain had left | Closed after just over two years. Sales never came near the forecast, and one funder had put in over $1.5 million | Closed | [Its own figures](https://nonprofitquarterly.org/the-ballad-of-the-rcc-or-nice-try-now-try-again/) |
 | **The Black Lion**, Skelton-on-Ure, England | Villagers bought their closed pub for £240,000, did it up with volunteers and rented it to a couple | The pub closed after six months, in May 2026. The group hopes to find another use for the building | Closed | [News report](https://www.bbc.com/news/articles/ce8pq1qmm73o) |
 | **The Globe Inn bid**, Milverton, England | Villagers tried to raise £580,000 to buy their pub | They never bought it. A £300,000 grant bid failed, and people who had bought shares were being refunded in 2025 | Closed | [News report](https://www.wellington-today.co.uk/news/community-society-admits-defeat-in-effort-to-save-milvertons-globe-inn-pub-765075) |

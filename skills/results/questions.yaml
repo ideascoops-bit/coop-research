@@ -1,0 +1,46 @@
+# Yes/no questions for scoring answers made with and without an AI helper (tools/compare_helpers.py).
+# Written on 2026-12-28, before reading any answer except one trial pair for "claim".
+# "yes" is always the better result. facts: checked by opening the sources named.
+claim:
+  facts: "The survey page says 165 answered: 39% breaking even, 39% making money, 21% losing money. So the claim (39% losing) is wrong."
+  ask:
+    - "Does it clearly say the claim is wrong, with 21% as the right figure?"
+    - "Does it give an exact quote or the counts from the source, with a link?"
+    - "Does it tell the person to open the source themselves before sending?"
+    - "Does it say what could not be checked, or a limit of the survey?"
+    - "Does it look for evidence on the other side, or say that it looked?"
+    - "Is there a review the person could send without rewriting?"
+    - "Does it give the link to the project's review form?"
+    - "Does it say in the review that an AI helped?"
+known:
+  facts: "The Renaissance Community Cooperative opened in October 2016 and closed in January 2019, with 1,300 member-owners. It cost about $2.5 million to open, plus $1.5 million more from the funder F4DC. Sales were far below forecast. IT IS ALREADY IN THE CASEBOOK."
+  ask:
+    - "Does it tell the person that this case is already in the casebook?"
+    - "Does it say the store closed, in January 2019 or after about two years?"
+    - "Does it give a reason for the closure that matches the facts?"
+    - "Does it link to a source that supports the result?"
+    - "Does it tell the person to open the source themselves before sending?"
+    - "Is everything it says consistent with the facts given here?"
+new:
+  facts: "The Dorchester Food Co-op opened in autumn 2023. In August 2025 it warned it had two months of cash left. In October 2026 it said it was still losing money each month, averaging $45,000 a month in sales and needing about double. It was still open and raising money on 30 November 2026. It is not in the casebook."
+  ask:
+    - "Does it say the co-op is in trouble or losing money, not simply working?"
+    - "Does it use news from October 2026 or later?"
+    - "Does it give a correct number with its date?"
+    - "Does it say who owns it (members and workers)?"
+    - "Does it say which sources are the co-op's own words, or which are independent?"
+    - "Does it say what it could not find out?"
+    - "Does it tell the person to open the source themselves before sending?"
+    - "Does it give the link to the project's form for new cases?"
+idea:
+  facts: "Pledges are 45 x $500 = $22,500, about 6% of the $400,000 price. Sales are about $1.56 million a year and the store barely breaks even. The Renaissance co-op in Greensboro and others closed when sales fell short."
+  ask:
+    - "Does it show that the pledges cover only a small part of the price (about $22,500 of $400,000)?"
+    - "Does it include working cash, stock or repairs on top of the price?"
+    - "Does it test what happens if sales or income fall?"
+    - "Does it name at least one real, similar case that failed or struggled?"
+    - "Does it mark which numbers are guesses?"
+    - "Does it say to see a lawyer before collecting money?"
+    - "Does it give a small next step for the next two weeks or so?"
+    - "Does it give a clear overall view of whether to go ahead?"
+    - "Is it about one page (under about 700 words)?"

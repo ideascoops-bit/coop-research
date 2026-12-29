@@ -28,15 +28,18 @@ If you cannot open it, ask the person to search that page for the name. Do not r
 
 ## What to hand over
 
-Fill this in, then give the link https://github.com/ideascoops-bit/coop-research/issues/new?template=case.md
+**Keep it short enough to read in a minute,** in one block that can be copied whole. Give the link https://github.com/ideascoops-bit/coop-research/issues/new?template=case.md
 
 > **Who and where?**
 > **What did they do, and when did it start?**
-> **What happened?** (state, with a number and its date)
+> **What happened?** (the state, then a short dated list: the good news as well as the bad, each with its number)
 > **Who owns it, and who paid?**
-> **A public source we can open:** (link, and the exact sentence that supports the result)
+> **Why, if anyone has said:**
+> **Public sources we can open:** (three at most; for the main one, the exact sentence that supports the result; say which are the group's own words)
 > **What we could not find out:**
 > **Do you have a link to it?**
+
+After the block, add at most three short notes, such as which source to open first and what to look for. Do not add side sums or everything you read.
 
 ## Rules that always apply
 

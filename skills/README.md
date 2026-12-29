@@ -34,11 +34,11 @@ into a new chat and say "Follow these instructions".
 
 ## Do they work?
 
-**We do not know yet.** We checked that the files follow the format and that their links into this project work. Nobody outside the project has tried them.
+**One clearly does so far.** We [compared each job with plain AI](results/README.md). *Check a claim* was better every time. *Find a real case* made no clear difference.
+*Test a local idea* lost to plain AI, which wrote a shorter, clearer page. *Make a video page* has not been tested. The judges were AI, so we still need people to try them.
 
-The idea comes partly from [gstack](https://github.com/garrytan/gstack), a set of skills for software work by Garry Tan, who runs Y Combinator. His project
-tests its skills against plain AI and publishes the results, including where it found no clear benefit. **We want to do the same.** Try a job with a helper and
-without it, then [tell us which was better](https://github.com/ideascoops-bit/coop-research/issues/new?template=idea.md).
+The idea comes partly from [gstack](https://github.com/garrytan/gstack), a set of skills for software work by Garry Tan, who runs Y Combinator. His project also publishes its tests, including the ones that show no benefit.
+Try a job with a helper and without it, then [tell us which was better](https://github.com/ideascoops-bit/coop-research/issues/new?template=idea.md).
 
 ## Make a better one
 

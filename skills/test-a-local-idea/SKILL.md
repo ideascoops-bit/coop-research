@@ -32,17 +32,19 @@ If you cannot open these, say so and use the questions below.
 
 ## What to hand over
 
-One page the person can show a neighbor:
+**One page a neighbor would read to the end.** Keep it under 450 words, friendly and direct. Write to the neighbors, not about them. Use these parts:
 
-> **The idea in two sentences**
-> **Who needs it, and how we know**
-> **People who tried something similar, and what happened**
-> **The sums,** with guesses marked
-> **The three biggest risks**
-> **The next small step:** what to do in the next two weeks, for little or no money
-> **Who to ask before any money changes hands**
+1. **The answer first:** one or two sentences with your honest view.
+2. **The money:** what is needed, what is promised, and the gap. One small table at most. Mark guesses.
+3. **The catch:** the one or two sums that decide it, in everyday terms, such as "each household spending $7 more a week". Include what happens if sales fall.
+4. **Others who tried:** two cases, one line each with a link. Include one that failed and, if you can find one, one that lasted.
+5. **What happens when:** a dated plan from now to the deadline, starting with the next two weeks, with a day to decide.
+6. **We go ahead only if:** three or four conditions.
+7. **What you can do now,** and who to call for help.
 
-Selling shares or taking loans from neighbors is regulated in most places. **Tell them to see a lawyer before they collect any money.**
+Selling shares or taking loans from neighbors is regulated in most places. **Say on the page that nobody should hand over money until a lawyer has set it up.**
+
+After the page, add at most three short notes for the person: what would change your view, which links to open and what to look for, and anything you could not confirm. Leave out everything else you worked out, and offer it if they want it.
 
 If they want to share the idea, give this link: https://github.com/ideascoops-bit/coop-research/issues/new?template=idea.md
 
