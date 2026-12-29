@@ -146,6 +146,8 @@ priority because they affect whether the concept is viable.
 - [x] Find real examples for the links in `docs/ecosystem.yaml`. 15 of 17 found.
 - [x] Find out whether rents from one building help the next. Yes for homes, slowly. (`docs/43`)
 - [x] Model the "every building pays a little" rule and check it against real houses. (`economics/seed.py`)
+- [x] Proofread and bring in the educational engine and ethical framework. (`docs/44`)
+- [ ] Find what a shared kitchen really costs, and what it saves a small food business.
 - [ ] Ask the Mietshäuser Syndikat why it collects about half of what its rule could raise.
 - [ ] Find a street of shops whose rents helped buy the next one. Check Watlington, England, again in late 2027.
 - [ ] Find a co-op landlord that works with a clinic or hospital.

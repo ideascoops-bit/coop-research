@@ -98,6 +98,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 39. **[`docs/41-what-usually-goes-wrong.md`](41-what-usually-goes-wrong.md)**: Ten checks before buying, each from a real failure or close call.
 40. **[`docs/42-a-town-like-a-food-forest.md`](42-a-town-like-a-food-forest.md)**: The whole idea: how co-ops could feed each other like plants in a forest.
 41. **[`docs/43-how-one-building-helps-the-next.md`](43-how-one-building-helps-the-next.md)**: How rent from older buildings helps new ones start, and how far it really goes.
+42. **[`docs/44-open-educational-engine-and-ethical-coop-framework.md`](44-open-educational-engine-and-ethical-coop-framework.md)**: How open plans, videos and fair contribution records could help people start small businesses together.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution

@@ -84,7 +84,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-41 | Ostrom's design principles are well supported for shared natural resources | https://doi.org/10.5751/ES-03704-150438 (abstract read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-41) |
 | C-67 | Worker co-ops last at least as long as ordinary firms, on average | https://institute.coop/sites/default/files/resources/070%202013_Olsen_The%20Relative%20Survival%20of%20Worker%20Cooperatives%20and%20Barriers%20to%20Their%20Creation.pdf and https://docs.iza.org/dp7412.pdf (read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md)<br>[WHY](../WHY.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-67) |
 
-## Untested (25)
+## Untested (27)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -109,12 +109,14 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-104 | Groups that use the ten-question checklist before buying fail less often | None yet | [41-what-usually-goes-wrong](41-what-usually-goes-wrong.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-104) |
 | C-106 | Several kinds of co-op linked in one town do more for its people than the same co-ops working alone | None yet | [42-a-town-like-a-food-forest](42-a-town-like-a-food-forest.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-106) |
 | C-107 | Rent from one community-owned street of shops can pay for the next one | None yet | [43-how-one-building-helps-the-next](43-how-one-building-helps-the-next.md)<br>[31-for-funders](31-for-funders.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-107) |
+| C-112 | Co-ops whose members see each other as an extension of themselves spend less on rules, disputes and administration | None yet | [44-open-educational-engine-and-ethical-coop-framework](44-open-educational-engine-and-ethical-coop-framework.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-112) |
+| C-113 | Starting a farm restaurant, direct care clinic or small food business alone needs $250,000 to over $500,000 | None yet | [44-open-educational-engine-and-ethical-coop-framework](44-open-educational-engine-and-ethical-coop-framework.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-113) |
 | C-68 | Limiting long-term non-member work stops co-ops turning into ordinary companies | None yet | [18-protective-charter](18-protective-charter.md)<br>[legal-and-bylaws](../kits/workshop/legal-and-bylaws.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-68) |
 | C-42 | Ostrom's principles work equally well for clinics, housing and factories | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-42) |
 | C-43 | Co-ops can greatly reduce inequality peacefully and without political change | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-43) |
 | C-44 | Dalio's cycles predict what happens to unequal, indebted societies | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-44) |
 
-## Contradicted (10)
+## Contradicted (11)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -126,6 +128,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-22 | The model puts zero strain on Assurance Maladie | Document 13 section 3 itself bills 70% of the tariff to CPAM | [13-eu-fr-expat-health-coop-model](13-eu-fr-expat-health-coop-model.md)<br>[15-scic-regional-economic-impact](15-scic-regional-economic-impact.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-22) |
 | C-25 | Cost-rent makes comparable homes 30-50% cheaper (like-for-like Swiss figures imply about 14-21%) | Rerun by `verify.py` | [08-cooperative-family-infrastructure](08-cooperative-family-infrastructure.md)<br>[15-scic-regional-economic-impact](15-scic-regional-economic-impact.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-25) |
 | C-30 | Adding and linking more blueprints makes the system more robust by itself | Rerun by `verify.py` | [17-blueprint-library](17-blueprint-library.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-30) |
+| C-111 | A US co-op's 15% unallocated reserve is tax-exempt | https://www.law.cornell.edu/uscode/text/26/1382 (read 2026-12-28; deductions cover patronage dividends and similar payments, not money simply kept; confirm with a tax adviser) | [44-open-educational-engine-and-ethical-coop-framework](44-open-educational-engine-and-ethical-coop-framework.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-111) |
 | C-40 | In Athens everyone shared responsibility for society | https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-40) |
 | C-69 | A signed yearly audit is enough to protect a fund shared by many co-ops | https://www.businessdailyafrica.com/bd/corporate/companies/how-dead-man-signed-off-kuscco-accounts-in-sh13-3bn-heist-4920348 (read 2026-12-26; press report of a forensic audit) | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-69) |
 <!-- claims:end -->

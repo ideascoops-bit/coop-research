@@ -194,6 +194,12 @@ claims:
      claim: "If buildings pay as Germany's shared houses really do, fewer than 10 ten-year-old buildings can fund one small start a year, but a whole house a year takes over 700"}
   - {id: C-110, verdict: conditional, check: seed_rule_collects_about_half, where: [docs/43-how-one-building-helps-the-next.md],
      claim: "If average rents were between 4 and 7 euros per square meter a month, the German network collected between 35% and 55% of what its rule would raise in full in 2022"}
+  - {id: C-111, verdict: contradicted, source: "https://www.law.cornell.edu/uscode/text/26/1382 (read 2026-12-28; deductions cover patronage dividends and similar payments, not money simply kept; confirm with a tax adviser)", where: [docs/44-open-educational-engine-and-ethical-coop-framework.md],
+     claim: "A US co-op's 15% unallocated reserve is tax-exempt"}
+  - {id: C-112, verdict: untested, where: [docs/44-open-educational-engine-and-ethical-coop-framework.md],
+     claim: "Co-ops whose members see each other as an extension of themselves spend less on rules, disputes and administration"}
+  - {id: C-113, verdict: untested, where: [docs/44-open-educational-engine-and-ethical-coop-framework.md],
+     claim: "Starting a farm restaurant, direct care clinic or small food business alone needs $250,000 to over $500,000"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
