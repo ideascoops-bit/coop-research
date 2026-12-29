@@ -19,7 +19,7 @@ Make one at a time. Watch each one with its source page open, and check every nu
 | 1 | They couldn't cook at home, so they bought a kitchen | [Ready](docs/videos/kitchen.md) | Make, check, upload |
 | 2 | Who owns the walls? | [Ready](docs/videos/bistro.md) | Make, check, upload |
 | 3 | The building that almost works | [Ready](docs/videos/almost.md) | Make, check, upload |
-| 4 | You can help, and you don't need to code | [Script ready](docs/videos/contribute.md) | Record your screen and voice, check, upload |
+| 4 | We got something wrong. You can catch the next one | [Script ready](docs/videos/contribute.md) | Record your screen and voice, check, upload |
 | 5 | The neighbors who bought a building | Not written yet | Wait for the Minneapolis co-op's reply |
 | 6 | What if a town grew like a forest? | [Ready](docs/videos/food-forest.md) | Make, check, upload. Use it as the main introduction to the channel |
 

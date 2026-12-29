@@ -37,6 +37,9 @@ into a new chat and say "Follow these instructions".
 **One clearly does so far.** We [compared each job with plain AI](results/README.md). *Check a claim* was better every time. *Find a real case* made no clear difference.
 *Test a local idea* lost to plain AI, which wrote a shorter, clearer page. *Make a video page* has not been tested. The judges were AI, so we still need people to try them.
 
+**It has already caught a real mistake of ours.** We wrote that a Venezuelan network's four services reach more than 100,000 families. *Check a claim* noticed that the number is for its food markets.
+We opened the sources, saw that it was right, and [corrected claim C-105](../docs/claims.md).
+
 The idea comes partly from [gstack](https://github.com/garrytan/gstack), a set of skills for software work by Garry Tan, who runs Y Combinator. His project also publishes its tests, including the ones that show no benefit.
 Try a job with a helper and without it, then [tell us which was better](https://github.com/ideascoops-bit/coop-research/issues/new?template=idea.md).
 

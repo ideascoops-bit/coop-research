@@ -63,7 +63,7 @@
 | **Walsh County grocers**, North Dakota, US | Three small-town grocers order together through a co-op | Its president says it helped all three survive | Working | [News report](https://news.prairiepublic.org/local-news/2025-08-12/walsh-county-food-distribution-co-op-has-seen-success) |
 | **Konsum Austria**, Austria | 16 consumer co-ops with 717,000 members merged into one national chain in 1978 | Insolvent in 1995. It had 17,208 employees in 1993 | Closed | [Study or official](https://austria-forum.org/af/AEIOU/Konsumgenossenschaften/Konsumgenossenschaften_english?skin=raw) |
 | **Seikatsu Club**, Japan | Households buy food and daily goods together through 33 linked co-ops | About 420,000 member households in 2025. It also invests in nearly 30 renewable energy sites | Working | [Its own figures](https://icaap.coop/wp-content/uploads/2025/09/2025-Japan-Snapshot.pdf) |
-| **Cecosesola**, Barquisimeto, Venezuela | A network of community groups runs food markets, savings, funerals and a hospital | Serves more than 100,000 families, according to the prize it won in 2022. It began by selling food from buses after most of its bus fleet was destroyed | Working | [News report](https://rightlivelihood.org/2022-announcement/l3/) |
+| **Cecosesola**, Barquisimeto, Venezuela | A network of community groups runs food markets, savings, funerals and a hospital | Its food markets serve about 100,000 families, according to the prize it won in 2022. It began by selling food from buses after most of its bus fleet was destroyed | Working | [News report](https://rightlivelihood.org/2022-announcement/l3/) |
 
 ### Land
 
