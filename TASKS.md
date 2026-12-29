@@ -16,7 +16,7 @@ Make one at a time. Watch each one with its source page open, and check every nu
 
 | Order | Video | Source page | What you do |
 |---:|---|---|---|
-| 1 | They couldn't cook at home, so they bought a kitchen | [Ready](docs/videos/kitchen.md) | Make, check, upload |
+| 1 | They couldn't cook at home, so they bought a kitchen | [Page](docs/videos/kitchen.md) | **Done.** [Watch it](https://www.youtube.com/watch?v=tNJ3x97wmJo) |
 | 2 | Who owns the walls? | [Ready](docs/videos/bistro.md) | Make, check, upload |
 | 3 | The building that almost works | [Ready](docs/videos/almost.md) | Make, check, upload |
 | 4 | We got something wrong. You can catch the next one | [Script ready](docs/videos/contribute.md) | Record your screen and voice, check, upload |
@@ -25,7 +25,7 @@ Make one at a time. Watch each one with its source page open, and check every nu
 
 For the channel:
 
-- [ ] Create the YouTube channel, and choose its name and picture.
+- [x] Create the YouTube channel.
 - [ ] Invite two or three people to [make a video with us](docs/videos/join.md). Ask people you already know first.
 - [ ] When someone sends a video, watch it to the end before you link to it or upload it.
 - [ ] Go through the [publishing checklist](docs/26-media-checklist.md) for each video.

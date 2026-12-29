@@ -7,7 +7,7 @@ from what you give them, so a short, checked page leaves less room for mistakes.
 
 | Video | Source page | State |
 |---|---|---|
-| They couldn't cook at home, so they bought a kitchen | [kitchen.md](kitchen.md) | First version made, not published yet. More versions welcome |
+| They couldn't cook at home, so they bought a kitchen | [kitchen.md](kitchen.md) | **[Watch it](https://www.youtube.com/watch?v=tNJ3x97wmJo)** (4 min 34 s, published 2026-12-28). More versions welcome |
 | Who owns the walls? Saving the neighborhood bistro | [bistro.md](bistro.md) | Ready to make |
 | The building that almost works: homes above, shops below | [almost.md](almost.md) | Ready to make |
 | What if a town grew like a forest? | [food-forest.md](food-forest.md) | Ready to make |

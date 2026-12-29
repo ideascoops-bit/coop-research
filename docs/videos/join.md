@@ -8,7 +8,7 @@ We write short, checked pages. You turn one into something people want to watch.
 
 | Script | Good for |
 |---|---|
-| [They couldn't cook at home, so they bought a kitchen](kitchen.md) | A first video. A true story with a happy turn |
+| [They couldn't cook at home, so they bought a kitchen](kitchen.md) | A first video. A true story with a happy turn. [See our version](https://www.youtube.com/watch?v=tNJ3x97wmJo) |
 | [What if a town grew like a forest?](food-forest.md) | Drawing, animation, nature footage |
 | [Who owns the walls?](bistro.md) | Food lovers, and anyone whose favorite place has closed |
 | [The building that almost works](almost.md) | People who like numbers |

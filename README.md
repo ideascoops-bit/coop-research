@@ -27,6 +27,7 @@ and tell us what holds up and what does not.
 | Cut costs with other co-ops | [Kit: five small co-ops buying together](kits/buying-together/README.md) (first draft) |
 | Fund something that lasts | [What your money could do](docs/31-for-funders.md) |
 | Do research with an AI assistant, no coding needed | [Four AI helpers](skills/README.md) |
+| Watch our first video | [They Couldn't Cook at Home, So They Bought a Kitchen](https://www.youtube.com/watch?v=tNJ3x97wmJo) |
 | Make a video from one of our scripts | [Make a video with us](docs/videos/join.md) |
 | Check our work, or prove us wrong | [How to review a claim or a model](REVIEW.md) |
 | Help | [Pick an open question](docs/22-open-verification.md) |

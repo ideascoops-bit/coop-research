@@ -2,6 +2,8 @@
 
 > **Status: A first model with real prices and real cases.** Several inputs are guesses, and prices differ by town. Nobody has used this plan to open a kitchen.
 
+**Prefer to watch?** [They Couldn't Cook at Home, So They Bought a Kitchen](https://www.youtube.com/watch?v=tNJ3x97wmJo) (4 min 34 s). It was made with AI, and its description has two corrections.
+
 **The question:** a baker, a caterer, or a tamale seller often needs a licensed kitchen. Is it cheaper to share one? And can the shared kitchen pay its own way?
 
 **The short answer:** sharing is much cheaper for a business that uses a kitchen part-time. **But the kitchen itself is easy to get wrong.** It needs enough members, a modest building, and very little debt.
