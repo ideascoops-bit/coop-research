@@ -27,7 +27,7 @@ The closing line, "What could you build tomorrow if you stopped waiting?", is ex
 
 ## When Neighbors Become the Medicine: comic to check
 
-Reviewed on 2026-12-30. The copy in `docs/assets/` has a last page listing these points. **Fix the pages before making a video from it.**
+Reviewed on 2026-12-30. The copy in `docs/assets/` has a last page listing these points. **Do not make a video from it.** Make a new one from the [corrected source page](videos/assembly.md).
 
 | Page | Concern | Suggested fix |
 |---|---|---|
