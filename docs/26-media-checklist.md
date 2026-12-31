@@ -25,6 +25,22 @@ Reviewed from still images on 2026-12-26. **Nobody has yet checked the narration
 
 The closing line, "What could you build tomorrow if you stopped waiting?", is excellent. Keep it.
 
+## When Neighbors Become the Medicine: comic to check
+
+Reviewed on 2026-12-30. The copy in `docs/assets/` has a last page listing these points. **Fix the pages before making a video from it.**
+
+| Page | Concern | Suggested fix |
+|---|---|---|
+| 5 | "Fewer hospital emergencies create a surplus" | [The clinic does not receive those savings](46-convivial-health-assembly.md). Try "Neighbors chip in a few dollars a month to keep this going" |
+| 5 | "40% Fewer ER Visits & 65% Remission Target" | Untested targets. Remove the numbers |
+| 5 | "Zero new prescriptions needed" | "My numbers are moving the right way" |
+| 5 | Garbled word on the biomarker card | Should read "Blood Pressure" |
+| 3 | "My goal is deprescribing" seems to come from Maya | Move the bubble to Dr. Lin, and add "never stop a medicine on your own" |
+| 3 | Records "under your own revocable key" | Say "we plan to". It is not built |
+| 2 | Medicine "breeds dependency" | Say that this is Ivan Illich's view |
+
+The welcome at the door, the shared cooking and the childcare on page 4 are the strongest parts. Keep them.
+
 ## The audio
 
 - "How Co-ops **Solve** The Fertility Crisis" promises more than we can support. Try

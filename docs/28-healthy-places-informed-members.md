@@ -41,6 +41,9 @@ percentage.
 So affordable care clearly helps people's peace of mind. Better physical health may need more than
 care alone, which supports the idea of working on homes, food and habits too.
 
+**And savings may go to someone else.** A clinic that does not pay hospital bills does not get the money when fewer people
+need a hospital. [Guide 46](46-convivial-health-assembly.md) works this out.
+
 ## Do members run clinics well?
 
 US law already requires most federally funded community health centers to have a board on which

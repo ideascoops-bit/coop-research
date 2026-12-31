@@ -21,6 +21,9 @@ To replace reactive sick-care with proactive health generation, every member fam
    Lower catastrophic hospital claims -> Higher co-op surplus -> Lower dues + more Health Corps scholarships
 ```
 
+> **Correction, 2026-12-30:** step 4 does not happen by itself. The clinic does not pay hospital bills, so insurers and families
+> keep those savings unless they agree to share them. See [guide 46](../../46-convivial-health-assembly.md).
+
 ## Core Operating Principles
 1. **No RVUs (Relative Value Units):** Practitioners are compensated via base panel salary plus patient-outcome and retention patronage dividends—never by procedure or prescription volume.
 2. **Open-Source Protocol Publishing:** Any nutrition or preventative protocol validated by the internal Clinical Researcher (e.g., a 16-week insulin resistance reversal protocol) is published back to the repository so other health co-ops can replicate and audit it.

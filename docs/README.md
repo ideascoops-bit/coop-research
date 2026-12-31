@@ -100,6 +100,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 41. **[`docs/43-how-one-building-helps-the-next.md`](43-how-one-building-helps-the-next.md)**: How rent from older buildings helps new ones start, and how far it really goes.
 42. **[`docs/44-open-educational-engine-and-ethical-coop-framework.md`](44-open-educational-engine-and-ethical-coop-framework.md)**: How open plans, videos and fair contribution records could help people start small businesses together.
 43. **[`docs/45-what-a-shared-kitchen-costs.md`](45-what-a-shared-kitchen-costs.md)**: What a shared kitchen costs, what it saves, and why some fail.
+44. **[`docs/46-convivial-health-assembly.md`](46-convivial-health-assembly.md)**: Neighbors who meet each week to look after health together, what the evidence says, and who gets the savings.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution
@@ -112,6 +113,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 
 - **`assets/Open_Health_Co-op_Blueprint.pdf`**: 15-page visual blueprint.
 - **`assets/Open_Health_Co-op_Blueprint.pptx`**: Presentation edition of the blueprint.
+- **`assets/When_Neighbors_Become_the_Medicine.pdf`**: Five-page comic about the health assembly, with a page of corrections.
 - **`economics/coop_model_v2_results.csv`**: YAML-driven ten-year bottom-up, claim, and deficit scenarios.
 - **`economics/coop_simulation_results_repo_as_written.csv`**: Retained repo-as-written historical baseline.
 - **`economics/sector_coop_economic_matrix.xlsx`**: Sector Guild Matrix and editable economic calculator.

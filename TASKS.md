@@ -39,6 +39,7 @@ For the channel:
 - [ ] The Mietshäuser Syndikat in Germany, to ask why it collects [about half of what its rule could raise](docs/43-how-one-building-helps-the-next.md).
 - [ ] One real group, to try the [ten-question checklist](docs/41-what-usually-goes-wrong.md).
 - [ ] A housing co-op federation, for real running costs and savings.
+- [ ] Someone who has run group medical visits or a community cooking class, to check the [health assembly](docs/46-convivial-health-assembly.md).
 
 ## Try the AI helpers
 

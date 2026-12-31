@@ -145,6 +145,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 
 - **`docs/assets/Open_Health_Co-op_Blueprint.pdf`**: 15-page visual blueprint.
 - **`docs/assets/Open_Health_Co-op_Blueprint.pptx`**: Presentation edition of the blueprint.
+- **[`docs/assets/When_Neighbors_Become_the_Medicine.pdf`](docs/assets/When_Neighbors_Become_the_Medicine.pdf)**: Five-page comic about the [health assembly](docs/46-convivial-health-assembly.md), with a page of corrections.
 - **`economics/coop_model_v2_results.csv`**: YAML-driven ten-year bottom-up, claim, and deficit scenarios.
 - **`economics/coop_simulation_results_repo_as_written.csv`**: Retained repo-as-written historical baseline.
 - **`economics/sector_coop_economic_matrix.xlsx`**: Sector Guild Matrix and editable economic calculator.

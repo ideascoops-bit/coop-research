@@ -206,6 +206,20 @@ claims:
      claim: "A 3,000 square foot shared kitchen charging $25 an hour needs about 15 members using it 10 hours a week if a loan pays for the building work, or 8 if grants do"}
   - {id: C-116, verdict: untested, where: [docs/45-what-a-shared-kitchen-costs.md],
      claim: "Shared kitchens owned by their users last longer than those owned by investors or charities"}
+  - {id: C-117, verdict: contradicted, check: assembly_savings_go_to_payers, where: [docs/46-convivial-health-assembly.md],
+     claim: "In a member-paid clinic, fewer hospital visits create a surplus that lowers members' dues"}
+  - {id: C-118, verdict: conditional, check: assembly_savings_go_to_payers, where: [docs/46-convivial-health-assembly.md],
+     claim: "Weekly health assemblies pay for themselves if payers share about 9% of hospital savings when hospital use falls 40%, or about 35% when it falls 10%"}
+  - {id: C-119, verdict: untested, where: [docs/46-convivial-health-assembly.md],
+     claim: "Weekly health assemblies cut members' hospital use by 40% within seven years"}
+  - {id: C-120, verdict: sourced, source: "https://pubmed.ncbi.nlm.nih.gov/11329985/ (abstract read 2026-12-30; random trial of 295 people aged 60 or over, Denver)", where: [docs/46-convivial-health-assembly.md],
+     claim: "Monthly group visits cut the share of older, chronically ill patients going to an emergency department from 52% to 35% over two years"}
+  - {id: C-121, verdict: sourced, source: "https://www.soa.org/globalassets/assets/files/resources/research-report/2020/direct-primary-care-eval-model.pdf (read 2026-12-30; one employer, two years, not a random trial)", where: [docs/46-convivial-health-assembly.md],
+     claim: "At one US employer, member-paid clinics went with about 40% fewer emergency visits, but the employer's costs rose about 1.3% after fees"}
+  - {id: C-122, verdict: sourced, source: "https://www.healthpartners.com/content/dam/brand-identity/pdfs/corporate/usaid-2023-report-web.pdf (read 2026-12-30; the program's own report)", where: [docs/46-convivial-health-assembly.md],
+     claim: "Members of Ugandan health co-ops spent about 41% less on health a year than non-members ($32 against $55)"}
+  - {id: C-123, verdict: contradicted, source: "https://www.troutman.com/North-Carolina-Supreme-Court-Upholds-Denial-of-Arbitration-Based-Upon-Breach-of-Fiduciary-Duty-03-14-2017 (law firm's summary, seen through a search on 2026-12-30; a lawyer should read the ruling)", where: [docs/46-convivial-health-assembly.md, docs/open-health-coop/jurisdictions/us-nc/README.md],
+     claim: "King v. Bryant is a safe harbor for required medical arbitration in North Carolina"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
