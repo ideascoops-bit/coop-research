@@ -52,6 +52,41 @@ Build a new one only if nobody nearby does what you need, and after people have 
 
 **A "visitor" residence permit does not allow any work in France.** That includes salaried work and working for yourself. People who hold one [sign a statement](https://www.service-public.gouv.fr/particuliers/vosdroits/F302) that they will not work. Joining a CAE on that permit could put your right to stay at risk. Ask an immigration lawyer about changing permits **before** you sign or invoice anything.
 
+### Which household are you?
+
+Couples who retire to France start from different places. Work, health cover and citizenship are **three separate questions**, and each spouse is looked at separately.
+
+| | One spouse is French, the other is not | Neither spouse is French | A dual citizen who lives in both countries |
+|---|---|---|---|
+| **May they work in France?** | The French spouse: yes. The other: yes, with a ["private and family life" permit](https://www.service-public.gouv.fr/particuliers/vosdroits/F2209) | Not on a visitor permit. A [business permit](https://www.service-public.gouv.fr/particuliers/vosdroits/F35795) is possible, but the business must be your main activity and support you | Yes, as a French citizen |
+| **Who might owe the new health charge?** | Often one person: whoever has a treaty-exempt pension and does not work. It can be the French spouse | Possibly both | Only if covered by French public health care. Citizenship is no exemption |
+| **The most it could cost in a full year** | €7,335 if one owes it, €14,670 if both do | €14,670 if both owe it | €7,335 for each person who owes it |
+| **Could they join a work co-op?** | Yes, if the work is real | Only after changing permits | Yes, if the work is real. Ask which country collects social charges |
+
+*Citizens of EU countries have different rules and can work freely. So can people with some other permits.*
+
+**If one of you is French**
+
+- The other spouse can ask for citizenship [after four years of marriage](https://www.service-public.gouv.fr/particuliers/vosdroits/F2726), or five in some cases, while living together. It needs good enough French and an interview.
+- **You do not need to wait for citizenship to work.** The family permit already allows it.
+- Becoming French does not end the health charge. It looks at income and work, not passports.
+
+**If neither of you is French**
+
+- Most retirees choose the visitor permit. Each year you show enough income, and you sign that you will not work.
+- You can still belong to a place. Co-ops have owners who are customers or neighbors, not workers. **Ask a lawyer where volunteering ends and work begins** before you take on tasks.
+- Citizenship usually needs [five years of living in France](https://www.service-public.gouv.fr/particuliers/vosdroits/F2213), a civic exam, good enough French and stable income. Since 2025, retirees with mostly foreign income could be refused. In November 2026 the
+  minister [told a senator](https://www.connexionfrance.com/news/more-flexible-citizenship-rules-for-foreign-retirees-see-ministers-full-reply-to-senator/827915) that those with strong local roots can be viewed favorably. His examples include owning your main home for over five years and taking part in local life. That is guidance, not a right.
+
+**If you are a dual citizen in both countries part of the year**
+
+- French public health cover, if you do not work, needs [at least six months a year](https://www.service-public.gouv.fr/particuliers/vosdroits/F34308) in France. With less, you would normally have no cover, and so no charge. You would need other insurance.
+- Count your days. Spending [183 days or more](https://www.service-public.gouv.fr/particuliers/vosdroits/F62) in France, or having your family home there, can make France your tax home. A treaty may change that.
+- Americans file US taxes wherever they live.
+- **These rules interact.** Ask one adviser to look at both countries at the same time.
+
+**For all three:** taking part in a co-op can help people put down roots. Do it for that, not as a promise of a permit, a passport or a lower bill.
+
 ### The new monthly health charge
 
 French law now provides for a monthly charge for some people who use the public health system. [The official page](https://www.service-public.gouv.fr/particuliers/vosdroits/F34308) gives three conditions, and **all** must be true:

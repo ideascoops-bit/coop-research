@@ -232,6 +232,12 @@ claims:
      claim: "A new French work co-op covers its costs with 10 to 15 members"}
   - {id: C-129, verdict: sourced, source: "https://www.les-cae.coop/system/files/inline-files/2024-chiffres-cles-federation-des-cae-pages-14-20.pdf (read 2027-01-01; the federation's own figures. The grant share covers the 117 co-ops that answered)", where: [docs/47-working-through-a-french-co-op.md],
      claim: "France had 163 business and employment co-ops with about 11,500 people at the end of 2024, and grants made up about a third of their support teams' income"}
+  - {id: C-130, verdict: sourced, source: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2209 (read 2027-01-01)", where: [docs/47-working-through-a-french-co-op.md],
+     claim: "The non-French spouse of a French citizen can work in France on a private and family life permit, without waiting for citizenship"}
+  - {id: C-131, verdict: sourced, source: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34308 (read 2027-01-01)", where: [docs/47-working-through-a-french-co-op.md],
+     claim: "People who do not work keep French public health cover only if they live in France at least six months a year"}
+  - {id: C-132, verdict: untested, where: [docs/47-working-through-a-french-co-op.md],
+     claim: "Taking part in a local co-op helps foreign retirees show the local roots that France looks for in citizenship requests"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
