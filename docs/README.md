@@ -104,6 +104,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 45. **[`docs/47-working-through-a-french-co-op.md`](47-working-through-a-french-co-op.md)**: How to work for yourself inside a co-op in France, what you keep, and what newcomers must check first.
 46. **[`docs/48-retiring-into-something.md`](48-retiring-into-something.md)**: How towns can make room for older people's skills, what the health evidence says, and how an owner can sell to the workers.
 47. **[`docs/49-main-street-tools.md`](49-main-street-tools.md)**: What Main Street groups could try beyond festivals and signs, and how to question a development offer.
+48. **[`docs/50-owning-a-share-and-passing-it-on.md`](50-owning-a-share-and-passing-it-on.md)**: What a co-op share is worth when you retire or die, and how states could plan for local ownership.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution

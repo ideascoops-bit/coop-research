@@ -35,7 +35,9 @@ Sources: [Chapter 54](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByC
    Under [26 U.S.C. § 1388(c)](https://www.law.cornell.edu/uscode/text/26/1388), a qualified
    written notice needs at least 20% paid in money or by qualified check.
 5. How may we keep a shared reserve when § 54-126 shares net earnings among members?
-6. Which licences, zoning and environmental rules apply to our work and address?
+6. May members name a person to receive their share and account if they die, or must it go
+   through the estate?
+7. Which licences, zoning and environmental rules apply to our work and address?
 
 ## Draft bylaws
 
@@ -81,6 +83,10 @@ meetings held [60] days apart.
 **10. Leaving.** A member who leaves receives their share price and member account within [three]
 years, sooner if cash allows. The board may delay a payment only if it would leave the co-op
 unable to pay its bills, and must give the reason in writing.
+
+If a member dies, membership ends. The co-op pays their share price and member account to their
+estate, [or to the person they named, if the law allows], on the same terms. It writes to the
+family within [30] days to say what is owed and when. The vote and the job do not pass on.
 
 **11. Discipline.** No member is removed without written reasons, a chance to respond, and a vote
 by members not involved. Safety risks may lead to paid leave while this happens.

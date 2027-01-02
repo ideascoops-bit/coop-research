@@ -1,0 +1,7 @@
+# Inputs for what a co-op owes members who leave, USD. Every figure is our example. Format: name: [value, where it comes from]
+members:    [5, "the semi-retired team in docs/49-main-street-tools.md"]
+share:      [1000, "assumed; price of one membership share, as in kits/workshop/legal-and-bylaws.md"]
+kept:       [1200, "assumed; earnings the co-op keeps each year in each member's account"]
+years_in:   [10, "assumed; years a member stays"]
+pay_over:   [5, "assumed; years over which a leaver is paid. Iowa's law for closed co-ops allows up to five or seven, https://www.legis.iowa.gov/docs/code/2024/501.502.pdf"]
+towns:      [6, "towns sharing the team, as in economics/council.yaml"]

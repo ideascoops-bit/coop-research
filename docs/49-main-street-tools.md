@@ -61,7 +61,7 @@ So "developers destroy every shop" is not a claim to take to a council. "Ask who
 | **1. Know who owns the street** | A simple list of owners, leases and owners near retirement | Basic homework. No study needed |
 | **2. Buy one building** | The Main Street group or a local nonprofit becomes the landlord | New examples: [Greendale, Indiana](https://www.eaglecountryonline.com/news/local-news/greendale-main-street-acquires-historic-jones-building-for-revitalization/) bought one with local shops inside. [Thomaston, Maine](https://www.bangordailynews.com/2026/09/18/midcoast/midcoast-business/community-group-buys-thomaston-grocery/) bought its grocery and building in 2026, with gifts from $20 to $20,000. Too soon to judge |
 | **3. Let neighbors invest** | Many small stakes, one shared building | Yes, in [Minneapolis](38-neighbors-who-did-it.md) and [Portland](39-casebook.md). Share sales need a lawyer |
-| **4. Help workers buy the shop** | The owner retires, the shop stays | Yes, with care. [See the sums](48-retiring-into-something.md) |
+| **4. Help workers buy the shop** | The owner retires, the shop stays | Yes, with care. [See the sums](48-retiring-into-something.md). Raleigh and Durham [have started city programs](50-owning-a-share-and-passing-it-on.md#how-a-state-could-plan-for-it) |
 | **5. Ask for something back** | When a city gives land, money or extra height, it asks for local shop space, fair rents or a first chance to buy | Cities have signed such deals. We found no good study of whether the shops survived |
 | **6. Charge for long-empty buildings** | Owners register and pay | **Only if enforced.** In San Francisco, [fewer than 40 empty shops were registered](https://missionlocal.org/?p=397135) in the first years |
 | **7. Share costs** | Insurance, bins, repairs and bookkeeping bought together | [It depends what you buy](37-buying-together.md) |
@@ -84,6 +84,8 @@ So here is an idea: a small co-op of semi-retired people that several towns hire
 | The whole team costs, with taxes, insurance and travel | $72,250 |
 | **Each town pays** | **$12,042** |
 | Each town gets | about 307 hours of work |<!-- team:end -->
+
+**Members could own it too.** That costs each town a little more, and it raises the question of [what happens when someone stops or dies](50-owning-a-share-and-passing-it-on.md).
 
 **It is also a kind of school.** In [a fair test in Nairobi, Kenya](https://www.povertyactionlab.org/evaluation/local-mentorship-and-business-training-increase-profits-among-microenterprises-kenya), 372 women with young businesses were split by chance. Some met an experienced owner from their own neighborhood and trade. Some took business classes. Some got neither. **The mentors raised profits by [20% on average](https://www.aeaweb.org/doi/10.1257/app.20170042). The classes did not raise them at all.** The gain faded when the meetings stopped, so the relationship matters, not one talk. The mentors were paid. They were over 40 and still in business, so this is not proof about retirees or American towns.
 

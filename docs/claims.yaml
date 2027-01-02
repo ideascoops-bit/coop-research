@@ -264,6 +264,12 @@ claims:
      claim: "Advice from an experienced local owner raised small businesses' profits by 20% on average in a Kenyan trial, while classes did not, and the gain faded afterward"}
   - {id: C-145, verdict: untested, where: [docs/49-main-street-tools.md],
      claim: "Towns would keep paying a shared co-op of semi-retired people to help their main streets"}
+  - {id: C-146, verdict: conditional, check: members_leaving_together_strain_co_op, where: [docs/50-owning-a-share-and-passing-it-on.md],
+     claim: "A small co-op whose members all retire together can owe far more than it takes in, even if new people replace them"}
+  - {id: C-147, verdict: sourced, source: "https://oedit.colorado.gov/employee-ownership-tax-credit (read 2027-01-01)", where: [docs/50-owning-a-share-and-passing-it-on.md],
+     claim: "Colorado gives a tax credit for up to 75% of the cost of switching a business to employee ownership, with a cap"}
+  - {id: C-148, verdict: untested, where: [docs/50-owning-a-share-and-passing-it-on.md],
+     claim: "States that help workers and neighbors buy businesses end up with wealth shared more fairly, and healthier people"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}
