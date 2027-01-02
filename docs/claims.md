@@ -19,7 +19,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-02 | Co-ops lower the level of living costs once; they do not lower the lasting rate of inflation | Rerun by `verify.py` | [16-mathematical-model](16-mathematical-model.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-02) |
 | C-33 | The template bylaws have no dissolution, independent audit, conflict-of-interest or quorum clause | Rerun by `verify.py` | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-33) |
 
-## Conditional (50)
+## Conditional (52)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -73,8 +73,10 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-118 | Weekly health assemblies pay for themselves if payers share about 9% of hospital savings when hospital use falls 40%, or about 35% when it falls 10% | Rerun by `verify.py` | [46-convivial-health-assembly](46-convivial-health-assembly.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-118) |
 | C-127 | With few business costs and a 10% fee, a person in a French work co-op keeps less after social charges than one working alone as a micro-entreprise | Rerun by `verify.py` | [47-working-through-a-french-co-op](47-working-through-a-french-co-op.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-127) |
 | C-135 | A healthy shop can pay its retiring owner over ten years, and the owner can do better than by closing even if it later fails | Rerun by `verify.py` | [48-retiring-into-something](48-retiring-into-something.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-135) |
+| C-140 | Help for a developer that seems to pay back in seven years can take over 25 if most of the project would have come anyway | Rerun by `verify.py` | [49-main-street-tools](49-main-street-tools.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-140) |
+| C-141 | In western North Carolina, about five acres of downtown have the taxable value of a 44-acre big store | Rerun by `verify.py` | [49-main-street-tools](49-main-street-tools.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-141) |
 
-## Sourced (20)
+## Sourced (22)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -96,10 +98,12 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-131 | People who do not work keep French public health cover only if they live in France at least six months a year | https://www.service-public.gouv.fr/particuliers/vosdroits/F34308 (read 2027-01-01) | [47-working-through-a-french-co-op](47-working-through-a-french-co-op.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-131) |
 | C-133 | Lonely older people who volunteered by phone became less lonely over six months, but most of the benefit faded by twelve | https://doi.org/10.1016/j.lanhl.2024.100664 (abstract read 2027-01-01; one trial, 375 people) | [48-retiring-into-something](48-retiring-into-something.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-133) |
 | C-137 | Just over half of US businesses with employees belong to people aged 55 or older | https://news.gallup.com/poll/657362/small-business-owners-lack-succession-plan.aspx (read 2027-01-01; quotes US Census Bureau data) | [48-retiring-into-something](48-retiring-into-something.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-137) |
+| C-139 | Main Street programs in four Midwest states had no clear effect on downtown jobs or businesses overall, but did in Iowa | https://ideas.repec.org/a/sae/ecdequ/v36y2022i3p193-207.html and https://journalistsresource.org/?p=68548 (read 2027-01-01) | [49-main-street-tools](49-main-street-tools.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-139) |
+| C-144 | Advice from an experienced local owner raised small businesses' profits by 20% on average in a Kenyan trial, while classes did not, and the gain faded afterward | https://www.aeaweb.org/doi/10.1257/app.20170042 (abstract read 2027-01-01; one trial in Nairobi, 372 women) | [49-main-street-tools](49-main-street-tools.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-144) |
 | C-41 | Ostrom's design principles are well supported for shared natural resources | https://doi.org/10.5751/ES-03704-150438 (abstract read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-41) |
 | C-67 | Worker co-ops last at least as long as ordinary firms, on average | https://institute.coop/sites/default/files/resources/070%202013_Olsen_The%20Relative%20Survival%20of%20Worker%20Cooperatives%20and%20Barriers%20to%20Their%20Creation.pdf and https://docs.iza.org/dp7412.pdf (read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md)<br>[WHY](../WHY.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-67) |
 
-## Untested (33)
+## Untested (35)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -132,12 +136,14 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-132 | Taking part in a local co-op helps foreign retirees show the local roots that France looks for in citizenship requests | None yet | [47-working-through-a-french-co-op](47-working-through-a-french-co-op.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-132) |
 | C-134 | Volunteering makes older people live longer | None yet | [48-retiring-into-something](48-retiring-into-something.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-134) |
 | C-138 | Towns with many linked co-ops give older people a better life | None yet | [48-retiring-into-something](48-retiring-into-something.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-138) |
+| C-143 | Towns that own part of their main street do better over 20 years than towns that do not | None yet | [49-main-street-tools](49-main-street-tools.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-143) |
+| C-145 | Towns would keep paying a shared co-op of semi-retired people to help their main streets | None yet | [49-main-street-tools](49-main-street-tools.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-145) |
 | C-68 | Limiting long-term non-member work stops co-ops turning into ordinary companies | None yet | [18-protective-charter](18-protective-charter.md)<br>[legal-and-bylaws](../kits/workshop/legal-and-bylaws.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-68) |
 | C-42 | Ostrom's principles work equally well for clinics, housing and factories | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-42) |
 | C-43 | Co-ops can greatly reduce inequality peacefully and without political change | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-43) |
 | C-44 | Dalio's cycles predict what happens to unequal, indebted societies | None yet | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-44) |
 
-## Contradicted (15)
+## Contradicted (16)
 
 | Claim | What it says | Basis | Read more | Reviews |
 |---|---|---|---|---|
@@ -154,6 +160,7 @@ Made from [`claims.yaml`](claims.yaml). To learn how to review one, see [Check o
 | C-123 | King v. Bryant is a safe harbor for required medical arbitration in North Carolina | https://www.troutman.com/North-Carolina-Supreme-Court-Upholds-Denial-of-Arbitration-Based-Upon-Breach-of-Fiduciary-Duty-03-14-2017 (law firm's summary, seen through a search on 2026-12-30; a lawyer should read the ruling) | [46-convivial-health-assembly](46-convivial-health-assembly.md)<br>[README](open-health-coop/jurisdictions/us-nc/README.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-123) |
 | C-128 | A new French work co-op covers its costs with 10 to 15 members | Rerun by `verify.py` | [47-working-through-a-french-co-op](47-working-through-a-french-co-op.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-128) |
 | C-136 | A shop that runs on its owner's unpaid work can be sold to its workers at the same price | Rerun by `verify.py` | [48-retiring-into-something](48-retiring-into-something.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-136) |
+| C-142 | Small businesses are always more likely to be pushed out of gentrifying neighborhoods than others | https://www.philadelphiafed.org/-/media/FRBP/Assets/Events/2016/community-development/research-symposium-on-gentrification-and-neighborhood-change/research-symposium-on-gentrification-and-neighborhood-change-p2-meltzer-paper.pdf (read 2027-01-01; one city, New York, 1990 to 2011) | [49-main-street-tools](49-main-street-tools.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-142) |
 | C-40 | In Athens everyone shared responsibility for society | https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26) | [19-historical-evidence](19-historical-evidence.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-40) |
 | C-69 | A signed yearly audit is enough to protect a fund shared by many co-ops | https://www.businessdailyafrica.com/bd/corporate/companies/how-dead-man-signed-off-kuscco-accounts-in-sh13-3bn-heist-4920348 (read 2026-12-26; press report of a forensic audit) | [18-protective-charter](18-protective-charter.md) | [Review it](https://github.com/ideascoops-bit/coop-research/issues/new?template=review-claim.md&title=Review:+C-69) |
 <!-- claims:end -->

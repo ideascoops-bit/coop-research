@@ -25,6 +25,7 @@ and tell us what holds up and what does not.
 | Save a local restaurant or shop | [Neighbors own the walls](docs/30-keeping-the-neighborhood-bistro.md) |
 | Start something | [Kit: a worker-owned workshop](kits/workshop/README.md) (first draft) |
 | Cut costs with other co-ops | [Kit: five small co-ops buying together](kits/buying-together/README.md) (first draft) |
+| Help your main street | [Kit: a street that owns some of itself](kits/main-street/README.md) (first draft) |
 | Fund something that lasts | [What your money could do](docs/31-for-funders.md) |
 | Do research with an AI assistant, no coding needed | [Four AI helpers](skills/README.md) |
 | Watch our first video | [They Couldn't Cook at Home, So They Bought a Kitchen](https://www.youtube.com/watch?v=tNJ3x97wmJo) |

@@ -103,6 +103,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 44. **[`docs/46-convivial-health-assembly.md`](46-convivial-health-assembly.md)**: Neighbors who meet each week to look after health together, what the evidence says, and who gets the savings.
 45. **[`docs/47-working-through-a-french-co-op.md`](47-working-through-a-french-co-op.md)**: How to work for yourself inside a co-op in France, what you keep, and what newcomers must check first.
 46. **[`docs/48-retiring-into-something.md`](48-retiring-into-something.md)**: How towns can make room for older people's skills, what the health evidence says, and how an owner can sell to the workers.
+47. **[`docs/49-main-street-tools.md`](49-main-street-tools.md)**: What Main Street groups could try beyond festivals and signs, and how to question a development offer.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution

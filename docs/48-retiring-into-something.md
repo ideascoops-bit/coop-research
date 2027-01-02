@@ -71,6 +71,7 @@ Three lessons:
 - **Shared homes: London.** At New Ground, older women run [25 flats and shared spaces](https://cohousing.org.uk/news/how-the-rise-of-cohousing-is-enriching-seniors-lives/) themselves. It took them 18 years to get there, and some gave up on the way. **A town that wants this should help with land and permission.**
 - **Helping at home: "Villages" in the US.** Members pay dues and help each other stay in their own homes. About 40% volunteer. But [96% of members in one survey were white](https://www.aarp.org/pri/topics/livable-communities/housing/the-village-model-current-trends-challenges-opportunities/), and most were well off. **If dues are the only way in, many people stay outside.**
 - **Time credits: Brussels.** Neighbors earn an hour for each hour they give. In [a small study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6250642/), two volunteers left because of too much paperwork. Others worried about accidents, insurance and being falsely accused. **Answer those questions before anyone starts.**
+- **Paid help for Main Street: our idea.** A small co-op of semi-retired people could do skilled work that several towns share, with a younger person learning beside them. [See the sums](49-main-street-tools.md#who-would-do-the-work-people-who-have-done-it-before).
 
 ## What could go wrong
 

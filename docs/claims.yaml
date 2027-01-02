@@ -250,6 +250,20 @@ claims:
      claim: "Just over half of US businesses with employees belong to people aged 55 or older"}
   - {id: C-138, verdict: untested, where: [docs/48-retiring-into-something.md],
      claim: "Towns with many linked co-ops give older people a better life"}
+  - {id: C-139, verdict: sourced, source: "https://ideas.repec.org/a/sae/ecdequ/v36y2022i3p193-207.html and https://journalistsresource.org/?p=68548 (read 2027-01-01)", where: [docs/49-main-street-tools.md],
+     claim: "Main Street programs in four Midwest states had no clear effect on downtown jobs or businesses overall, but did in Iowa"}
+  - {id: C-140, verdict: conditional, check: incentive_payback_depends_on_cause, where: [docs/49-main-street-tools.md],
+     claim: "Help for a developer that seems to pay back in seven years can take over 25 if most of the project would have come anyway"}
+  - {id: C-141, verdict: conditional, check: downtown_needs_less_land, where: [docs/49-main-street-tools.md],
+     claim: "In western North Carolina, about five acres of downtown have the taxable value of a 44-acre big store"}
+  - {id: C-142, verdict: contradicted, source: "https://www.philadelphiafed.org/-/media/FRBP/Assets/Events/2016/community-development/research-symposium-on-gentrification-and-neighborhood-change/research-symposium-on-gentrification-and-neighborhood-change-p2-meltzer-paper.pdf (read 2027-01-01; one city, New York, 1990 to 2011)", where: [docs/49-main-street-tools.md],
+     claim: "Small businesses are always more likely to be pushed out of gentrifying neighborhoods than others"}
+  - {id: C-143, verdict: untested, where: [docs/49-main-street-tools.md],
+     claim: "Towns that own part of their main street do better over 20 years than towns that do not"}
+  - {id: C-144, verdict: sourced, source: "https://www.aeaweb.org/doi/10.1257/app.20170042 (abstract read 2027-01-01; one trial in Nairobi, 372 women)", where: [docs/49-main-street-tools.md],
+     claim: "Advice from an experienced local owner raised small businesses' profits by 20% on average in a Kenyan trial, while classes did not, and the gain faded afterward"}
+  - {id: C-145, verdict: untested, where: [docs/49-main-street-tools.md],
+     claim: "Towns would keep paying a shared co-op of semi-retired people to help their main streets"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

@@ -58,6 +58,7 @@ Nothing here should handle real money before these are done.
 - [ ] A French co-op lawyer, for the French plans.
 - [ ] Someone who works in or runs a French CAE, to check [the guide to working through one](docs/47-working-through-a-french-co-op.md).
 - [ ] Someone who has sold a business to its workers, to check [the guide to retiring into something](docs/48-retiring-into-something.md).
+- [ ] Someone on a Main Street or downtown board, to try the [street list](kits/main-street/README.md) on one block and say what is missing.
 
 ## Decisions only you can make
 

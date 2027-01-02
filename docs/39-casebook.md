@@ -5,7 +5,7 @@
 **Please do not read this as a success rate.** Working projects write reports, and failed ones often leave no trace. We also went looking for good examples. So the closures below matter more than their number suggests.
 
 <!-- cases:start -->
-**66 cases:** 43 working, 6 too soon to say, 5 in trouble, 12 closed.
+**69 cases:** 43 working, 9 too soon to say, 5 in trouble, 12 closed.
 
 ### Shops
 
@@ -27,6 +27,9 @@
 | **The Globe Inn bid**, Milverton, England | Villagers tried to raise £580,000 to buy their pub | They never bought it. A £300,000 grant bid failed, and people who had bought shares were being refunded in 2025 | Closed | [News report](https://www.wellington-today.co.uk/news/community-society-admits-defeat-in-effort-to-save-milvertons-globe-inn-pub-765075) |
 | **Watlington Community Property**, Watlington, England | Residents are buying High Street shops to rent out fairly, and plan to use rents toward more | Raised its minimum of £180,355 by December 2026, and was still buying its first building | Too soon to say | [Its own figures](https://watlingtoncpt.org.uk/) |
 | **Island Employee Cooperative**, Deer Isle, Maine, US | A retiring couple sold their three stores to the workers in 2014 | Still owned by its workers in a May 2026 report. The sellers first lent most of the price themselves | Working | [News report](https://www.marketreportblog.com/2026/05/burnt-cove-market-stonington-me.html) |
+| **Thomaston Grocery**, Thomaston, Maine, US | When the owner retired, neighbors formed a nonprofit and bought the grocery and its 1874 building | Bought in September 2026 after nearly a year of work, with loans and gifts from $20 to $20,000 | Too soon to say | [News report](https://www.bangordailynews.com/2026/09/18/midcoast/midcoast-business/community-group-buys-thomaston-grocery/) |
+| **Greendale Main Street**, Greendale, Indiana, US | A Main Street group bought a historic building with local shops inside | It expects the building to make it less dependent on public money. Too soon to know | Too soon to say | [Its own figures](https://www.eaglecountryonline.com/news/local-news/greendale-main-street-acquires-historic-jones-building-for-revitalization/) |
+| **Hightide Salon and Suites**, Raleigh, North Carolina, US | A salon housing more than 30 small businesses had to make way for a 20-story tower, so it bought its own building | Paid almost $1.5 million and plans to move by late 2027. We do not know if the 30 businesses share ownership | Too soon to say | [News report](https://www.yahoo.com/news/articles/downtown-raleigh-changes-one-business-160000428.html) |
 
 ### Homes
 
