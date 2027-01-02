@@ -39,6 +39,7 @@ import neic  # noqa: E402
 import funder  # noqa: E402
 import seed  # noqa: E402
 import kitchen  # noqa: E402
+import work_coop  # noqa: E402
 import assembly  # noqa: E402
 import housing  # noqa: E402
 import longrun  # noqa: E402
@@ -82,6 +83,7 @@ MIXED_DOC = ROOT / "docs" / "33-shops-below-homes-above.md"
 REAL_DOC = ROOT / "docs" / "34-three-real-buildings.md"
 TARBORO_DOC = ROOT / "docs" / "35-a-building-that-could-work.md"
 LONGRUN_DOC = ROOT / "docs" / "36-do-costs-outpace-rents.md"
+WORK_DOC = ROOT / "docs" / "47-working-through-a-french-co-op.md"
 ASSEMBLY_DOC = ROOT / "docs" / "46-convivial-health-assembly.md"
 KITCHEN_DOC = ROOT / "docs" / "45-what-a-shared-kitchen-costs.md"
 SEED_DOC = ROOT / "docs" / "43-how-one-building-helps-the-next.md"
@@ -190,6 +192,7 @@ def claim_checks(data):
     rule = seed.load()
     cook = kitchen.load()
     meet = assembly.load()
+    work = work_coop.load()
     us = us_budget.load()
     opening = us_opening.load()
     bistro = premises.load()
@@ -262,6 +265,8 @@ def claim_checks(data):
         "small_buildings_cost_more_to_run": lambda: pooled[3] > 0.20,
         "seed_rule_starts_but_does_not_buy": lambda: seed.needed(rule, rule["stake"], 10) < 10 and seed.needed(rule, rule["house"], 10) > 700,
         "sharing_beats_building_part_time": lambda: all(kitchen.even_hours(cook, cost) > 19 for _, cost in kitchen.options(cook)),
+        "solo_keeps_more_than_work_coop": lambda: all(work_coop.keeps(work, france, s, 0, True) < work_coop.solo(work, s) for s in work_coop.SALES),
+        "small_work_coop_needs_more_people": lambda: 15 < work_coop.people_needed(work, france, work["draft_dues"]) < 17 and 25 < work_coop.people_needed(work, france) < 26,
         "assembly_savings_go_to_payers": lambda: assembly.net(meet, 1000, 0.40, 0) < 0 and 0.08 < assembly.share_needed(meet, 1000, 0.40) < 0.10 and 0.34 < assembly.share_needed(meet, 1000, 0.10) < 0.36,
         "shared_kitchen_needs_members": lambda: 13 < kitchen.members_needed(cook) < 16 and kitchen.members_needed(cook, 1.0) < 9,
         "seed_rule_collects_about_half": lambda: all(0.35 < seed.kept(dict(rule, rent=r)) < 0.55 for r in (4.0, rule["rent"], 7.0)),
@@ -369,6 +374,7 @@ def main():
     generated(TARBORO_DOC, "tarboro", tarboro.results_markdown(tarboro.load()), args.write)
     generated(LONGRUN_DOC, "longrun", longrun.results_markdown(longrun.load(), housing.load()), args.write)
     generated(KITCHEN_DOC, "kitchen", kitchen.results_markdown(kitchen.load()), args.write)
+    generated(WORK_DOC, "workcoop", work_coop.results_markdown(work_coop.load(), french_budget.load()), args.write)
     generated(ASSEMBLY_DOC, "assembly", assembly.results_markdown(assembly.load(), us_budget.load()), args.write)
     generated(SEED_DOC, "seed", seed.results_markdown(seed.load()), args.write)
     generated(BUYING_DOC, "buying", buying.results_markdown(buying.load(), housing.load()), args.write)
@@ -391,6 +397,7 @@ def main():
               ("Tarboro tests", [sys.executable, "economics/test_tarboro.py"], ROOT),
               ("long-run cost tests", [sys.executable, "economics/test_longrun.py"], ROOT),
               ("shared kitchen tests", [sys.executable, "economics/test_kitchen.py"], ROOT),
+              ("French work co-op tests", [sys.executable, "economics/test_work_coop.py"], ROOT),
               ("health assembly tests", [sys.executable, "economics/test_assembly.py"], ROOT),
               ("seed rule tests", [sys.executable, "economics/test_seed.py"], ROOT),
               ("buying together tests", [sys.executable, "economics/test_buying.py"], ROOT),

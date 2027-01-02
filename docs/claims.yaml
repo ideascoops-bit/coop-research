@@ -220,6 +220,18 @@ claims:
      claim: "Members of Ugandan health co-ops spent about 41% less on health a year than non-members ($32 against $55)"}
   - {id: C-123, verdict: contradicted, source: "https://www.troutman.com/North-Carolina-Supreme-Court-Upholds-Denial-of-Arbitration-Based-Upon-Breach-of-Fiduciary-Duty-03-14-2017 (law firm's summary, seen through a search on 2026-12-30; a lawyer should read the ruling)", where: [docs/46-convivial-health-assembly.md, docs/open-health-coop/jurisdictions/us-nc/README.md],
      claim: "King v. Bryant is a safe harbor for required medical arbitration in North Carolina"}
+  - {id: C-124, verdict: sourced, source: "https://www.service-public.gouv.fr/particuliers/vosdroits/F302 (read 2027-01-01)", where: [docs/47-working-through-a-french-co-op.md],
+     claim: "A French visitor residence permit does not allow work, so its holders cannot simply join a work co-op"}
+  - {id: C-125, verdict: sourced, source: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34308 (read 2027-01-01; the amount and start date await a decree)", where: [docs/47-working-through-a-french-co-op.md, docs/13-eu-fr-expat-health-coop-model.md],
+     claim: "By 1 July 2027 France will charge a monthly amount to residents who do not work, use its public health cover and have foreign income freed from CSG and CRDS by a tax treaty"}
+  - {id: C-126, verdict: untested, where: [docs/47-working-through-a-french-co-op.md],
+     claim: "Earning over 20% of the French social security ceiling (€9,780 in 2027) ends the new monthly health charge"}
+  - {id: C-127, verdict: conditional, check: solo_keeps_more_than_work_coop, where: [docs/47-working-through-a-french-co-op.md],
+     claim: "With few business costs and a 10% fee, a person in a French work co-op keeps less after social charges than one working alone as a micro-entreprise"}
+  - {id: C-128, verdict: contradicted, check: small_work_coop_needs_more_people, where: [docs/47-working-through-a-french-co-op.md],
+     claim: "A new French work co-op covers its costs with 10 to 15 members"}
+  - {id: C-129, verdict: sourced, source: "https://www.les-cae.coop/system/files/inline-files/2024-chiffres-cles-federation-des-cae-pages-14-20.pdf (read 2027-01-01; the federation's own figures. The grant share covers the 117 co-ops that answered)", where: [docs/47-working-through-a-french-co-op.md],
+     claim: "France had 163 business and employment co-ops with about 11,500 people at the end of 2024, and grants made up about a third of their support teams' income"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

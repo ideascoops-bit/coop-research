@@ -5,7 +5,7 @@
 **Please do not read this as a success rate.** Working projects write reports, and failed ones often leave no trace. We also went looking for good examples. So the closures below matter more than their number suggests.
 
 <!-- cases:start -->
-**60 cases:** 38 working, 6 too soon to say, 5 in trouble, 11 closed.
+**61 cases:** 39 working, 6 too soon to say, 5 in trouble, 11 closed.
 
 ### Shops
 
@@ -97,6 +97,7 @@
 | **Fork Food Lab**, South Portland, Maine, US | A nonprofit shared kitchen moved into a building eight times larger | Filed for bankruptcy in April 2026 to reduce its debts, while staying open for its 80 or more members | In trouble | [News report](https://mainebiz.biz/article/fork-food-lab-files-for-chapter-11-protection-gets-courts-green-light-to-meet-payroll/) |
 | **Pilotworks**, New York and other cities, US | An investor-backed company ran shared kitchens for new food businesses | Closed in 2018 with a few hours' notice to 175 businesses. Not a co-op, but a warning | Closed | [News report](https://thecounter.org/major-food-incubator-closes-suddenly-leaves-175-companies-kitchenless/) |
 | **DSAL Community Kitchen**, San Leandro, California, US | A charity rented low-cost kitchen space to more than 100 small food businesses | Lost $20,000 a month for three years and closed in July 2025 | Closed | [News report](https://www.cbsnews.com/sanfrancisco/news/san-leandro-dsal-community-kitchen-closure-food-entrepreneurs-impacted) |
+| **Business and employment co-ops**, France | People who work for themselves share one co-op, which invoices their customers and pays them a salary | 163 co-ops and about 11,500 people at the end of 2024. Grants made up about a third of their support teams' income | Working | [Its own figures](https://www.les-cae.coop/system/files/inline-files/2024-chiffres-cles-federation-des-cae-pages-14-20.pdf) |
 
 ### Care
 

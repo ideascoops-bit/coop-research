@@ -101,6 +101,7 @@ Gross annual revenue \(R\) generated from monthly retainers is automatically rou
 42. **[`docs/44-open-educational-engine-and-ethical-coop-framework.md`](44-open-educational-engine-and-ethical-coop-framework.md)**: How open plans, videos and fair contribution records could help people start small businesses together.
 43. **[`docs/45-what-a-shared-kitchen-costs.md`](45-what-a-shared-kitchen-costs.md)**: What a shared kitchen costs, what it saves, and why some fail.
 44. **[`docs/46-convivial-health-assembly.md`](46-convivial-health-assembly.md)**: Neighbors who meet each week to look after health together, what the evidence says, and who gets the savings.
+45. **[`docs/47-working-through-a-french-co-op.md`](47-working-through-a-french-co-op.md)**: How to work for yourself inside a co-op in France, what you keep, and what newcomers must check first.
 25. **[`docs/claims.yaml`](claims.yaml)**: Each major claim and how well it is established.
 
 ## Federation Schemas and Contribution

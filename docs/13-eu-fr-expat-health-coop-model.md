@@ -11,6 +11,11 @@ By deploying a multi-stakeholder cooperative entity that operates as a self-owne
 
 ---
 
+> **New on 2027-01-01: wait before counting members.** By 1 July 2027, France will charge some residents who do not work a monthly amount
+> for public health cover. Many of the retirees in this plan could owe it. The limit for 2027 is €611.25 a month each, or up to €14,670 a
+> year for a couple, against €3,000 for this co-op. The real amount awaits a decree. Paying the co-op does not replace the charge.
+> [Guide 47](47-working-through-a-french-co-op.md#the-new-monthly-health-charge) has the details.
+
 ## 1. The Dual-Benefit Macroeconomic Framework
 
 Traditional approaches to expat healthcare rely on either expensive commercial international private medical insurance (IPMI) or direct navigation of the complex French public reimbursement system. The cooperative guild architecture replaces these friction points through a mutualized local care engine that benefits both the host country and the expat community.

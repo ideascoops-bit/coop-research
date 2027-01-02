@@ -55,6 +55,7 @@ Nothing here should handle real money before these are done.
 - [ ] A North Carolina securities lawyer, for the investment fund. The [briefing](docs/23-securities-counsel-brief.md) is ready.
 - [ ] A health lawyer and a malpractice insurance broker, for the clinic. The [questions](docs/questions-for-counsel.md) are ready.
 - [ ] A French co-op lawyer, for the French plans.
+- [ ] Someone who works in or runs a French CAE, to check [the guide to working through one](docs/47-working-through-a-french-co-op.md).
 
 ## Decisions only you can make
 

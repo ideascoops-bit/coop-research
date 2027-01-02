@@ -307,3 +307,4 @@ priority because they affect whether the concept is viable.
       assets if they materially affect clone size. (Measured 2026-12-26: six files
       make up about 152 MB, nearly the whole download. Moving them needs the owner's approval.)
 - [x] Record provenance and executed checks for each future review.
+- [ ] **Watch for the French decree** on the monthly health charge (due by 1 July 2027). Then update guides 13 and 47 and claims C-125 and C-126.
