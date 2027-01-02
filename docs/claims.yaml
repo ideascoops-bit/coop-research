@@ -238,6 +238,18 @@ claims:
      claim: "People who do not work keep French public health cover only if they live in France at least six months a year"}
   - {id: C-132, verdict: untested, where: [docs/47-working-through-a-french-co-op.md],
      claim: "Taking part in a local co-op helps foreign retirees show the local roots that France looks for in citizenship requests"}
+  - {id: C-133, verdict: sourced, source: "https://doi.org/10.1016/j.lanhl.2024.100664 (abstract read 2027-01-01; one trial, 375 people)", where: [docs/48-retiring-into-something.md],
+     claim: "Lonely older people who volunteered by phone became less lonely over six months, but most of the benefit faded by twelve"}
+  - {id: C-134, verdict: untested, where: [docs/48-retiring-into-something.md],
+     claim: "Volunteering makes older people live longer"}
+  - {id: C-135, verdict: conditional, check: owner_handover_pays, where: [docs/48-retiring-into-something.md],
+     claim: "A healthy shop can pay its retiring owner over ten years, and the owner can do better than by closing even if it later fails"}
+  - {id: C-136, verdict: contradicted, check: unpaid_owner_work_breaks_handover, where: [docs/48-retiring-into-something.md],
+     claim: "A shop that runs on its owner's unpaid work can be sold to its workers at the same price"}
+  - {id: C-137, verdict: sourced, source: "https://news.gallup.com/poll/657362/small-business-owners-lack-succession-plan.aspx (read 2027-01-01; quotes US Census Bureau data)", where: [docs/48-retiring-into-something.md],
+     claim: "Just over half of US businesses with employees belong to people aged 55 or older"}
+  - {id: C-138, verdict: untested, where: [docs/48-retiring-into-something.md],
+     claim: "Towns with many linked co-ops give older people a better life"}
   # --- history ------------------------------------------------------------------------------
   - {id: C-40, verdict: contradicted, source: "https://en.wikipedia.org/wiki/Athenian_democracy (read 2026-12-26)",
      where: [docs/19-historical-evidence.md], claim: "In Athens everyone shared responsibility for society"}

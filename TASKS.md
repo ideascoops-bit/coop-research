@@ -56,6 +56,7 @@ Nothing here should handle real money before these are done.
 - [ ] A health lawyer and a malpractice insurance broker, for the clinic. The [questions](docs/questions-for-counsel.md) are ready.
 - [ ] A French co-op lawyer, for the French plans.
 - [ ] Someone who works in or runs a French CAE, to check [the guide to working through one](docs/47-working-through-a-french-co-op.md).
+- [ ] Someone who has sold a business to its workers, to check [the guide to retiring into something](docs/48-retiring-into-something.md).
 
 ## Decisions only you can make
 

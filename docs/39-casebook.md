@@ -5,7 +5,7 @@
 **Please do not read this as a success rate.** Working projects write reports, and failed ones often leave no trace. We also went looking for good examples. So the closures below matter more than their number suggests.
 
 <!-- cases:start -->
-**61 cases:** 39 working, 6 too soon to say, 5 in trouble, 11 closed.
+**66 cases:** 43 working, 6 too soon to say, 5 in trouble, 12 closed.
 
 ### Shops
 
@@ -26,6 +26,7 @@
 | **The Black Lion**, Skelton-on-Ure, England | Villagers bought their closed pub for £240,000, did it up with volunteers and rented it to a couple | The pub closed after six months, in May 2026. The group hopes to find another use for the building | Closed | [News report](https://www.bbc.com/news/articles/ce8pq1qmm73o) |
 | **The Globe Inn bid**, Milverton, England | Villagers tried to raise £580,000 to buy their pub | They never bought it. A £300,000 grant bid failed, and people who had bought shares were being refunded in 2025 | Closed | [News report](https://www.wellington-today.co.uk/news/community-society-admits-defeat-in-effort-to-save-milvertons-globe-inn-pub-765075) |
 | **Watlington Community Property**, Watlington, England | Residents are buying High Street shops to rent out fairly, and plan to use rents toward more | Raised its minimum of £180,355 by December 2026, and was still buying its first building | Too soon to say | [Its own figures](https://watlingtoncpt.org.uk/) |
+| **Island Employee Cooperative**, Deer Isle, Maine, US | A retiring couple sold their three stores to the workers in 2014 | Still owned by its workers in a May 2026 report. The sellers first lent most of the price themselves | Working | [News report](https://www.marketreportblog.com/2026/05/burnt-cove-market-stonington-me.html) |
 
 ### Homes
 
@@ -47,6 +48,7 @@
 | **Mehr als wohnen**, Zurich, Switzerland | A housing co-op built a new quarter with a nursery, a kindergarten, workshops and shared rooms | Within weeks of opening, residents had started more than a dozen groups. One became a vegetable co-op | Working | [Study or official](https://www.bwo.admin.ch/dam/fr/sd-web/IxcYews0USu-/mehralswohnen_report3_Web.pdf) |
 | **Care Home project**, Kerala, India | Local co-ops gave part of their profits and their skills to rebuild homes after the 2018 floods | 2,000 homes built, in a project led by the state government | Working | [News report](https://www.inkl.com/news/2-000-houses-built-under-care-home) |
 | **National Building Fund**, Denmark | When a non-profit home's loan is paid off, the rent stays the same and the extra goes into a shared fund | Set up in the 1960s, it helps pay for new homes and repairs. The law requires the payments | Working | [Its own figures](https://www.housingeurope.eu/the-national-building-fund/) |
+| **New Ground**, Barnet, London, UK | Older women run their own flats and shared spaces | 25 flats, after an 18-year struggle to get them built | Working | [News report](https://cohousing.org.uk/news/how-the-rise-of-cohousing-is-enriching-seniors-lives/) |
 
 ### Money
 
@@ -98,6 +100,9 @@
 | **Pilotworks**, New York and other cities, US | An investor-backed company ran shared kitchens for new food businesses | Closed in 2018 with a few hours' notice to 175 businesses. Not a co-op, but a warning | Closed | [News report](https://thecounter.org/major-food-incubator-closes-suddenly-leaves-175-companies-kitchenless/) |
 | **DSAL Community Kitchen**, San Leandro, California, US | A charity rented low-cost kitchen space to more than 100 small food businesses | Lost $20,000 a month for three years and closed in July 2025 | Closed | [News report](https://www.cbsnews.com/sanfrancisco/news/san-leandro-dsal-community-kitchen-closure-food-entrepreneurs-impacted) |
 | **Business and employment co-ops**, France | People who work for themselves share one co-op, which invoices their customers and pays them a salary | 163 co-ops and about 11,500 people at the end of 2024. Grants made up about a third of their support teams' income | Working | [Its own figures](https://www.les-cae.coop/system/files/inline-files/2024-chiffres-cles-federation-des-cae-pages-14-20.pdf) |
+| **Ward Lumber**, Jay, New York, US | A fourth-generation owner sold a 130-year-old lumber and hardware business to its workers | More than 50 local jobs kept when it was sold in 2021, after over three years of planning. We found no recent results | Working | [Its own figures](https://www.usworker.coop/blog/ward-lumber-is-officially-a-work-owned-cooperative/) |
+| **Gardener's Supply**, Vermont, US | A garden company owned by its workers through a retirement trust. Not a co-op, but a warning | Filed for bankruptcy in 2025 and was sold for about $9 million. Paying out retired workers at peak prices was one cause | Closed | [News report](https://vtdigger.org/2025/06/26/pandemic-boom-and-costly-missteps-led-to-gardeners-supply-bankruptcy-court-filings-show/) |
+| **Silver centers**, Japan | Local centers find light part-time work for people aged 60 and over. Not co-ops, and partly paid for by government | More than 670,000 members in 2026, down from over 790,000 in 2009 | Working | [News report](https://www.japantimes.co.jp/life/2026/03/07/lifestyle/elderly-workforce-silver-jinzai-aging-population/) |
 
 ### Care
 
