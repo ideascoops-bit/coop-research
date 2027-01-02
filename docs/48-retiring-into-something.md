@@ -53,7 +53,9 @@ In the first case, profit could fall by about 30% before the shop missed a payme
 |---|---:|
 | The shop does well and repays everything | $478,679 over 10 years, with interest |
 | The shop closes after 3 years | $296,411 |
-| No buyer is found and the owner closes | $160,000 |<!-- handover:end -->
+| No buyer is found and the owner closes | $160,000 |
+
+**At a lower price of $320,000,** the shop can pay for the owner's old work and still have about $7,221 a year left. The owner would then receive $382,943, $237,129 or $128,000 in the same three cases.<!-- handover:end -->
 
 Three lessons:
 

@@ -12,6 +12,7 @@ from what you give them, so a short, checked page leaves less room for mistakes.
 | The building that almost works: homes above, shops below | [almost.md](almost.md) | Ready to make |
 | What if a town grew like a forest? | [food-forest.md](food-forest.md) | Ready to make |
 | What if your neighbors helped you stay well? | [assembly.md](assembly.md) | Ready to make, as a video or a comic |
+| They were ready to close the shop. Then the workers asked to buy it | [handover.md](handover.md) | Ready to make |
 | We got something wrong. You can catch the next one | [contribute.md](contribute.md) | Script ready. Record it yourself |
 
 ## Steps

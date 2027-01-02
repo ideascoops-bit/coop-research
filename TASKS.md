@@ -23,6 +23,7 @@ Make one at a time. Watch each one with its source page open, and check every nu
 | 5 | The neighbors who bought a building | Not written yet | Wait for the Minneapolis co-op's reply |
 | 6 | What if a town grew like a forest? | [Ready](docs/videos/food-forest.md) | Make, check, upload. Use it as the main introduction to the channel |
 | 7 | What if your neighbors helped you stay well? | [Ready](docs/videos/assembly.md) | Make a corrected comic or a video, check, upload |
+| 8 | They were ready to close the shop | [Ready](docs/videos/handover.md) | Make, check, upload |
 
 For the channel:
 

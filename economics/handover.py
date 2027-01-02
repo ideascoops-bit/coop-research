@@ -71,6 +71,8 @@ def owner_gets(i):
 def results_markdown(i):
     well, early, never = owner_gets(i)
     fall = spare(i) / i["profit"]
+    low = {**i, "price": i["story_price"]}
+    low_well, low_early, low_never = owner_gets(low)
     return "\n".join([
         f"**Example:** a shop sells for {usd(i['price'])}. Lenders pay the owner {usd(bank(i))} on the first day. The owner lends the workers the other "
         f"{usd(seller(i))} and is repaid over {i['seller_years']} years.", "",
@@ -86,7 +88,9 @@ def results_markdown(i):
         "|---|---:|",
         f"| The shop does well and repays everything | {usd(well)} over {i['seller_years']} years, with interest |",
         f"| The shop closes after {i['close_year']} years | {usd(early)} |",
-        f"| No buyer is found and the owner closes | {usd(never)} |"])
+        f"| No buyer is found and the owner closes | {usd(never)} |", "",
+        f"**At a lower price of {usd(low['price'])},** the shop can pay for the owner's old work and still have about {usd(spare(low, True))} a year left. "
+        f"The owner would then receive {usd(low_well)}, {usd(low_early)} or {usd(low_never)} in the same three cases."])
 
 
 if __name__ == "__main__":
